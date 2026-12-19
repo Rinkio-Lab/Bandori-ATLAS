@@ -2198,17 +2198,24 @@
     "ko": "상단 버튼에 카운트다운·진행 표시, 클릭 시 세트 순환, 여기서 주기 조정"
   },
   "art.autoTip": {
-    "zh-CN": "自动轮播中 · 当前 {set} · {s} 秒后切换；点击切换套装，Shift+点击立即换一套",
-    "zh-TW": "自動輪播中 · 目前 {set} · {s} 秒後切換；點擊切換套裝，Shift+點擊立即換一套",
-    "ja": "自動切替中 · 現在 {set} · {s} 秒後に切替（クリックでセット変更、Shift+クリックで即切替）",
-    "en": "Auto rotate · now {set} · switching in {s}s; click to change sets, Shift+click to switch now",
-    "ko": "자동 전환 중 · 현재 {set} · {s}초 후 전환；클릭 시 세트 변경, Shift+클릭 시 즉시 전환"
+    "zh-CN": "自动轮播中 · 当前 {set} · {s} 秒后切换；点进度条 / ⏭ 立即换一套，点其余部分切换套装",
+    "zh-TW": "自動輪播中 · 目前 {set} · {s} 秒後切換；點進度條 / ⏭ 立即換一套，點其餘部分切換套裝",
+    "ja": "自動切替中 · 現在 {set} · {s} 秒後に切替（進捗バー / ⏭ で即切替、その他をクリックでセット変更）",
+    "en": "Auto rotate · now {set} · switching in {s}s; click the progress bar / ⏭ to switch now, elsewhere to change sets",
+    "ko": "자동 전환 중 · 현재 {set} · {s}초 후 전환；진행 표시 / ⏭ 클릭 시 즉시 전환, 나머지 클릭 시 세트 변경"
+  },
+  "art.nextTip": {
+    "zh-CN": "立即换一套（也可以直接点进度条 / 倒计时数字）",
+    "zh-TW": "立即換一套（也可以直接點進度條 / 倒數數字）",
+    "ja": "今すぐ次のセットへ（進捗バー / カウントダウンをクリックでも可）",
+    "en": "Switch set now (or click the progress bar / countdown)",
+    "ko": "지금 다음 세트로 (진행 표시 / 카운트다운 클릭도 가능)"
   },
   "art.autoOn": {
     "zh-CN": "两套立绘自动轮播已开启：看右上角倒计时 / 进度条，点那颗按钮可切换套装",
     "zh-TW": "兩套立繪自動輪播已開啟：看右上角倒數 / 進度條，點該按鈕可切換套裝",
     "ja": "立ち絵の自動切替が有効です：右上のカウントダウン / 進捗バー、クリックでセット切替",
-    "en": "Auto rotate is on: watch the countdown / progress bar at the top right, click the chip to change sets",
+    "en": "Auto rotate is on: watch the countdown / progress bar at the top right; click the progress bar or ⏭ to switch now",
     "ko": "일러스트 자동 전환 켜짐: 오른쪽 상단 카운트다운·진행 표시, 클릭 시 세트 변경"
   },
   "art.now": {

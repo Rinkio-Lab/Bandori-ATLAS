@@ -200,10 +200,19 @@ html[data-theme="dark"][data-logo-adapt="on"] img.logo.ink-dark { filter: invert
 @keyframes artDot { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
 .tb-art-count { font-family: var(--mono); font-size: .62rem; color: var(--accent); min-width: 20px; text-align: right; }
 .tb-art:not(.auto) .tb-art-count { display: none; }
-/* 轮播进度：按钮底部 2px 细条，宽度由 updateArtProgress() 每 200ms 同步 */
-.tb-art-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; overflow: hidden; border-radius: 0 0 3px 3px; opacity: 0; transition: opacity .2s; }
-.tb-art.auto .tb-art-progress { opacity: 1; }
-.tb-art-progress i { display: block; height: 100%; width: 0; background: var(--accent); box-shadow: 0 0 6px var(--accent); }
+.tb-art.auto .tb-art-count { cursor: pointer; border-radius: 2px; padding: 0 2px; }
+.tb-art.auto .tb-art-count:hover { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+/* 轮播进度：底部 2px 细条，整条做成 10px 高的点击热区，点一下就立即换一套 */
+.tb-art-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.tb-art.auto .tb-art-progress { opacity: 1; cursor: pointer; pointer-events: auto; }
+.tb-art-progress i { position: absolute; left: 0; bottom: 0; display: block; height: 2px; width: 0; background: var(--accent); box-shadow: 0 0 6px var(--accent); pointer-events: none; }
+.tb-art.auto:hover .tb-art-progress i { height: 3px; box-shadow: 0 0 9px var(--accent); }
+.tb-art.auto:hover .tb-art-progress { background: linear-gradient(180deg, transparent 55%, color-mix(in srgb, var(--accent) 16%, transparent) 55%); }
+/* 轮播时的「下一套」一键按钮：只在 auto 模式显示（紧跟在 #artStatus 后） */
+.tb-art-next { display: none; align-items: center; justify-content: center; width: 28px; height: 28px; padding: 0; border: 1px solid color-mix(in srgb, var(--accent) 48%, var(--border)); border-radius: 4px; background: var(--bg3); color: var(--accent); cursor: pointer; transition: all .18s; }
+.tb-art.auto + .tb-art-next { display: inline-flex; }
+.tb-art-next svg { width: 13px; height: 13px; }
+.tb-art-next:hover, .tb-art-next:focus-visible { background: var(--accent); border-color: var(--accent); color: #fff; outline: none; }
 .tb-art.switched { animation: artFlash .9s ease; }
 @keyframes artFlash { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); } 30% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 30%, transparent); } 100% { box-shadow: 0 0 0 0 transparent; } }
 html[data-motion="off"] .tb-art.auto .tb-art-dot { animation: none; }
@@ -215,8 +224,7 @@ html[data-motion="off"] .tb-art.switched { animation: none; }
 .detail-art { position: relative; }
 .detail-art .art-swap { top: 16px; left: 16px; }
 .art-overridden .art-swap { outline: 1px dashed var(--accent); outline-offset: 2px; }
-.portrait-swap.is-anniv { animation: artIn .35s ease; }
-@keyframes artIn { from { opacity: .35; } to { opacity: 1; } }
+/* 换套不再用透明度过渡（配合解码完成后再换 src，避免闪一下） */
 .anniv-art { background: linear-gradient(180deg, rgba(255,255,255,.05), transparent 60%), var(--bg3) !important; }
 /* 11 周年立绘是透明背景的全身图，卡片里略微放大以免人物太小；从顶端起放大，保证不切头 */
 .img-wrap.anniv-art .kv-img { transform: scale(1.06); transform-origin: 50% 0%; }

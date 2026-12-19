@@ -72,7 +72,7 @@ Our Notes  https://ournotes-wiki.xyz/img/{characters-full|characters|bands|bands
 |---|---|
 | `common.mjs` | 路径常量、限速 `politeFetch`、SHA-256、JSON 读写、`data/manifest.json` 清单 |
 | `html-utils.mjs` | 零依赖 HTML 解析助手（`cards` / `kv` / `table` / `ids` / `strip`），供 Our Notes 抓取脚本使用 |
-| `serve.mjs` | 零依赖静态服务：`node scripts/serve.mjs [port] [--local] [--host <addr>]`。默认监听 `0.0.0.0` 并打印全部局域网 IPv4 地址，其他设备可直接打开；`--local` 只监听 127.0.0.1。含 MIME、目录穿越 / 隐藏目录 / `node_modules` 拦截、端口占用友好提示。局域网打不开时需在 Windows 防火墙放行 Node.js 的专用网络入站 |
+| `serve.mjs` | 零依赖静态服务：`node scripts/serve.mjs [port] [--local] [--host <addr>]`。默认监听 `0.0.0.0` 并打印全部局域网 IPv4 地址，其他设备可直接打开；`--local` 只监听 127.0.0.1。含 MIME、目录穿越 / 隐藏目录 / `node_modules` 拦截、端口占用友好提示；响应带 `ETag` / `Last-Modified` + `Cache-Control: no-cache`，重复请求命中即 304（换立绘套装时复用缓存、不重复传图）。局域网打不开时需在 Windows 防火墙放行 Node.js 的专用网络入站 |
 | `import-anniv.mjs` | `npm run import:anniv`（`node scripts/import-anniv.mjs [zip路径]`）：从官网 11 周年素材归档包**离线**解包 60 张 1100×1400 WebP 立绘到 `assets/img/anniv/`、12 张官方无损 LOGO 到 `assets/img/logos-official/`，按罗马字 slug 自动映射到项目角色 ID 并写 `data/raw/anniv.json`；之后须 `npm run build` 生成 `assets/data/anniv.js`。仅 Node 标准库（自带 ZIP store/deflate 解码，中文目录名按 GBK 解）；少数艺名 / 别名在脚本内 `ALIASES` 表。只保留 WebP（与 PNG 近无损、体积约 1/3）。素材版权归 © BanG Dream! Project / © Bushiroad Inc.，见 NOTICE.md |
 
 ---

@@ -47,12 +47,24 @@ const server = http.createServer((req, res) => {
   if (!file.startsWith(ROOT)) { res.writeHead(403).end('Forbidden'); return; }
   fs.stat(file, (err, st) => {
     if (err || !st.isFile()) { res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }).end('404 ' + p); return; }
+    // 始终校验新鲜度（no-cache）但不重复传文件体：ETag / Last-Modified 命中即 304，
+    // 让「原立绘 ↔ 11周年」反复切换、以及页面内预热下一套时直接用缓存。
+    const etag = 'W/"' + st.size.toString(36) + '-' + Math.floor(st.mtimeMs).toString(36) + '"';
+    const lastMod = st.mtime.toUTCString();
+    const inm = req.headers['if-none-match'];
+    if (inm && inm.split(',').some(t => t.trim() === etag)) {
+      res.writeHead(304, { ETag: etag, 'Last-Modified': lastMod, 'Cache-Control': 'no-cache' }).end();
+      return;
+    }
     res.writeHead(200, {
       'Content-Type': MIME[path.extname(file).toLowerCase()] || 'application/octet-stream',
       'Content-Length': st.size,
       'Cache-Control': 'no-cache',
+      ETag: etag,
+      'Last-Modified': lastMod,
       'X-Content-Type-Options': 'nosniff',
     });
+    if (req.method === 'HEAD') { res.end(); return; }
     fs.createReadStream(file).pipe(res);
   });
 });

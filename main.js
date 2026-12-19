@@ -153,11 +153,78 @@ function artSwapBtn(c) {
   const [a, b] = portraitPair(c);
   return a !== b ? '<button class="art-swap" data-act="art-swap" data-id="' + esc(String(c.id)) + '" data-tip="' + esc(u('art.swap')) + '" aria-label="' + esc(u('art.swap')) + '">⇄</button>' : '';
 }
+/** 这张 <img> 当前应显示的立绘地址（按全局套装 / 单条目覆盖实时计算，用于丢弃过期解码任务） */
+function portraitSrcForImg(img) {
+  const set = img.dataset.pkey === undefined ? activePortraitSet : artSetOf(img.dataset.pkey);
+  return (set === 'anniv' ? img.dataset.pb : img.dataset.pa) || img.dataset.pa;
+}
+/* ---- 换套不闪：先让浏览器把目标图 decode 完，旧图继续显示，解码完成后再原子替换 src ----
+ * 直接改 src 会立刻清空旧像素，新图下载 / 解码期间卡片会闪白或闪灰；这里提前解码再替换。
+ * 并发限制 6，屏幕外的 lazy 图不预解码（交给原浏览器懒加载）；切换途中若又切回，过期任务自动丢弃。 */
+const swapPending = new WeakMap();
+const swapQueue = [];
+let swapActive = 0;
+const SWAP_CONCURRENCY = 12;   // 首屏可见卡片通常 6–10 张，一次并行解码完，冷切换不用分两批
+function queuePortraitSwap(img, src) {
+  if (!src || img.getAttribute('src') === src || swapPending.get(img) === src) return;
+  const loaded = img.complete && img.naturalWidth > 0;
+  const r = img.getBoundingClientRect();
+  const near = r.width > 0 && r.bottom > -innerHeight * 0.4 && r.top < innerHeight * 1.4 && r.right > -200 && r.left < innerWidth + 200;
+  if (img.loading === 'lazy' && !loaded && !near) { img.setAttribute('src', src); return; }
+  swapPending.set(img, src);
+  swapQueue.push({ img, src });
+  pumpSwapQueue();
+}
+function pumpSwapQueue() {
+  while (swapActive < SWAP_CONCURRENCY && swapQueue.length) {
+    const job = swapQueue.shift();
+    if (!job.img.isConnected || portraitSrcForImg(job.img) !== job.src || job.img.getAttribute('src') === job.src) {
+      if (swapPending.get(job.img) === job.src) swapPending.delete(job.img);
+      continue;
+    }
+    swapActive++;
+    const pre = new Image();
+    let done = false;
+    const finish = () => {
+      if (done) return; done = true; swapActive--;
+      if (job.img.isConnected && portraitSrcForImg(job.img) === job.src && job.img.getAttribute('src') !== job.src) {
+        job.img.setAttribute('src', job.src);
+      }
+      if (swapPending.get(job.img) === job.src) swapPending.delete(job.img);
+      pumpSwapQueue();
+    };
+    pre.decoding = 'async';
+    pre.src = job.src;
+    if (pre.decode) pre.decode().then(finish, finish);
+    else { pre.onload = finish; pre.onerror = finish; }
+  }
+}
+/** 自动轮播时，空闲 600ms 后预热「屏幕上可见立绘」的另一套图：拉字节 + 提前解码并短暂保留引用，
+ *  下一次自动 / 手动切换时直接命中解码缓存，几乎瞬时；屏幕外不预热，避免白耗流量与内存。 */
+let artWarmTimer = null, artWarmRefs = [];
+function warmNextArtSet() {
+  clearTimeout(artWarmTimer);
+  if (SETTINGS.portraitSet !== 'auto') return;
+  artWarmTimer = setTimeout(() => {
+    if (SETTINGS.portraitSet !== 'auto') return;
+    artWarmRefs = [];
+    $$('.portrait-swap').forEach(img => {
+      const r = img.getBoundingClientRect();
+      if (!r.width || r.bottom < -100 || r.top > innerHeight + 200) return;
+      const other = (artSetOf(img.dataset.pkey) === 'anniv' ? img.dataset.pa : img.dataset.pb);
+      if (!other || other === portraitSrcForImg(img)) return;
+      const pre = new Image(); pre.decoding = 'async';
+      pre.src = other; artWarmRefs.push(pre);
+      if (pre.decode) pre.decode().catch(() => {});
+    });
+    setTimeout(() => { artWarmRefs = []; }, 20000);   // 覆盖至少一次自动轮播；之后交给浏览器缓存
+  }, 600);
+}
 function applyPortraitSet() {
   $$('.portrait-swap').forEach(img => {
     const key = img.dataset.pkey, set = artSetOf(key), ov = ART_OVERRIDES.has(key);
     const src = (set === 'anniv' ? img.dataset.pb : img.dataset.pa) || img.dataset.pa;
-    if (src && img.getAttribute('src') !== src) img.setAttribute('src', src);
+    if (src && img.getAttribute('src') !== src) queuePortraitSwap(img, src);
     img.classList.toggle('is-anniv', set === 'anniv');
     // 全身立绘从顶端裁切：11 周年图与 Our Notes 新团立绘都需要
     if (img.classList.contains('kv-img')) img.classList.toggle('kv-on', set === 'anniv' || /\/on\/characters-full\//.test(img.dataset.pa));
@@ -176,6 +243,7 @@ function applyPortraitSet() {
     btn.setAttribute('data-tip', u('art.swap'));
   });
   updateArtStatus();
+  warmNextArtSet();
 }
 /** 顶栏套装状态 + 轮播倒计时 / 进度条；每 200ms 由 artClock 刷新 */
 function updateArtProgress() {
@@ -1839,7 +1907,8 @@ document.addEventListener('click', ev => {
     case 'set': { const v = /^\d+$/.test(d.v) ? Number(d.v) : (d.v === 'true' ? true : d.v === 'false' ? false : d.v); setSetting(d.k, v); applyChrome(); route(); if (d.k === 'portraitSet' && v === 'auto') toast(u('art.autoOn')); break; }
     case 'art-now': rotateArtNow(); if (state.route.startsWith('#/settings')) route(); break;
     case 'art-cycle': {
-      if (ev.shiftKey) { rotateArtNow(); break; }
+      // 轮播时：点进度条 / 倒计时数字 / Shift+点击 = 立即换一套；点其余部分仍是循环切换套装
+      if (ev.shiftKey || (SETTINGS.portraitSet === 'auto' && ev.target.closest?.('#artProgress, #artStatusCount'))) { rotateArtNow(); break; }
       const next = ART_SETS[(ART_SETS.indexOf(SETTINGS.portraitSet) + 1) % ART_SETS.length];
       setSetting('portraitSet', next); applyChrome();
       toast(next === 'auto' ? u('art.autoOn') : u('art.set') + ': ' + u(next === 'anniv' ? 'art.anniv' : 'art.classic'));

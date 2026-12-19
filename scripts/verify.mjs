@@ -246,13 +246,18 @@ const artStat = () => page.evaluate(() => ({
 let art = await artStat();
 ok('E 初始为原立绘套装', art.set === 'classic' && art.cards === 60 && art.anniv === 0 && art.swap === 60, JSON.stringify(art));
 ok('E 官方无损 LOGO 全团生效', art.logos > 0 && art.logos === art.logosOfficial, `${art.logosOfficial}/${art.logos}`);
-await page.click('#artStatus'); await page.waitForTimeout(200);
+// 换套改为「解码完成再替换 src」，所以等目标套装全部替换完成再断言（不是同步瞬时完成）
+const waitAnniv = want => page.waitForFunction(n => {
+  const a = [...document.querySelectorAll('.char-card .kv-img')];
+  return a.length > 0 && a.filter(i => i.getAttribute('src').includes('/anniv/')).length === n;
+}, want, { timeout: 10000 });
+await page.click('#artStatus'); await waitAnniv(60);
 art = await artStat();
 ok('E 全站同步切到 11周年', art.set === 'anniv' && art.anniv === art.cards, JSON.stringify(art));
-await page.locator('.char-card .art-swap').first().click(); await page.waitForTimeout(120);
+await page.locator('.char-card .art-swap').first().click(); await waitAnniv(59);
 art = await artStat();
 ok('E 单条目手动切换只影响一张', art.anniv === art.cards - 1, `${art.anniv}/${art.cards}`);
-await page.locator('.char-card .art-swap').first().click();
+await page.locator('.char-card .art-swap').first().click(); await waitAnniv(60);
 await page.evaluate(() => setSetting('autoInterval', 6));
 await page.click('#artStatus'); await page.waitForTimeout(150);
 art = await artStat();
@@ -289,17 +294,47 @@ const progress = () => page.evaluate(() => ({
 }));
 const p1 = await progress(); await page.waitForTimeout(700); const p2 = await progress();
 ok('F 顶栏轮播进度条与倒计时', p1.auto && p2.auto && p2.width > p1.width && /^\d+s$/.test(p2.count) && /\d+/.test(p2.tip), JSON.stringify({ p1, p2 }));
+// 一键换套：⏭ 按钮 / 点进度条；换套瞬间旧图必须仍在（解码完成后才替换 src）
+const nextShown = await page.evaluate(() => getComputedStyle(document.querySelector('#artNext')).display !== 'none');
+ok('F 轮播时显示 ⏭ 一键换套按钮', nextShown);
+await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(150);
+const flashProbe = await page.evaluate(() => {
+  let imgs = [...document.querySelectorAll('.char-card .kv-img')].filter(i => { const r = i.getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; });
+  if (imgs.length < 2) imgs = [...document.querySelectorAll('.char-card .kv-img')].slice(0, 8);
+  const before = imgs.map(i => i.getAttribute('src'));
+  const textBefore = document.querySelector('#artStatusText').textContent;
+  document.querySelector('#artNext').click();
+  const afterSync = imgs.map(i => i.getAttribute('src'));
+  return { n: imgs.length, changedSync: afterSync.filter((s, i) => s !== before[i]).length,
+    loaded: imgs.filter(i => i.complete && i.naturalWidth > 0).length,
+    textBefore, textAfter: document.querySelector('#artStatusText').textContent };
+});
+ok('F 一键换套同步不闪（旧图保持显示且已加载）', flashProbe.n >= 4 && flashProbe.changedSync === 0 && flashProbe.loaded === flashProbe.n && flashProbe.textBefore !== flashProbe.textAfter, JSON.stringify(flashProbe));
+await page.waitForTimeout(1600);
+const swapped = await page.evaluate(() => {
+  const imgs = [...document.querySelectorAll('.char-card .kv-img')];
+  return { total: imgs.length, classic: imgs.filter(i => !i.getAttribute('src').includes('/anniv/')).length, broken: imgs.filter(i => i.complete && i.naturalWidth === 0).length };
+});
+ok('F 解码完成后全站切到目标套装', swapped.total === 60 && swapped.classic === 60 && swapped.broken === 0, JSON.stringify(swapped));
+const barHit = await page.evaluate(() => { const r = document.querySelector('#artProgress').getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, before: document.querySelector('#artStatusText').textContent }; });
+await page.mouse.click(barHit.x, barHit.y); await page.waitForTimeout(150);
+const afterBar = await page.evaluate(() => document.querySelector('#artStatusText').textContent);
+ok('F 点进度条立即换一套', afterBar !== barHit.before, barHit.before + ' → ' + afterBar);
+await page.waitForTimeout(1600);
+const swapped2 = await page.evaluate(() => { const imgs = [...document.querySelectorAll('.char-card .kv-img')]; return { anniv: imgs.filter(i => i.getAttribute('src').includes('/anniv/')).length, total: imgs.length }; });
+ok('F 进度条换套同样等解码后替换', swapped2.total === 60 && swapped2.anniv === 60, JSON.stringify(swapped2));
 await page.goto(BASE + '#/settings', { waitUntil: 'networkidle' });
 await page.click('[data-act="set"][data-k="portraitSet"][data-v="classic"]'); await page.waitForTimeout(120);
 const pOff = await progress();
 ok('F 关闭轮播后指引隐藏', !pOff.auto && pOff.width === 0 && pOff.count === '', JSON.stringify(pOff));
+ok('F 非轮播时隐藏 ⏭ 按钮', await page.evaluate(() => getComputedStyle(document.querySelector('#artNext')).display === 'none'));
 await page.evaluate(() => setSetting('portraitSet', 'auto'));
 await page.goto(BASE + '#/settings', { waitUntil: 'networkidle' });
 const beforeNow = await page.evaluate(() => document.querySelector('#artStatusText').textContent);
 await page.click('[data-act="art-now"]'); await page.waitForTimeout(150);
 const afterNow = await page.evaluate(() => document.querySelector('#artStatusText').textContent);
 ok('F 设置页立即换一套', beforeNow !== afterNow && (await page.locator('#setArtStatus').count()) === 1, beforeNow + ' → ' + afterNow);
-const newKeys = ['art.status', 'art.autoHint', 'art.autoTip', 'art.autoOn', 'art.now', 'art.nowHint', 'cmd.artNext', 'set.logoAdapt', 'set.logoAdaptHint'];
+const newKeys = ['art.status', 'art.autoHint', 'art.autoTip', 'art.autoOn', 'art.now', 'art.nowHint', 'art.nextTip', 'cmd.artNext', 'set.logoAdapt', 'set.logoAdaptHint'];
 const dictMissing = await page.evaluate(keys => keys.flatMap(k => ['zh-CN', 'zh-TW', 'ja', 'en', 'ko'].filter(l => !ATLAS.ui[l][k]).map(l => l + ':' + k)), newKeys);
 ok('F 新增字典键五语齐全', dictMissing.length === 0, dictMissing.join(','));
 await page.goto(BASE + '#/settings', { waitUntil: 'networkidle' });
