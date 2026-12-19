@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CiRCLE 年譜 — BanG Dream! 世界观与现实双线编年史，12 团聚焦视图、60 人生日倒计时、Live 档案与完整参考文献。">
+<title>CiRCLE 年譜 · BanG Dream! 双线编年史</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="assets/img/marks/poppin-party.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#/home" aria-label="CiRCLE 年譜 首页">
+    <span class="brand-mark"><img src="assets/img/marks/poppin-party.svg" alt=""></span>
+    <span class="brand-text">
+      <strong data-i18n="site.title">CiRCLE 年譜</strong>
+      <small data-i18n="site.sub">BanG Dream! 双线编年史</small>
+    </span>
+  </a>
+  <div class="topbar-tools">
+    <button id="searchBtn" class="tool-btn" type="button" title="Ctrl / ⌘ + K"><span class="tool-ico">⌕</span><span class="tool-label" data-i18n="ctl.search">全站搜索</span><kbd>Ctrl K</kbd></button>
+    <div class="seg" id="langSwitch" role="group" aria-label="Language"></div>
+    <div class="seg seg-icon" id="themeSwitch" role="group" aria-label="Theme">
+      <button type="button" data-theme-val="light" title="白天">☀</button>
+      <button type="button" data-theme-val="dark" title="黑夜">☾</button>
+      <button type="button" data-theme-val="system" title="跟随系统">◐</button>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-scroll">
+      <p class="side-label" data-i18n="nav.section">档案目录</p>
+      <nav class="side-nav" id="sideNav"></nav>
+      <p class="side-label side-label-gap" data-i18n="band.pick">选择一支乐队</p>
+      <div class="side-bands" id="sideBands"></div>
+      <div class="side-foot">
+        <span class="stamp stamp-small" data-i18n="site.edition">非官方 · 非营利 · 粉丝资料整理</span>
+        <p id="dataVersion"></p>
+        <p class="tiny" data-i18n="src.disclaimer">资料可能不完整或过时；购票与出行请以官方公告为准。</p>
+      </div>
+    </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+
+<div class="overlay" id="searchOverlay" hidden>
+  <div class="overlay-backdrop" data-close-overlay></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="search-head"><span class="tool-ico">⌕</span><input id="searchInput" type="search" autocomplete="off" spellcheck="false"><button class="x" type="button" data-close-overlay aria-label="close">×</button></div>
+    <p class="search-hint" data-i18n="ctl.searchHint">搜索条目、人物、演出… （Ctrl / ⌘ + K）</p>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<div class="overlay" id="personOverlay" hidden>
+  <div class="overlay-backdrop" data-close-overlay></div>
+  <div class="person-panel" role="dialog" aria-modal="true" aria-label="Character"><div id="personBody"></div></div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="assets/data/i18n.js"></script>
+<script src="assets/data/core.js"></script>
+<script src="assets/data/timeline.js"></script>
+<script src="assets/data/lives.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

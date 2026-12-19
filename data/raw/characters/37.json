@@ -1,0 +1,184 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "千早 愛音",
+    "Anon Chihaya",
+    "千早 愛音",
+    "千早 爱音",
+    null
+  ],
+  "firstName": [
+    "愛音",
+    "Anon",
+    "愛音",
+    "爱音",
+    null
+  ],
+  "lastName": [
+    "千早",
+    "Chihaya",
+    "千早",
+    "千早",
+    null
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 45,
+  "colorCode": "#FF8899",
+  "sdAssetBundleName": "00037",
+  "defaultCostumeId": 1787,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 37,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00037_2023",
+            "live2dAssetBundleName": "037_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 37,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00137",
+            "live2dAssetBundleName": "037_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 37,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00037_2023",
+            "live2dAssetBundleName": "037_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 37,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00137_summer",
+            "live2dAssetBundleName": "037_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 37,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00037_2023",
+            "live2dAssetBundleName": "037_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 37,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00137",
+            "live2dAssetBundleName": "037_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 37,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00037_2023",
+            "live2dAssetBundleName": "037_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 37,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00137",
+            "live2dAssetBundleName": "037_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "ちはや あのん",
+    "　",
+    "Anon Chihaya",
+    "Chihaya Anon",
+    null
+  ],
+  "profile": {
+    "characterVoice": [
+      "立石凛",
+      "Rin Tateishi",
+      "立石凛",
+      "立石凛",
+      null
+    ],
+    "favoriteFood": [
+      "フルーツサンド、スモークサーモン",
+      "Fruit sandwich, smoked salmon",
+      "水果三明治、煙燻鮭魚",
+      "水果三明治、烟熏三文鱼",
+      null
+    ],
+    "hatedFood": [
+      "梅干し",
+      "Pickled plums",
+      "梅干",
+      "梅干",
+      null
+    ],
+    "hobby": [
+      "美容系動画のチェック",
+      "Watching beauty-related videos",
+      "看美容類影片",
+      "查看美容方面的视频",
+      null
+    ],
+    "selfIntroduction": [
+      "持ち前の明るい性格と社交性の高さで、人を惹きつける女の子。中学時代はクラスの人気者で、生徒会長を務めていた。留学するはずだったが、とある事情により、羽丘女子学園に編入することになった。その行動力で、バンドを動かすキーパーソン。",
+      "A girl who attracts people with her cheerful personality and high sociability. She was popular in her middle school days and served as the student council president. Although she was supposed to study abroad, she decided to transfer to Haneoka Girls' Academy due to certain circumstances. She is the driving force who pushes the band forward with her strong initiative.",
+      "因天生開朗的個性和高社交性，是名很吸引人的女孩。國中時期就是班上受歡迎的人物，擔任學生會長。原本要去留學，但因為某件事情，最終轉入了羽丘女子學園。他用自己的行動力讓樂團動起來，是樂團的關鍵人物。",
+      "有着与生俱来的开朗性格与很强的社交能力，是个讨人喜欢的女孩子。中学时代在班上很受欢迎，担任学生会会长。原本计划去留学，但因为某些原因，最后转学到了羽丘女子学园。凭借积极的行动力，她成为了引领乐队前进的关键人物。",
+      null
+    ],
+    "school": [
+      "羽丘女子学園",
+      "Haneoka Girls' Academy",
+      "羽丘女子學園",
+      "羽丘女子学园",
+      null
+    ],
+    "schoolCls": [
+      "A組",
+      "A",
+      "A組",
+      "A班",
+      null
+    ],
+    "schoolYear": [
+      "高校1年生",
+      "High School 1st-Year",
+      "高中1年級",
+      "高中1年级",
+      null
+    ],
+    "part": "guitar",
+    "birthday": "968342400000",
+    "constellation": "virgo",
+    "height": 160
+  }
+}

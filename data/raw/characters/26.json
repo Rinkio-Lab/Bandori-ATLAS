@@ -1,0 +1,260 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "倉田 ましろ",
+    "Mashiro Kurata",
+    "倉田 真白",
+    "仓田 真白",
+    "쿠라타 마시로"
+  ],
+  "firstName": [
+    "ましろ",
+    "Mashiro",
+    "真白",
+    "真白",
+    "마시로"
+  ],
+  "lastName": [
+    "倉田",
+    "Kurata",
+    "倉田",
+    "仓田",
+    "쿠라타"
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 21,
+  "colorCode": "#6677CC",
+  "sdAssetBundleName": "00026",
+  "defaultCostumeId": 1633,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 26,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00026_2023",
+            "live2dAssetBundleName": "026_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00126",
+            "live2dAssetBundleName": "026_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00026_casual_summer_2023",
+            "live2dAssetBundleName": "026_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00126_summer",
+            "live2dAssetBundleName": "026_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00026_casual_winter_2023",
+            "live2dAssetBundleName": "026_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00126",
+            "live2dAssetBundleName": "026_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00026_casual_winter_2023",
+            "live2dAssetBundleName": "026_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00126",
+            "live2dAssetBundleName": "026_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 26,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00026",
+            "live2dAssetBundleName": "026_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00126",
+            "live2dAssetBundleName": "026_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00026_casual_summer",
+            "live2dAssetBundleName": "026_casual_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00126_summer",
+            "live2dAssetBundleName": "026_school_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00026_casual_winter",
+            "live2dAssetBundleName": "026_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00126",
+            "live2dAssetBundleName": "026_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00026_casual_winter",
+            "live2dAssetBundleName": "026_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 26,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00126",
+            "live2dAssetBundleName": "026_school_winter",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "くらた ましろ",
+    "　",
+    "Kurata Mashiro",
+    "Kurata Mashiro",
+    "쿠라타 마시로"
+  ],
+  "profile": {
+    "characterVoice": [
+      "進藤あまね",
+      "Amane Shindo",
+      "進藤天音",
+      "进藤天音",
+      "신도 아마네"
+    ],
+    "favoriteFood": [
+      "ビーフシチュー",
+      "Beef stew",
+      "牛肉奶油燉菜",
+      "炖牛肉",
+      "비프 스튜"
+    ],
+    "hatedFood": [
+      "ほうれん草、グリンピース、にんじん 子どもが嫌いな食べ物は大体苦手",
+      "Spinach, green peas, carrots, most foods disliked by children",
+      "菠菜、豌豆、紅蘿蔔、小孩子討厭的食材基本上都不喜歡",
+      "菠菜、青豌豆、胡萝卜。小孩子讨厌的食物基本上都不喜欢",
+      "시금치, 완두콩, 당근 \n어린아이가 싫어하는 음식 대부분에 약함"
+    ],
+    "hobby": [
+      "編み物",
+      "Knitting",
+      "編織",
+      "编织",
+      "뜨개질"
+    ],
+    "selfIntroduction": [
+      "大人しく控えめな、Morfonicaのボーカル担当。１年生のときと比べて、少しずつ自信はつけてきたものの、その後ろ向きな性格は今も健在。バンドの作詞も担当。感性がとても豊かで、自らの空想世界に浸ることも多い。",
+      "Morfonica's quiet and meek vocalist and lyricist. While she has built up more confidence than when she was a first-year, she remains prone to being negative. She vividly experiences the world through her feelings and often finds herself lost in her imagination.",
+      "安靜內斂的女孩，Morfonica的主唱。雖然和高一時相較之下已經漸漸有了自信，但消極的個性還是沒變。也負責為樂團作詞。感性十分豐沛，常常沉浸在自己的幻想世界裡。",
+      "性格温顺乖巧，担任Morfonica的主唱。虽然比起一年级的时候，逐渐有了一些自信，但消极的性格仍然没有改变。在乐队中负责作词，感性丰富，经常会沉迷于自己的空想世界中。",
+      "얌전하고 소극적인 여자아이. 명문 학교인 츠키노모리를 동경해 입학했지만 재능 넘치는 주변 학생들에게 압도당한다. \n그래서 우울한 나날을 보냈지만 밴드와 만나 긍정적으로 변하고 있다. \n밴드에서는 작사를 담당. 상상력이 풍부해서 공상에 빠지는 버릇도 있다."
+    ],
+    "school": [
+      "月ノ森女子学園",
+      "Tsukinomori Girls' Academy",
+      "月森女子學園",
+      "月之森女子学园",
+      "tsukinomori_high"
+    ],
+    "schoolCls": [
+      "A組",
+      "A",
+      "A組",
+      "A班",
+      "A반"
+    ],
+    "schoolYear": [
+      "高校2年生",
+      "High School 2nd-Year",
+      "高中2年級",
+      "高中2年级",
+      1
+    ],
+    "part": "vocal",
+    "birthday": "950886000000",
+    "constellation": "pisces",
+    "height": 154
+  }
+}

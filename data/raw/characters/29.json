@@ -1,0 +1,260 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "二葉 つくし",
+    "Tsukushi Futaba",
+    "二葉 筑紫",
+    "二叶 筑紫",
+    "후타바 츠쿠시"
+  ],
+  "firstName": [
+    "つくし",
+    "Tsukushi",
+    "筑紫",
+    "筑紫",
+    "츠쿠시"
+  ],
+  "lastName": [
+    "二葉",
+    "Futaba",
+    "二葉",
+    "二叶",
+    "후타바"
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 21,
+  "colorCode": "#EE7788",
+  "sdAssetBundleName": "00029",
+  "defaultCostumeId": 1636,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 29,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00029_2023",
+            "live2dAssetBundleName": "029_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00129",
+            "live2dAssetBundleName": "029_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00029_casual_summer_2023",
+            "live2dAssetBundleName": "029_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00129_summer",
+            "live2dAssetBundleName": "029_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00029_casual_winter_2023",
+            "live2dAssetBundleName": "029_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00129",
+            "live2dAssetBundleName": "029_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00029_casual_winter_2023",
+            "live2dAssetBundleName": "029_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00129",
+            "live2dAssetBundleName": "029_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 29,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00029",
+            "live2dAssetBundleName": "029_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00129",
+            "live2dAssetBundleName": "029_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00029_casual_summer",
+            "live2dAssetBundleName": "029_casual_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00129_summer",
+            "live2dAssetBundleName": "029_school_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00029_casual_winter",
+            "live2dAssetBundleName": "029_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00129",
+            "live2dAssetBundleName": "029_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00029_casual_winter",
+            "live2dAssetBundleName": "029_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 29,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00129",
+            "live2dAssetBundleName": "029_school_winter",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "ふたば つくし",
+    "　",
+    "Futaba Tsukushi",
+    "Futaba Tsukushi",
+    "후타바 츠쿠시"
+  ],
+  "profile": {
+    "characterVoice": [
+      "mika",
+      "mika",
+      "mika",
+      "mika",
+      "mika"
+    ],
+    "favoriteFood": [
+      "お母さんのカレー",
+      "Her mother's curry",
+      "媽媽特製咖哩",
+      "妈妈做的咖喱",
+      "엄마의 카레"
+    ],
+    "hatedFood": [
+      "みどりの野菜",
+      "Green vegetables",
+      "綠色蔬菜",
+      "绿色蔬菜",
+      "녹색 채소"
+    ],
+    "hobby": [
+      "ヘアアレンジ",
+      "Hairstyling",
+      "髮型",
+      "打理头发",
+      "헤어 어레인지"
+    ],
+    "selfIntroduction": [
+      "いつも自信満々な、Morfonicaのリーダー。できないことにも背伸びをして挑戦し、失敗することが多かったが、現在は今できることと向き合うようになった。いつか胸を張って輝ける自分になれるように邁進中。",
+      "Morfonica's confident leader. She used to try to do things that were beyond her and often failed as a result, but she has learned to focus on what she can do. She's trying to become someone who can shine with pride.",
+      "總是自信滿滿的女孩，Morfonica的團長。喜歡做自己實力還不足以應付的挑戰，也時常失敗，不過現在願意肯定能力所及範圍內能做到的努力了。為了要抬頭挺胸成為心目中閃耀的自己，現正努力邁進中。",
+      "总是自信满满的Morfonica的队长。面对做不到的事也会努力进行挑战，而且经常失败，现在开始转为专注于能够做到的事。正在为了成为能昂首挺胸散发光芒的自己而努力。",
+      "늘 자신만만한 학급 반장. 밴드 리더로서 모두의 모범이 되도록 노력하지만, 덜렁대며 조금 얼빠진 면도 가끔 보인다. \n똑 부러지고 남들이 의지할 만한 사람이 되려고 분투 중이다."
+    ],
+    "school": [
+      "月ノ森女子学園",
+      "Tsukinomori Girls' Academy",
+      "月森女子學園",
+      "月之森女子学园",
+      "tsukinomori_high"
+    ],
+    "schoolCls": [
+      "B組",
+      "B",
+      "B組",
+      "B班",
+      "A반"
+    ],
+    "schoolYear": [
+      "高校2年生",
+      "High School 2nd-Year",
+      "高中2年級",
+      "高中2年级",
+      1
+    ],
+    "part": "drum",
+    "birthday": "968943600000",
+    "constellation": "virgo",
+    "height": 150
+  }
+}

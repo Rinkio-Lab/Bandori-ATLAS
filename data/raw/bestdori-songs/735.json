@@ -1,0 +1,485 @@
+{
+  "bgmId": "bgm735",
+  "bgmFile": "735_egaku_mirai",
+  "tag": "normal",
+  "bandId": 45,
+  "achievements": [
+    {
+      "musicId": 735,
+      "achievementType": "combo_easy",
+      "rewardType": "coin",
+      "quantity": 5000
+    },
+    {
+      "musicId": 735,
+      "achievementType": "combo_expert",
+      "rewardType": "coin",
+      "quantity": 20000
+    },
+    {
+      "musicId": 735,
+      "achievementType": "combo_hard",
+      "rewardType": "coin",
+      "quantity": 15000
+    },
+    {
+      "musicId": 735,
+      "achievementType": "combo_normal",
+      "rewardType": "coin",
+      "quantity": 10000
+    },
+    {
+      "musicId": 735,
+      "achievementType": "combo_special",
+      "rewardType": "coin",
+      "quantity": 20000
+    },
+    {
+      "musicId": 735,
+      "achievementType": "full_combo_easy",
+      "rewardType": "coin",
+      "quantity": 10000
+    },
+    {
+      "musicId": 735,
+      "achievementType": "full_combo_expert",
+      "rewardType": "star",
+      "quantity": 50
+    },
+    {
+      "musicId": 735,
+      "achievementType": "full_combo_hard",
+      "rewardType": "star",
+      "quantity": 50
+    },
+    {
+      "musicId": 735,
+      "achievementType": "full_combo_normal",
+      "rewardType": "coin",
+      "quantity": 20000
+    },
+    {
+      "musicId": 735,
+      "achievementType": "full_combo_special",
+      "rewardType": "star",
+      "quantity": 50
+    },
+    {
+      "musicId": 735,
+      "achievementType": "score_rank_a",
+      "rewardType": "practice_ticket",
+      "rewardId": 2,
+      "quantity": 1
+    },
+    {
+      "musicId": 735,
+      "achievementType": "score_rank_b",
+      "rewardType": "practice_ticket",
+      "rewardId": 2,
+      "quantity": 1
+    },
+    {
+      "musicId": 735,
+      "achievementType": "score_rank_c",
+      "rewardType": "practice_ticket",
+      "rewardId": 2,
+      "quantity": 1
+    },
+    {
+      "musicId": 735,
+      "achievementType": "score_rank_s",
+      "rewardType": "star",
+      "quantity": 50
+    },
+    {
+      "musicId": 735,
+      "achievementType": "score_rank_ss",
+      "rewardType": "star",
+      "quantity": 50
+    }
+  ],
+  "jacketImage": [
+    "735_egaku_mirai"
+  ],
+  "seq": 818,
+  "musicTitle": [
+    "エガクミライ",
+    "Egakumirai",
+    "エガクミライ",
+    "エガクミライ",
+    null
+  ],
+  "ruby": [
+    "えがくみらい",
+    "egakumirai",
+    "えがくみらい",
+    "えがくみらい",
+    null
+  ],
+  "phonetic": [
+    "エカクミライ",
+    "egakumirai",
+    "エカクミライ",
+    "エカクミライ",
+    null
+  ],
+  "lyricist": [
+    "太志(Aqua Timez)",
+    "Futoshi (Aqua Timez)",
+    "太志(Aqua Timez)",
+    "太志(Aqua Timez)",
+    null
+  ],
+  "composer": [
+    "太志(Aqua Timez)",
+    "Futoshi (Aqua Timez)",
+    "太志(Aqua Timez)",
+    "太志(Aqua Timez)",
+    null
+  ],
+  "arranger": [
+    "大介(Aqua Timez)",
+    "Daisuke (Aqua Timez)",
+    "大介(Aqua Timez)",
+    "大介(Aqua Timez)",
+    null
+  ],
+  "howToGet": [
+    "楽曲プレゼントを受け取る",
+    "Accept from Gift Box",
+    "可於禮物箱中獲得的樂曲",
+    "暮春庆典追加歌曲",
+    null
+  ],
+  "publishedAt": [
+    "1758088800000",
+    "1791187200000",
+    "1775718000000",
+    "1777006800000",
+    null
+  ],
+  "closedAt": [
+    "4122068400000",
+    "4122100800000",
+    "4122072000000",
+    "4122072000000",
+    null
+  ],
+  "description": [
+    "タイアップ楽曲[太志(Aqua Timez)・大介(Aqua Timez)]",
+    "Tie-up Music \"Futoshi (Aqua Timez), Daisuke (Aqua Timez)\"",
+    "Tie-up樂曲[太志(Aqua Timez)・大介(Aqua Timez)]",
+    "TIE UP 歌曲[太志(Aqua Timez)・大介(Aqua Timez)]",
+    null
+  ],
+  "difficulty": {
+    "0": {
+      "playLevel": 6,
+      "multiLiveScoreMap": {
+        "2001": {
+          "musicId": 735,
+          "musicDifficulty": "easy",
+          "multiLiveDifficultyId": 2001,
+          "scoreS": 3213000,
+          "scoreA": 2142000,
+          "scoreB": 1071000,
+          "scoreC": 178500,
+          "multiLiveDifficultyType": "daredemo",
+          "scoreSS": 4284000,
+          "scoreSSS": 0
+        },
+        "2011": {
+          "musicId": 735,
+          "musicDifficulty": "easy",
+          "multiLiveDifficultyId": 2011,
+          "scoreS": 3213000,
+          "scoreA": 2142000,
+          "scoreB": 1071000,
+          "scoreC": 178500,
+          "multiLiveDifficultyType": "standard",
+          "scoreSS": 4284000,
+          "scoreSSS": 0
+        },
+        "2021": {
+          "musicId": 735,
+          "musicDifficulty": "easy",
+          "multiLiveDifficultyId": 2021,
+          "scoreS": 7497000,
+          "scoreA": 6426000,
+          "scoreB": 4641000,
+          "scoreC": 2499000,
+          "multiLiveDifficultyType": "grand",
+          "scoreSS": 8389500,
+          "scoreSSS": 0
+        },
+        "2031": {
+          "musicId": 735,
+          "musicDifficulty": "easy",
+          "multiLiveDifficultyId": 2031,
+          "scoreS": 9996000,
+          "scoreA": 8746500,
+          "scoreB": 7497000,
+          "scoreC": 4998000,
+          "multiLiveDifficultyType": "legend",
+          "scoreSS": 11245500,
+          "scoreSSS": 12495000
+        }
+      },
+      "notesQuantity": 1000,
+      "scoreC": 35700,
+      "scoreB": 214200,
+      "scoreA": 428400,
+      "scoreS": 642600,
+      "scoreSS": 856800
+    },
+    "1": {
+      "playLevel": 12,
+      "multiLiveScoreMap": {
+        "2001": {
+          "musicId": 735,
+          "musicDifficulty": "normal",
+          "multiLiveDifficultyId": 2001,
+          "scoreS": 3213000,
+          "scoreA": 2142000,
+          "scoreB": 1071000,
+          "scoreC": 178500,
+          "multiLiveDifficultyType": "daredemo",
+          "scoreSS": 4284000,
+          "scoreSSS": 0
+        },
+        "2011": {
+          "musicId": 735,
+          "musicDifficulty": "normal",
+          "multiLiveDifficultyId": 2011,
+          "scoreS": 3213000,
+          "scoreA": 2142000,
+          "scoreB": 1071000,
+          "scoreC": 178500,
+          "multiLiveDifficultyType": "standard",
+          "scoreSS": 4284000,
+          "scoreSSS": 0
+        },
+        "2021": {
+          "musicId": 735,
+          "musicDifficulty": "normal",
+          "multiLiveDifficultyId": 2021,
+          "scoreS": 7497000,
+          "scoreA": 6426000,
+          "scoreB": 4641000,
+          "scoreC": 2499000,
+          "multiLiveDifficultyType": "grand",
+          "scoreSS": 8389500,
+          "scoreSSS": 0
+        },
+        "2031": {
+          "musicId": 735,
+          "musicDifficulty": "normal",
+          "multiLiveDifficultyId": 2031,
+          "scoreS": 9996000,
+          "scoreA": 8746500,
+          "scoreB": 7497000,
+          "scoreC": 4998000,
+          "multiLiveDifficultyType": "legend",
+          "scoreSS": 11245500,
+          "scoreSSS": 12495000
+        }
+      },
+      "notesQuantity": 1000,
+      "scoreC": 35700,
+      "scoreB": 214200,
+      "scoreA": 428400,
+      "scoreS": 642600,
+      "scoreSS": 856800
+    },
+    "2": {
+      "playLevel": 18,
+      "multiLiveScoreMap": {
+        "2001": {
+          "musicId": 735,
+          "musicDifficulty": "hard",
+          "multiLiveDifficultyId": 2001,
+          "scoreS": 3213000,
+          "scoreA": 2142000,
+          "scoreB": 1071000,
+          "scoreC": 178500,
+          "multiLiveDifficultyType": "daredemo",
+          "scoreSS": 4284000,
+          "scoreSSS": 0
+        },
+        "2011": {
+          "musicId": 735,
+          "musicDifficulty": "hard",
+          "multiLiveDifficultyId": 2011,
+          "scoreS": 3213000,
+          "scoreA": 2142000,
+          "scoreB": 1071000,
+          "scoreC": 178500,
+          "multiLiveDifficultyType": "standard",
+          "scoreSS": 4284000,
+          "scoreSSS": 0
+        },
+        "2021": {
+          "musicId": 735,
+          "musicDifficulty": "hard",
+          "multiLiveDifficultyId": 2021,
+          "scoreS": 7497000,
+          "scoreA": 6426000,
+          "scoreB": 4641000,
+          "scoreC": 2499000,
+          "multiLiveDifficultyType": "grand",
+          "scoreSS": 8389500,
+          "scoreSSS": 0
+        },
+        "2031": {
+          "musicId": 735,
+          "musicDifficulty": "hard",
+          "multiLiveDifficultyId": 2031,
+          "scoreS": 9996000,
+          "scoreA": 8746500,
+          "scoreB": 7497000,
+          "scoreC": 4998000,
+          "multiLiveDifficultyType": "legend",
+          "scoreSS": 11245500,
+          "scoreSSS": 12495000
+        }
+      },
+      "notesQuantity": 1000,
+      "scoreC": 35700,
+      "scoreB": 214200,
+      "scoreA": 428400,
+      "scoreS": 642600,
+      "scoreSS": 856800
+    },
+    "3": {
+      "playLevel": 24,
+      "multiLiveScoreMap": {
+        "2001": {
+          "musicId": 735,
+          "musicDifficulty": "expert",
+          "multiLiveDifficultyId": 2001,
+          "scoreS": 3213000,
+          "scoreA": 2142000,
+          "scoreB": 1071000,
+          "scoreC": 178500,
+          "multiLiveDifficultyType": "daredemo",
+          "scoreSS": 4284000,
+          "scoreSSS": 0
+        },
+        "2011": {
+          "musicId": 735,
+          "musicDifficulty": "expert",
+          "multiLiveDifficultyId": 2011,
+          "scoreS": 3213000,
+          "scoreA": 2142000,
+          "scoreB": 1071000,
+          "scoreC": 178500,
+          "multiLiveDifficultyType": "standard",
+          "scoreSS": 4284000,
+          "scoreSSS": 0
+        },
+        "2021": {
+          "musicId": 735,
+          "musicDifficulty": "expert",
+          "multiLiveDifficultyId": 2021,
+          "scoreS": 7497000,
+          "scoreA": 6426000,
+          "scoreB": 4641000,
+          "scoreC": 2499000,
+          "multiLiveDifficultyType": "grand",
+          "scoreSS": 8389500,
+          "scoreSSS": 0
+        },
+        "2031": {
+          "musicId": 735,
+          "musicDifficulty": "expert",
+          "multiLiveDifficultyId": 2031,
+          "scoreS": 9996000,
+          "scoreA": 8746500,
+          "scoreB": 7497000,
+          "scoreC": 4998000,
+          "multiLiveDifficultyType": "legend",
+          "scoreSS": 11245500,
+          "scoreSSS": 12495000
+        }
+      },
+      "notesQuantity": 1000,
+      "scoreC": 35700,
+      "scoreB": 214200,
+      "scoreA": 428400,
+      "scoreS": 642600,
+      "scoreSS": 856800
+    }
+  },
+  "musicVideos": {
+    "music_video_735": {
+      "assetBundleName": "music_video_735",
+      "musicStartDelayMilliseconds": -1296,
+      "thumbAssetBundleName": "735",
+      "title": [
+        "アニメーションMV",
+        "Anime MV",
+        null,
+        "动画MV",
+        null
+      ],
+      "description": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "startAt": [
+        "1758088800000",
+        "1791187200000",
+        null,
+        "1777006800000",
+        null
+      ],
+      "endAt": [
+        "4102412399000",
+        "4102444799000",
+        null,
+        "4102415999000",
+        null
+      ]
+    }
+  },
+  "length": 117.336,
+  "notes": {
+    "0": 88,
+    "1": 164,
+    "2": 357,
+    "3": 470
+  },
+  "bpm": {
+    "0": [
+      {
+        "bpm": 88,
+        "start": 0,
+        "end": 117.336
+      }
+    ],
+    "1": [
+      {
+        "bpm": 88,
+        "start": 0,
+        "end": 117.336
+      }
+    ],
+    "2": [
+      {
+        "bpm": 88,
+        "start": 0,
+        "end": 117.336
+      }
+    ],
+    "3": [
+      {
+        "bpm": 88,
+        "start": 0,
+        "end": 117.336
+      }
+    ]
+  }
+}

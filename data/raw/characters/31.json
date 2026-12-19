@@ -1,0 +1,224 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "和奏 レイ",
+    "Rei Wakana",
+    "LAYER",
+    "和奏 瑞依",
+    "와카나 레이"
+  ],
+  "firstName": [
+    "レイ",
+    "Rei",
+    "瑞依",
+    "瑞依",
+    "레이"
+  ],
+  "lastName": [
+    "和奏",
+    "Wakana",
+    "和奏",
+    "和奏",
+    "와카나"
+  ],
+  "nickname": [
+    "レイヤ",
+    "LAYER",
+    "LAYER",
+    "LAYER",
+    "레이야"
+  ],
+  "bandId": 18,
+  "colorCode": "#CC0000",
+  "sdAssetBundleName": "00031",
+  "defaultCostumeId": 1638,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 31,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00031_2023",
+            "live2dAssetBundleName": "031_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 31,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00031_casual_summer_2023",
+            "live2dAssetBundleName": "031_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 31,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00031_casual_winter_2023",
+            "live2dAssetBundleName": "031_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 31,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00031_casual_winter_2023",
+            "live2dAssetBundleName": "031_casual_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 31,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00031",
+            "live2dAssetBundleName": "031_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 31,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00031_casual",
+            "live2dAssetBundleName": "031_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 31,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00031",
+            "live2dAssetBundleName": "031_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 31,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00031_casual",
+            "live2dAssetBundleName": "031_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 31,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00031",
+            "live2dAssetBundleName": "031_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 31,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00031_casual",
+            "live2dAssetBundleName": "031_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 31,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00031",
+            "live2dAssetBundleName": "031_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 31,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00031_casual",
+            "live2dAssetBundleName": "031_casual",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "わかな れい",
+    "　",
+    "Wakana Rei",
+    "Wakana Rei",
+    "와카나 레이"
+  ],
+  "profile": {
+    "characterVoice": [
+      "Raychell",
+      "Raychell",
+      "Raychell",
+      "Raychell",
+      "Raychell"
+    ],
+    "favoriteFood": [
+      "ホットミルク（はちみつ入り）",
+      "Warm milk (w/ honey)",
+      "熱牛奶加蜂蜜",
+      "热牛奶（加蜂蜜）",
+      "핫밀크(꿀 들어간 것)"
+    ],
+    "hatedFood": [
+      "苦いコーヒー、なまこ",
+      "Bitter coffee, sea cucumber",
+      "偏苦的咖啡、海參",
+      "苦咖啡、海参",
+      "쓴 커피, 해삼"
+    ],
+    "hobby": [
+      "ストレッチ",
+      "Stretches",
+      "拉筋",
+      "伸展运动",
+      "스트레칭"
+    ],
+    "selfIntroduction": [
+      "RAISE A SUILENのボーカルを務める、一見落ち着いていて大人びた女の子だが、熱い情熱と年相応の無邪気さも持ち合わせている。幼い頃から歌うことが好きで、サポートベースとしても引く手あまた。花園たえとは幼なじみ。",
+      "RAISE A SUILEN's vocalist seems calm and mature, but she can also be quite passionate and has the adorable cuteness of someone her age. She has loved singing ever since she was little, and her skills as a bassist make her popular as a support musician. She and Tae Hanazono are childhood friends.",
+      "RAISE A SUILEN的主唱，外表是成熟穩重的女孩，然而內心熱情如火，也有著與年紀相符的天真。從小就喜歡唱歌，擔任貝斯支援樂手時也邀約不斷。和花園多惠是兒時玩伴。",
+      "担任RAISE A SUILEN的主唱，表面上看起来是个成熟稳重的女孩子，但同时也拥有炽热的热情与符合年龄的纯真。从小就喜欢唱歌，作为乐队助演贝斯手也收到了许多邀请。和花园多惠是青梅竹马。",
+      "어른스럽고 차분한 분위기의 여자아이. \n타인과는 일정한 거리감을 유지하는 타입이다. \nRAS 들어가기 전에는 다양한 밴드의 서포트 멤버를 맡았다. \n가창력은 뮤직 스쿨 시절부터 평판이 자자했고 Poppin'Party의 하나조에 타에와는 그 무렵부터 소꿉친구이다."
+    ],
+    "school": [
+      "芸術学院高校",
+      "Geijutsu High School of Fine Arts",
+      "藝術學院高中",
+      "艺术学院高中",
+      "geijutsu_high"
+    ],
+    "schoolCls": [
+      "音楽科",
+      "Music",
+      "音樂科",
+      "音乐科",
+      "음악부"
+    ],
+    "schoolYear": [
+      "高校3年生",
+      "High School 3rd-Year",
+      "高中3年級",
+      "高中3年级",
+      2
+    ],
+    "part": "base_vocal",
+    "birthday": "947689200000",
+    "constellation": "capricorn",
+    "height": 172
+  }
+}

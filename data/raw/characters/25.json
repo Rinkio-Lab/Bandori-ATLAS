@@ -1,0 +1,318 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "白金 燐子",
+    "Rinko Shirokane",
+    "白金 燐子",
+    "白金 燐子",
+    "시로카네 린코"
+  ],
+  "firstName": [
+    "燐子",
+    "Rinko",
+    "燐子",
+    "燐子",
+    "린코"
+  ],
+  "lastName": [
+    "白金",
+    "Shirokane",
+    "白金",
+    "白金",
+    "시로카네"
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 5,
+  "colorCode": "#BBBBBB",
+  "sdAssetBundleName": "00025",
+  "defaultCostumeId": 1632,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 25,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00025_2023",
+            "live2dAssetBundleName": "025_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00025_casual_summer_2023",
+            "live2dAssetBundleName": "025_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00025_casual_winter_2023",
+            "live2dAssetBundleName": "025_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00025_casual_winter_2023",
+            "live2dAssetBundleName": "025_casual_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 25,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00025",
+            "live2dAssetBundleName": "025_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00125",
+            "live2dAssetBundleName": "025_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00025_casual_summer",
+            "live2dAssetBundleName": "025_casual_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00125_summer",
+            "live2dAssetBundleName": "025_school_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00025_casual_winter",
+            "live2dAssetBundleName": "025_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00125",
+            "live2dAssetBundleName": "025_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00025_casual_winter",
+            "live2dAssetBundleName": "025_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00125",
+            "live2dAssetBundleName": "025_school_winter",
+            "seasonType": "season_2"
+          }
+        ]
+      },
+      "season_1": {
+        "entries": [
+          {
+            "characterId": 25,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00025",
+            "live2dAssetBundleName": "025_casual",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00125",
+            "live2dAssetBundleName": "025_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00025_casual_summer",
+            "live2dAssetBundleName": "025_casual_summer",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00125_summer",
+            "live2dAssetBundleName": "025_school_summer",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00025_casual_winter",
+            "live2dAssetBundleName": "025_casual_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00125",
+            "live2dAssetBundleName": "025_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00025_casual_winter",
+            "live2dAssetBundleName": "025_casual_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00125",
+            "live2dAssetBundleName": "025_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 99,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_APRILFOOL",
+            "sdAssetBundleName": "00025_casual_2018_aprilfool",
+            "live2dAssetBundleName": "025_2018af_casual",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 25,
+            "basicSeasonId": 99,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_APRILFOOL",
+            "sdAssetBundleName": "00025_uniform_2018_aprilfool",
+            "live2dAssetBundleName": "025_2018af_school_winter",
+            "seasonType": "season_1"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "しろかね りんこ",
+    "　",
+    "Shirokane Rinko",
+    "Shirokane Rinko",
+    "시로카네 린코"
+  ],
+  "profile": {
+    "characterVoice": [
+      "志崎樺音",
+      "Kanon Shizaki",
+      "志崎樺音",
+      "志崎桦音",
+      "시자키 카논"
+    ],
+    "favoriteFood": [
+      "ホットミルク",
+      "Warm milk",
+      "熱牛奶",
+      "热牛奶",
+      "핫 밀크"
+    ],
+    "hatedFood": [
+      "セロリ",
+      "Celery",
+      "芹菜",
+      "芹菜",
+      "셀러리"
+    ],
+    "hobby": [
+      "オンラインゲーム、クロスワード",
+      "Online games, crosswords",
+      "線上遊戲、填字遊戲",
+      "网络游戏、填字游戏",
+      "온라인 게임, 크로스 워드"
+    ],
+    "selfIntroduction": [
+      "Roseliaのキーボード担当。引っ込み思案でおとなしい性格だが、思慮深く芯が強い。苦手なことをそのままにせず、まっすぐに挑んでいく彼女の勇気と強さは、周りからも一目置かれている。ゲームや衣装制作など、好きなものにとことん打ち込む。",
+      "Roselia's keyboardist. Though timid and reserved, she is thoughtful and quite resolute deep down. Her courage and strength when it comes to facing what she finds difficult is highly regarded by those around her. She also becomes utterly engrossed when it comes to what she enjoys, such as gaming and designing outfits.",
+      "Roselia的鍵盤手。個性內向文靜，不過思慮縝密且意志堅強。不會放任自己不擅長的事物不管。勇敢面對並挑戰的強大勇氣，讓周遭的人都另眼相待。對於遊戲和製作服裝等自己喜歡的領域則毫無保留地投入。",
+      "担任Roselia的键盘手。性格保守而文静，深思熟虑，意志坚定。对于不擅长的事物不会就此放弃，而是勇敢发起挑战，她的这种勇气与坚强让周围的人为之敬佩。对于游戏和制作服装等喜欢的事物会全身心投入。",
+      "내성적이고 소심한 하나사키가와 여학교의 학생회장. 자신의 의견을 주장하는 걸 어려워한다.\n그런 자신의 성격을 바꾸고 싶어서 다양한 일에 도전 중. 겁이 많은 성격이지만\n실은 완고한 일면도 있다."
+    ],
+    "school": [
+      "四ツ葉女子大学",
+      "Yotsuba Women's University",
+      "四葉女子大學",
+      "四叶女子大学",
+      "hanasakigawa_high"
+    ],
+    "schoolCls": [
+      "A組",
+      "A",
+      "A組",
+      "A班",
+      "A반"
+    ],
+    "schoolYear": [
+      "大学1年生",
+      "College 1st-Year",
+      "大學1年級",
+      "大一",
+      3
+    ],
+    "part": "keyboard",
+    "birthday": "971708400000",
+    "constellation": "libra",
+    "height": 157
+  }
+}

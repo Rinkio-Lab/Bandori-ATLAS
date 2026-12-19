@@ -1,0 +1,1323 @@
+{
+  "endpoints": {
+    "bandsMain": {
+      "hash": "3a1a3d85f55b9bf6",
+      "etag": "W/\"6b1badb0-307\"",
+      "lastModified": "Fri, 11 Dec 2026 08:00:48 GMT",
+      "url": "bands/main.1.json",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "bandsAll": {
+      "hash": "e355da0f0b4a1471",
+      "etag": "W/\"6b1badb0-3e03\"",
+      "lastModified": "Fri, 11 Dec 2026 08:00:48 GMT",
+      "url": "bands/all.1.json",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "charactersAll": {
+      "hash": "5e154d5f03b74e18",
+      "etag": "W/\"6b1badb0-83aac\"",
+      "lastModified": "Fri, 11 Dec 2026 08:00:48 GMT",
+      "url": "characters/all.5.json",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "songs": {
+      "hash": "fe033e9f7e38b19e",
+      "etag": "W/\"6b1badb0-a7986\"",
+      "lastModified": "Fri, 11 Dec 2026 08:00:48 GMT",
+      "url": "songs/all.7.json",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "events": {
+      "hash": "35b9780e67e9c141",
+      "etag": "W/\"6b1badb3-6aed7\"",
+      "lastModified": "Fri, 11 Dec 2026 08:00:51 GMT",
+      "url": "events/all.5.json",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "cards": {
+      "hash": "2a5e95c7fc844a42",
+      "etag": "W/\"6b1badad-169a85\"",
+      "lastModified": "Fri, 11 Dec 2026 08:00:45 GMT",
+      "url": "cards/all.5.json",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "costumes": {
+      "hash": "e9e0e6d06b5bcc41",
+      "etag": "W/\"6b1badbc-a6571\"",
+      "lastModified": "Fri, 11 Dec 2026 08:01:00 GMT",
+      "url": "costumes/all.5.json",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "gacha": {
+      "hash": "de1535729a7f6e60",
+      "etag": "W/\"6b1badb7-eb6e6\"",
+      "lastModified": "Fri, 11 Dec 2026 08:00:55 GMT",
+      "url": "gacha/all.5.json",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    }
+  },
+  "characterSummaries": {
+    "1": "3fde76e276f10449",
+    "2": "3a8fe723b6595993",
+    "3": "75f81067dc142d24",
+    "4": "1612845a36e16036",
+    "5": "ed91cc73603d5750",
+    "6": "25afe33eeee98f5c",
+    "7": "40180bc28140a059",
+    "8": "ebde3f9cc5f9cc5c",
+    "9": "7484d30b2fcf48d8",
+    "10": "83e5e46a5fe0df29",
+    "11": "053809dbaa5de9fb",
+    "12": "6c7e3caedb4ef524",
+    "13": "8bf157ff315b01a5",
+    "14": "7c004f3a30cdb745",
+    "15": "b85ed0d6193ba296",
+    "16": "5efc329e28dc8f10",
+    "17": "da03bc39b4388352",
+    "18": "c6e35740be4c3cf8",
+    "19": "74d7dffaa0041919",
+    "20": "8e8af39f97c5dc9b",
+    "21": "146eb0a24e692edc",
+    "22": "e0805238159dacba",
+    "23": "62299a076e6e8ebb",
+    "24": "1917f3c6700067d3",
+    "25": "43de03fff5ffb547",
+    "26": "4b5ec840bc5db6da",
+    "27": "746fc7e3070710bb",
+    "28": "cbf343059d519ab5",
+    "29": "cfc205a6b3b78b28",
+    "30": "ef5d1e4ef089ad19",
+    "31": "da6516ebecc2806d",
+    "32": "dbbc9728348635d7",
+    "33": "0c56eb909309ac84",
+    "34": "ffe4cc1ff5f9225a",
+    "35": "4836bbd3b6f1bee4",
+    "36": "17e8201eb4c74302",
+    "37": "bea4750f42410529",
+    "38": "e51104e61120bad1",
+    "39": "4905b6974ccf11ed",
+    "40": "773576974ef75e94",
+    "201": "2f02a0acb62daaff",
+    "202": "97e98a07eeff98e3",
+    "203": "f4925df79cbdc6ab",
+    "204": "72c344bef483c41a",
+    "205": "25bad07095bec095",
+    "207": "a488849a57360b60",
+    "208": "6ad69eb0c18365f1",
+    "209": "7a39a2c35e2e9d11",
+    "210": "a0b6ba2bfe7fe8ac",
+    "211": "6445cb1df6764f33",
+    "212": "22e1449c1aac5f95",
+    "213": "ba89431ec5704306",
+    "223": "34911e78b68d897e",
+    "224": "ffe8d22d8681ebe0",
+    "225": "d3becc5d43207ceb",
+    "301": "65b85c031bd59ab8",
+    "302": "fa9efe95dfa7ce61",
+    "303": "14802f2a7e2ee33b",
+    "304": "81bdb5fa6bb2a8ad",
+    "305": "c98e60e7c6484f6c",
+    "335": "73d177fa4ccdf3aa",
+    "336": "33fad493dc2201d0",
+    "601": "e7f35bd3448a98c0",
+    "1001": "edbca1854175d8d3",
+    "1002": "49232a5a83d4d07d",
+    "1003": "0c9a8428812ba41b",
+    "1004": "c1c9e9f236dce77c",
+    "1005": "88ed1cdb208fdd84",
+    "1006": "d350ef4d55e02e9e",
+    "1007": "41dca0d424a862d9",
+    "1008": "4ab42f83f8715bc1",
+    "1009": "22fdecb0c069dc06",
+    "1010": "e87b0b7f61bab556",
+    "1011": "d99443349b74f1f1",
+    "1012": "78d22a63acef67d2",
+    "1013": "4b7055e73e1e4429",
+    "1014": "91704bdf4123a12d",
+    "1015": "cd6b7bb02a6d3ff9",
+    "1016": "1600adf3b7f3e00d",
+    "1017": "09aecea4b0e0c8eb",
+    "1018": "20749667f965a5e9",
+    "1019": "60c99c0e12480792",
+    "1020": "12d3a95c4ad3c0fd",
+    "1021": "47e3eff7cf17cf96",
+    "1022": "602389a2f6a0fa82",
+    "1023": "f9f6350c28b035fc",
+    "1024": "8ec9cda72e7ecee9",
+    "1025": "90d7c98c4f3cf599",
+    "1026": "37ce93c721216877",
+    "1027": "5a7a92268608abff",
+    "1028": "1783e82525016d63",
+    "1029": "c4627401af13901c",
+    "1030": "f074113de3628a23",
+    "1031": "07b15c666e017c81",
+    "1032": "c85a82b096fb7f97",
+    "1033": "ca0cda011ae8d1fa",
+    "1034": "6848258f7bcd86ff",
+    "1035": "9ee04ed776761e23",
+    "1036": "19300165fe0aa4c4",
+    "1037": "8aa57a77f3e4ee2d",
+    "1038": "c243958ca9b6dad0",
+    "1039": "62507bcd158e7f00",
+    "1040": "c205b08e5c307797",
+    "1041": "e1edaffacd2bd2fa",
+    "1042": "575b79039107c3eb",
+    "1043": "62fd43e7b0a7c6d2",
+    "1044": "c5a11f8da2000ce3",
+    "1045": "fbeee77227f24d3e",
+    "1046": "91a6f77d3ac354c1",
+    "1047": "da491d5a1fe0597a",
+    "1048": "d94e477c3423ee5d",
+    "1049": "734838d7b34fdf9f",
+    "1050": "2209d1c83cbd0acf",
+    "1051": "c40184e964b45f71",
+    "1052": "0bfa0e3328b7298f",
+    "1053": "b5522c63f4226dc4",
+    "1054": "625b476c07b60089",
+    "1055": "d8c0341ef2147134",
+    "1056": "48d1c4cd7881743c",
+    "1057": "2e929b7681bfad8b",
+    "1058": "f1cdb486b6037c9e",
+    "1059": "2b42b71030daab7f",
+    "1060": "c188ff770c164984",
+    "1061": "4f53916dd2367e9b",
+    "1062": "bdc57424bead0e78",
+    "1063": "fcc281f977a159f5",
+    "1064": "abb514a231b53057",
+    "1065": "0f6f5eb9d50bf813",
+    "1066": "af40a9845ca1df9a",
+    "1067": "0c90dde5e35fc72f",
+    "1068": "a6c12be6cfb7a940",
+    "1069": "ec1a4a6272ee6b7d",
+    "1070": "b9ca6069c9f0d0d6",
+    "1071": "1432817812c197e6",
+    "1072": "e4152a8bff897711",
+    "1073": "b52ee63f666d015a",
+    "1074": "1e79ee1d906d8bad",
+    "1075": "7e0ce4398c1721df",
+    "1076": "d8d3867304784801",
+    "1077": "3bd0bb0f21d12993",
+    "1078": "606e3d28364738bd",
+    "1080": "f0d5d96a58edde6a",
+    "1081": "318ac70b7067c456",
+    "1082": "9bb62cce59c180ae",
+    "1083": "ae8becc45ed27ef0",
+    "1084": "80699b7ed36623c9",
+    "1085": "a728c56bb3109ba6",
+    "1086": "bd09f459c05f8c3f",
+    "1087": "356e2263f11b62e8",
+    "1088": "8f8e042fdc806419",
+    "1089": "57e8ccc6cf40c3dc",
+    "1090": "bd09130d1516b87c",
+    "1091": "825d1d98b6483833",
+    "1092": "674c447c7404239a",
+    "1093": "012643711b2e6739",
+    "1094": "adcc37ab655964fc",
+    "1095": "5e2727cc9b5ca55a",
+    "1096": "3b3e70c0928842be",
+    "1097": "632a34d78b8016e8",
+    "1098": "cbd05270ca5d4cc2",
+    "1099": "fea2b01b52312e49",
+    "1100": "f0ff016842db8b95",
+    "1101": "51f4ba70bd3cd2df",
+    "1102": "8e1c76f7cb8916e4",
+    "1103": "e7f662840273bbab",
+    "1104": "6cb7d4f6336ec6cf",
+    "1105": "f786f0aa5a4e9526",
+    "1106": "86dc0a5a7f7ca459",
+    "1107": "89a9c49fd9e5d6fa",
+    "1108": "cdbc2d0ca3e8232a",
+    "1109": "157341ca9f92889a",
+    "1110": "464a18e26f5f6e61",
+    "1111": "f1bcd3fcacd5e35c",
+    "1112": "77d90ede81e143ed",
+    "1113": "dfd388efb517e652",
+    "1114": "3621468bc92b230f",
+    "1115": "f493eacd6d2b0edc",
+    "1116": "20b52caf13b1c3fd",
+    "1117": "cb9bd02d4b413ded",
+    "1118": "f16709408bb75cda",
+    "1119": "9697c04dd78c034a",
+    "1120": "942691ec1a28eb4d",
+    "1121": "9bda02a90979fb7a",
+    "1122": "77d454c4729acead",
+    "1123": "ae272d7958e49389",
+    "1124": "1f18fc2c18cf73b1",
+    "1125": "f54c89bbdefc9b80",
+    "1126": "8d0040284d0c7c43",
+    "1127": "b29bcb8ac6e5f5ac",
+    "1128": "d46b88363ef51c80",
+    "1129": "65522712e06e3fe1",
+    "1130": "b1e969d5d335ffc5",
+    "1131": "52af657c68bdeba7",
+    "1132": "a2c922e335f7f4b9",
+    "1133": "50e6f39c7bce22b1",
+    "1134": "a7aad77422465655",
+    "1135": "f0571074b1c946b7",
+    "1136": "7e7384c8221bd321",
+    "1137": "7653558d0a23176b",
+    "1138": "26ad0b2dcd233bae",
+    "1139": "a9108497b15deb73",
+    "1140": "540b4a6bf8bcb7b4",
+    "1141": "77e96400d0cce80e",
+    "1142": "dada8d7a70e7090c",
+    "1143": "0a5a00c5904de243",
+    "1144": "23c017baedc0082b",
+    "1145": "52096b63e3e46769",
+    "1146": "f5cdc1667bd0468c",
+    "1147": "a7d8f0244962402e",
+    "1148": "9ae568c824b27405",
+    "1149": "950f3aba92286cb2",
+    "1150": "7eafd434814cb92a",
+    "1151": "d08f113ce43a5ff3",
+    "1152": "9c89399de2581340",
+    "1153": "efc5451785627515",
+    "1154": "fc68a91a14e99bcd",
+    "1155": "b7200b749af2e4e1",
+    "1156": "08e5ac3cceb4b8f7",
+    "1157": "7123ffd1ddbcc12e",
+    "1158": "2cc41ba7c1a41ed9",
+    "1159": "e049dd46ec5d58a8",
+    "1160": "3c34e7b23fbd0a29",
+    "1161": "275ada477e0013d1",
+    "1162": "bfe0b341e6e94cbb",
+    "1163": "6b533e7e968e0388",
+    "1164": "166c86359fe487aa",
+    "1165": "26ba93bcb25a60bb",
+    "1166": "eb50006de6a50789",
+    "1167": "441eaf197d1d1f33",
+    "1168": "bab7ed41cc864182",
+    "1169": "35f3304849c9a3bf",
+    "1170": "119a5ea99e2b7b01",
+    "1171": "f761159ea63089b1",
+    "1172": "5cad47eaf36c2ec2",
+    "1173": "2b902b4a8fcfad24",
+    "1174": "bd45fe667d1067ad",
+    "1175": "6a71da332ee453ab",
+    "1176": "c7e769e98edd8140",
+    "1177": "e707d9914e7c3807",
+    "1178": "b7753b8908c7d3ab",
+    "1179": "049747e3bb2361ca",
+    "1180": "3b93a47fc22b742a",
+    "1181": "c387a5c9985432c4",
+    "1182": "95233ec02829bfd0",
+    "1183": "632f1bc9168f3419",
+    "1184": "92381d5d628bb312",
+    "1185": "41926310cc653cd7",
+    "1186": "463568c3417a90e3",
+    "1187": "f0ccf394a0181a36",
+    "1188": "71c279c245108844",
+    "1189": "3bb234b229458a44",
+    "1190": "6c1b1f13bab007d5",
+    "1191": "fe7e2c73fc39c630",
+    "9901": "30f14e4cba613990",
+    "9902": "30f14e4cba613990",
+    "9903": "30f14e4cba613990",
+    "9904": "30f14e4cba613990",
+    "9905": "30f14e4cba613990",
+    "9906": "30f14e4cba613990",
+    "9907": "30f14e4cba613990",
+    "9908": "30f14e4cba613990",
+    "9909": "30f14e4cba613990",
+    "9910": "30f14e4cba613990",
+    "9911": "7cb5d95504ea3044",
+    "9912": "7cb5d95504ea3044",
+    "9913": "7cb5d95504ea3044",
+    "9914": "7cb5d95504ea3044",
+    "9915": "7cb5d95504ea3044"
+  },
+  "characters": {
+    "1": {
+      "sha": "5bf5f876d2adbd69",
+      "bandId": 1,
+      "name": "戸山 香澄",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "2": {
+      "sha": "62d330b66f02abe7",
+      "bandId": 1,
+      "name": "花園 たえ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "3": {
+      "sha": "4b78a56f1587ca25",
+      "bandId": 1,
+      "name": "牛込 りみ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "4": {
+      "sha": "ea05834c4f551ab5",
+      "bandId": 1,
+      "name": "山吹 沙綾",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "5": {
+      "sha": "7b9c2bca2c1d2bd7",
+      "bandId": 1,
+      "name": "市ヶ谷 有咲",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "6": {
+      "sha": "d40d316878b02ba1",
+      "bandId": 2,
+      "name": "美竹 蘭",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "7": {
+      "sha": "4884dc4d11f2f1d2",
+      "bandId": 2,
+      "name": "青葉 モカ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "8": {
+      "sha": "ba100d3b608d837d",
+      "bandId": 2,
+      "name": "上原 ひまり",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "9": {
+      "sha": "007c7c8b109c7666",
+      "bandId": 2,
+      "name": "宇田川 巴",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "10": {
+      "sha": "49e8d2b1c8043ed4",
+      "bandId": 2,
+      "name": "羽沢 つぐみ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "11": {
+      "sha": "150b5ad407769e00",
+      "bandId": 3,
+      "name": "弦巻 こころ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "12": {
+      "sha": "d071c976cf588c89",
+      "bandId": 3,
+      "name": "瀬田 薫",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "13": {
+      "sha": "1bde0695471c1cb4",
+      "bandId": 3,
+      "name": "北沢 はぐみ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "14": {
+      "sha": "eea2127b2a2aef05",
+      "bandId": 3,
+      "name": "松原 花音",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "15": {
+      "sha": "6220c63a01f0d525",
+      "bandId": 3,
+      "name": "ミッシェル",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "16": {
+      "sha": "e84900f857f0f849",
+      "bandId": 4,
+      "name": "丸山 彩",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "17": {
+      "sha": "f323b6f94e30d3da",
+      "bandId": 4,
+      "name": "氷川 日菜",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "18": {
+      "sha": "ac6e8241ab64db52",
+      "bandId": 4,
+      "name": "白鷺 千聖",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "19": {
+      "sha": "b4af6f2435237662",
+      "bandId": 4,
+      "name": "大和 麻弥",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "20": {
+      "sha": "bcd6e39aacede8b8",
+      "bandId": 4,
+      "name": "若宮 イヴ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "21": {
+      "sha": "ef81f5a4eb05f7dd",
+      "bandId": 5,
+      "name": "湊 友希那",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "22": {
+      "sha": "85a60924c169a1dc",
+      "bandId": 5,
+      "name": "氷川 紗夜",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "23": {
+      "sha": "9558667a2fbc797c",
+      "bandId": 5,
+      "name": "今井 リサ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "24": {
+      "sha": "7e2958f4d51b8e46",
+      "bandId": 5,
+      "name": "宇田川 あこ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "25": {
+      "sha": "1f98bd3054e9e419",
+      "bandId": 5,
+      "name": "白金 燐子",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "26": {
+      "sha": "26a6d2818fd77b47",
+      "bandId": 21,
+      "name": "倉田 ましろ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "27": {
+      "sha": "c4660d4045006864",
+      "bandId": 21,
+      "name": "桐ヶ谷 透子",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "28": {
+      "sha": "5544b82196211d55",
+      "bandId": 21,
+      "name": "広町 七深",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "29": {
+      "sha": "c0e998b46c730deb",
+      "bandId": 21,
+      "name": "二葉 つくし",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "30": {
+      "sha": "e3eef0fbb8ccf16e",
+      "bandId": 21,
+      "name": "八潮 瑠唯",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "31": {
+      "sha": "19d298c331a4fa07",
+      "bandId": 18,
+      "name": "和奏 レイ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "32": {
+      "sha": "5df7c305b00dfea3",
+      "bandId": 18,
+      "name": "朝日 六花",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "33": {
+      "sha": "91a235cbeb251772",
+      "bandId": 18,
+      "name": "佐藤 ますき",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "34": {
+      "sha": "2103bcb622a420e4",
+      "bandId": 18,
+      "name": "鳰原 令王那",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "35": {
+      "sha": "e569f7ff78321df0",
+      "bandId": 18,
+      "name": "珠手 ちゆ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "36": {
+      "sha": "f8db2e0f1a294bcd",
+      "bandId": 45,
+      "name": "高松 燈",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "37": {
+      "sha": "43251739c7d5e4bf",
+      "bandId": 45,
+      "name": "千早 愛音",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "38": {
+      "sha": "4b24b1bc6c5b3102",
+      "bandId": 45,
+      "name": "要 楽奈",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "39": {
+      "sha": "9a6cad9d45661634",
+      "bandId": 45,
+      "name": "長崎 そよ",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "40": {
+      "sha": "6cb353eb74009142",
+      "bandId": 45,
+      "name": "椎名 立希",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    },
+    "601": {
+      "sha": "ad19a047e2951101",
+      "bandId": 3,
+      "name": "奥沢 美咲",
+      "updatedAt": "2026-12-12T09:18:44.399Z"
+    }
+  },
+  "assets": {
+    "assets/img/portraits/1.png": {
+      "etag": "\"68f85023-1f919\"",
+      "type": "image/png",
+      "size": 129305,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/001_rip/image.png",
+      "at": "2026-12-12T09:27:50.034Z"
+    },
+    "assets/img/icons/1.png": {
+      "etag": "\"5ca9bf99-30be\"",
+      "type": "image/png",
+      "size": 12478,
+      "url": "https://bestdori.com/res/icon/chara_icon_1.png",
+      "at": "2026-12-12T09:27:53.241Z"
+    },
+    "assets/img/portraits/10.png": {
+      "etag": "\"68f8418d-1e6e7\"",
+      "type": "image/png",
+      "size": 124647,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/010_rip/image.png",
+      "at": "2026-12-12T09:27:55.591Z"
+    },
+    "assets/img/icons/10.png": {
+      "etag": "\"5ca9bfa1-2907\"",
+      "type": "image/png",
+      "size": 10503,
+      "url": "https://bestdori.com/res/icon/chara_icon_10.png",
+      "at": "2026-12-12T09:27:57.711Z"
+    },
+    "assets/img/portraits/11.png": {
+      "etag": "\"68f82660-20b12\"",
+      "type": "image/png",
+      "size": 133906,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/011_rip/image.png",
+      "at": "2026-12-12T09:27:59.682Z"
+    },
+    "assets/img/icons/11.png": {
+      "etag": "\"5ca9bfa2-2fb1\"",
+      "type": "image/png",
+      "size": 12209,
+      "url": "https://bestdori.com/res/icon/chara_icon_11.png",
+      "at": "2026-12-12T09:28:02.678Z"
+    },
+    "assets/img/portraits/12.png": {
+      "etag": "\"68f81305-1ec5e\"",
+      "type": "image/png",
+      "size": 126046,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/012_rip/image.png",
+      "at": "2026-12-12T09:28:04.557Z"
+    },
+    "assets/img/icons/12.png": {
+      "etag": "\"5ca9bfa2-2ebf\"",
+      "type": "image/png",
+      "size": 11967,
+      "url": "https://bestdori.com/res/icon/chara_icon_12.png",
+      "at": "2026-12-12T09:28:06.539Z"
+    },
+    "assets/img/portraits/13.png": {
+      "etag": "\"68f9a39e-1b6c4\"",
+      "type": "image/png",
+      "size": 112324,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/013_rip/image.png",
+      "at": "2026-12-12T09:28:08.563Z"
+    },
+    "assets/img/icons/13.png": {
+      "etag": "\"5ca9bfa3-2a64\"",
+      "type": "image/png",
+      "size": 10852,
+      "url": "https://bestdori.com/res/icon/chara_icon_13.png",
+      "at": "2026-12-12T09:28:09.922Z"
+    },
+    "assets/img/portraits/14.png": {
+      "etag": "\"68f87bb2-1bc04\"",
+      "type": "image/png",
+      "size": 113668,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/014_rip/image.png",
+      "at": "2026-12-12T09:28:13.340Z"
+    },
+    "assets/img/icons/14.png": {
+      "etag": "\"5ca9bfa4-2fe0\"",
+      "type": "image/png",
+      "size": 12256,
+      "url": "https://bestdori.com/res/icon/chara_icon_14.png",
+      "at": "2026-12-12T09:28:14.397Z"
+    },
+    "assets/img/portraits/15.png": {
+      "etag": "\"68f95214-17cec\"",
+      "type": "image/png",
+      "size": 97516,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/015_rip/image.png",
+      "at": "2026-12-12T09:28:15.780Z"
+    },
+    "assets/img/icons/15.png": {
+      "etag": "\"5ca9bfa5-2dc1\"",
+      "type": "image/png",
+      "size": 11713,
+      "url": "https://bestdori.com/res/icon/chara_icon_15.png",
+      "at": "2026-12-12T09:28:17.047Z"
+    },
+    "assets/img/portraits/16.png": {
+      "etag": "\"68f845e1-2503a\"",
+      "type": "image/png",
+      "size": 151610,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/016_rip/image.png",
+      "at": "2026-12-12T09:28:19.837Z"
+    },
+    "assets/img/icons/16.png": {
+      "etag": "\"5ca9bfa6-2dd8\"",
+      "type": "image/png",
+      "size": 11736,
+      "url": "https://bestdori.com/res/icon/chara_icon_16.png",
+      "at": "2026-12-12T09:28:22.920Z"
+    },
+    "assets/img/portraits/17.png": {
+      "etag": "\"68f8656b-1cd58\"",
+      "type": "image/png",
+      "size": 118104,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/017_rip/image.png",
+      "at": "2026-12-12T09:28:24.770Z"
+    },
+    "assets/img/icons/17.png": {
+      "etag": "\"5ca9bfa7-2f85\"",
+      "type": "image/png",
+      "size": 12165,
+      "url": "https://bestdori.com/res/icon/chara_icon_17.png",
+      "at": "2026-12-12T09:28:26.856Z"
+    },
+    "assets/img/portraits/18.png": {
+      "etag": "\"68f843b0-21576\"",
+      "type": "image/png",
+      "size": 136566,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/018_rip/image.png",
+      "at": "2026-12-12T09:28:28.071Z"
+    },
+    "assets/img/icons/18.png": {
+      "etag": "\"5ca9bfa8-281c\"",
+      "type": "image/png",
+      "size": 10268,
+      "url": "https://bestdori.com/res/icon/chara_icon_18.png",
+      "at": "2026-12-12T09:28:28.750Z"
+    },
+    "assets/img/portraits/19.png": {
+      "etag": "\"68f80632-1f8e6\"",
+      "type": "image/png",
+      "size": 129254,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/019_rip/image.png",
+      "at": "2026-12-12T09:28:32.610Z"
+    },
+    "assets/img/icons/19.png": {
+      "etag": "\"5ca9bfa9-2f7f\"",
+      "type": "image/png",
+      "size": 12159,
+      "url": "https://bestdori.com/res/icon/chara_icon_19.png",
+      "at": "2026-12-12T09:28:34.590Z"
+    },
+    "assets/img/portraits/2.png": {
+      "etag": "\"68f88b18-1cd16\"",
+      "type": "image/png",
+      "size": 118038,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/002_rip/image.png",
+      "at": "2026-12-12T09:28:37.165Z"
+    },
+    "assets/img/icons/2.png": {
+      "etag": "\"5ca9bf99-2fff\"",
+      "type": "image/png",
+      "size": 12287,
+      "url": "https://bestdori.com/res/icon/chara_icon_2.png",
+      "at": "2026-12-12T09:28:38.709Z"
+    },
+    "assets/img/portraits/20.png": {
+      "etag": "\"68f9821d-206f7\"",
+      "type": "image/png",
+      "size": 132855,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/020_rip/image.png",
+      "at": "2026-12-12T09:28:40.023Z"
+    },
+    "assets/img/icons/20.png": {
+      "etag": "\"5ca9bfaa-2a86\"",
+      "type": "image/png",
+      "size": 10886,
+      "url": "https://bestdori.com/res/icon/chara_icon_20.png",
+      "at": "2026-12-12T09:28:42.295Z"
+    },
+    "assets/img/portraits/21.png": {
+      "etag": "\"68f8dff1-2d918\"",
+      "type": "image/png",
+      "size": 186648,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/021_rip/image.png",
+      "at": "2026-12-12T09:28:44.864Z"
+    },
+    "assets/img/icons/21.png": {
+      "etag": "\"5ca9bfab-3081\"",
+      "type": "image/png",
+      "size": 12417,
+      "url": "https://bestdori.com/res/icon/chara_icon_21.png",
+      "at": "2026-12-12T09:28:47.135Z"
+    },
+    "assets/img/portraits/22.png": {
+      "etag": "\"68f858f3-280dc\"",
+      "type": "image/png",
+      "size": 164060,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/022_rip/image.png",
+      "at": "2026-12-12T09:28:49.940Z"
+    },
+    "assets/img/icons/22.png": {
+      "etag": "\"5ca9bfac-2d4e\"",
+      "type": "image/png",
+      "size": 11598,
+      "url": "https://bestdori.com/res/icon/chara_icon_22.png",
+      "at": "2026-12-12T09:28:53.335Z"
+    },
+    "assets/img/portraits/23.png": {
+      "etag": "\"68f840b6-29274\"",
+      "type": "image/png",
+      "size": 168564,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/023_rip/image.png",
+      "at": "2026-12-12T09:28:54.920Z"
+    },
+    "assets/img/icons/23.png": {
+      "etag": "\"5ca9bfac-35a5\"",
+      "type": "image/png",
+      "size": 13733,
+      "url": "https://bestdori.com/res/icon/chara_icon_23.png",
+      "at": "2026-12-12T09:28:56.750Z"
+    },
+    "assets/img/portraits/24.png": {
+      "etag": "\"68f99a6e-27d4d\"",
+      "type": "image/png",
+      "size": 163149,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/024_rip/image.png",
+      "at": "2026-12-12T09:29:00.682Z"
+    },
+    "assets/img/icons/24.png": {
+      "etag": "\"5ca9bfad-32ea\"",
+      "type": "image/png",
+      "size": 13034,
+      "url": "https://bestdori.com/res/icon/chara_icon_24.png",
+      "at": "2026-12-12T09:29:03.729Z"
+    },
+    "assets/img/icons/25.png": {
+      "etag": "\"5ca9bfae-2c7c\"",
+      "type": "image/png",
+      "size": 11388,
+      "url": "https://bestdori.com/res/icon/chara_icon_25.png",
+      "at": "2026-12-12T09:29:24.533Z"
+    },
+    "assets/img/portraits/26.png": {
+      "etag": "\"68f956b0-1a30b\"",
+      "type": "image/png",
+      "size": 107275,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/026_rip/image.png",
+      "at": "2026-12-12T09:29:26.365Z"
+    },
+    "assets/img/icons/26.png": {
+      "etag": "\"5e6e1b7f-35b3\"",
+      "type": "image/png",
+      "size": 13747,
+      "url": "https://bestdori.com/res/icon/chara_icon_26.png",
+      "at": "2026-12-12T09:29:28.908Z"
+    },
+    "assets/img/portraits/27.png": {
+      "etag": "\"68f9580c-2065f\"",
+      "type": "image/png",
+      "size": 132703,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/027_rip/image.png",
+      "at": "2026-12-12T09:29:31.831Z"
+    },
+    "assets/img/icons/27.png": {
+      "etag": "\"5e6e1b80-3ade\"",
+      "type": "image/png",
+      "size": 15070,
+      "url": "https://bestdori.com/res/icon/chara_icon_27.png",
+      "at": "2026-12-12T09:29:33.715Z"
+    },
+    "assets/img/portraits/28.png": {
+      "etag": "\"68f97d5e-21ffc\"",
+      "type": "image/png",
+      "size": 139260,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/028_rip/image.png",
+      "at": "2026-12-12T09:29:36.104Z"
+    },
+    "assets/img/icons/28.png": {
+      "etag": "\"5e6e1b81-38bb\"",
+      "type": "image/png",
+      "size": 14523,
+      "url": "https://bestdori.com/res/icon/chara_icon_28.png",
+      "at": "2026-12-12T09:29:37.824Z"
+    },
+    "assets/img/portraits/29.png": {
+      "etag": "\"68f93df0-1b28a\"",
+      "type": "image/png",
+      "size": 111242,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/029_rip/image.png",
+      "at": "2026-12-12T09:29:38.862Z"
+    },
+    "assets/img/icons/29.png": {
+      "etag": "\"5e6e1b81-363a\"",
+      "type": "image/png",
+      "size": 13882,
+      "url": "https://bestdori.com/res/icon/chara_icon_29.png",
+      "at": "2026-12-12T09:29:46.400Z"
+    },
+    "assets/img/portraits/3.png": {
+      "etag": "\"68f86671-1c0b3\"",
+      "type": "image/png",
+      "size": 114867,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/003_rip/image.png",
+      "at": "2026-12-12T09:29:49.450Z"
+    },
+    "assets/img/icons/3.png": {
+      "etag": "\"5ca9bf9a-3288\"",
+      "type": "image/png",
+      "size": 12936,
+      "url": "https://bestdori.com/res/icon/chara_icon_3.png",
+      "at": "2026-12-12T09:29:50.353Z"
+    },
+    "assets/img/portraits/30.png": {
+      "etag": "\"68f863d4-179a7\"",
+      "type": "image/png",
+      "size": 96679,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/030_rip/image.png",
+      "at": "2026-12-12T09:29:54.968Z"
+    },
+    "assets/img/icons/30.png": {
+      "etag": "\"5e6e1b82-328f\"",
+      "type": "image/png",
+      "size": 12943,
+      "url": "https://bestdori.com/res/icon/chara_icon_30.png",
+      "at": "2026-12-12T09:29:56.731Z"
+    },
+    "assets/img/portraits/31.png": {
+      "etag": "\"68f858ab-1cfe2\"",
+      "type": "image/png",
+      "size": 118754,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/031_rip/image.png",
+      "at": "2026-12-12T09:29:58.209Z"
+    },
+    "assets/img/icons/31.png": {
+      "etag": "\"5edf53a8-3009\"",
+      "type": "image/png",
+      "size": 12297,
+      "url": "https://bestdori.com/res/icon/chara_icon_31.png",
+      "at": "2026-12-12T09:29:59.450Z"
+    },
+    "assets/img/portraits/32.png": {
+      "etag": "\"68f826fc-1e6c2\"",
+      "type": "image/png",
+      "size": 124610,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/032_rip/image.png",
+      "at": "2026-12-12T09:30:01.082Z"
+    },
+    "assets/img/icons/32.png": {
+      "etag": "\"5edf53a9-35aa\"",
+      "type": "image/png",
+      "size": 13738,
+      "url": "https://bestdori.com/res/icon/chara_icon_32.png",
+      "at": "2026-12-12T09:30:08.448Z"
+    },
+    "assets/img/portraits/33.png": {
+      "etag": "\"68f957ce-152ff\"",
+      "type": "image/png",
+      "size": 86783,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/033_rip/image.png",
+      "at": "2026-12-12T09:30:10.274Z"
+    },
+    "assets/img/icons/33.png": {
+      "etag": "\"5edf53aa-352d\"",
+      "type": "image/png",
+      "size": 13613,
+      "url": "https://bestdori.com/res/icon/chara_icon_33.png",
+      "at": "2026-12-12T09:30:11.571Z"
+    },
+    "assets/img/portraits/34.png": {
+      "etag": "\"68f98108-200cd\"",
+      "type": "image/png",
+      "size": 131277,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/034_rip/image.png",
+      "at": "2026-12-12T09:30:14.268Z"
+    },
+    "assets/img/icons/34.png": {
+      "etag": "\"5edf53ab-3649\"",
+      "type": "image/png",
+      "size": 13897,
+      "url": "https://bestdori.com/res/icon/chara_icon_34.png",
+      "at": "2026-12-12T09:30:15.613Z"
+    },
+    "assets/img/portraits/35.png": {
+      "etag": "\"68f87462-1d494\"",
+      "type": "image/png",
+      "size": 119956,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/035_rip/image.png",
+      "at": "2026-12-12T09:30:18.264Z"
+    },
+    "assets/img/icons/35.png": {
+      "etag": "\"5edf53ac-3b74\"",
+      "type": "image/png",
+      "size": 15220,
+      "url": "https://bestdori.com/res/icon/chara_icon_35.png",
+      "at": "2026-12-12T09:30:20.013Z"
+    },
+    "assets/img/portraits/36.png": {
+      "etag": "\"68f814b0-20947\"",
+      "type": "image/png",
+      "size": 133447,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/036_rip/image.png",
+      "at": "2026-12-12T09:30:22.056Z"
+    },
+    "assets/img/icons/36.png": {
+      "etag": "\"65048f50-258c\"",
+      "type": "image/png",
+      "size": 9612,
+      "url": "https://bestdori.com/res/icon/chara_icon_36.png",
+      "at": "2026-12-12T09:30:25.469Z"
+    },
+    "assets/img/portraits/37.png": {
+      "etag": "\"68f9a8ea-1c78e\"",
+      "type": "image/png",
+      "size": 116622,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/037_rip/image.png",
+      "at": "2026-12-12T09:30:28.563Z"
+    },
+    "assets/img/icons/37.png": {
+      "etag": "\"65048f52-2601\"",
+      "type": "image/png",
+      "size": 9729,
+      "url": "https://bestdori.com/res/icon/chara_icon_37.png",
+      "at": "2026-12-12T09:30:30.307Z"
+    },
+    "assets/img/portraits/38.png": {
+      "etag": "\"68f87cfc-1edf4\"",
+      "type": "image/png",
+      "size": 126452,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/038_rip/image.png",
+      "at": "2026-12-12T09:30:31.909Z"
+    },
+    "assets/img/icons/38.png": {
+      "etag": "\"65048f4d-2593\"",
+      "type": "image/png",
+      "size": 9619,
+      "url": "https://bestdori.com/res/icon/chara_icon_38.png",
+      "at": "2026-12-12T09:30:33.365Z"
+    },
+    "assets/img/portraits/39.png": {
+      "etag": "\"68f85c76-208d5\"",
+      "type": "image/png",
+      "size": 133333,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/039_rip/image.png",
+      "at": "2026-12-12T09:30:35.488Z"
+    },
+    "assets/img/icons/39.png": {
+      "etag": "\"65048f4e-21d6\"",
+      "type": "image/png",
+      "size": 8662,
+      "url": "https://bestdori.com/res/icon/chara_icon_39.png",
+      "at": "2026-12-12T09:30:38.232Z"
+    },
+    "assets/img/portraits/4.png": {
+      "etag": "\"68f94176-19765\"",
+      "type": "image/png",
+      "size": 104293,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/004_rip/image.png",
+      "at": "2026-12-12T09:30:40.512Z"
+    },
+    "assets/img/icons/4.png": {
+      "etag": "\"5ca9bf9b-31bf\"",
+      "type": "image/png",
+      "size": 12735,
+      "url": "https://bestdori.com/res/icon/chara_icon_4.png",
+      "at": "2026-12-12T09:30:41.591Z"
+    },
+    "assets/img/portraits/40.png": {
+      "etag": "\"68f8639a-20d53\"",
+      "type": "image/png",
+      "size": 134483,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/040_rip/image.png",
+      "at": "2026-12-12T09:30:44.009Z"
+    },
+    "assets/img/icons/40.png": {
+      "etag": "\"65048f4f-1d12\"",
+      "type": "image/png",
+      "size": 7442,
+      "url": "https://bestdori.com/res/icon/chara_icon_40.png",
+      "at": "2026-12-12T09:30:45.466Z"
+    },
+    "assets/img/portraits/5.png": {
+      "etag": "\"68f9b307-1c6e7\"",
+      "type": "image/png",
+      "size": 116455,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/005_rip/image.png",
+      "at": "2026-12-12T09:30:47.542Z"
+    },
+    "assets/img/icons/5.png": {
+      "etag": "\"5ca9bf9c-3182\"",
+      "type": "image/png",
+      "size": 12674,
+      "url": "https://bestdori.com/res/icon/chara_icon_5.png",
+      "at": "2026-12-12T09:30:50.734Z"
+    },
+    "assets/img/portraits/6.png": {
+      "etag": "\"68f85536-1b812\"",
+      "type": "image/png",
+      "size": 112658,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/006_rip/image.png",
+      "at": "2026-12-12T09:30:52.496Z"
+    },
+    "assets/img/icons/6.png": {
+      "etag": "\"5ca9bf9d-2ab6\"",
+      "type": "image/png",
+      "size": 10934,
+      "url": "https://bestdori.com/res/icon/chara_icon_6.png",
+      "at": "2026-12-12T09:30:53.660Z"
+    },
+    "assets/img/portraits/601.png": {
+      "status": "not-on-upstream",
+      "checkedAt": "2026-12-12T09:56:42.872Z"
+    },
+    "assets/img/icons/601.png": {
+      "status": "not-on-upstream",
+      "checkedAt": "2026-12-12T09:56:44.063Z"
+    },
+    "assets/img/portraits/7.png": {
+      "etag": "\"68f871aa-1b4ee\"",
+      "type": "image/png",
+      "size": 111854,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/007_rip/image.png",
+      "at": "2026-12-12T09:30:59.540Z"
+    },
+    "assets/img/icons/7.png": {
+      "etag": "\"5ca9bf9e-2d37\"",
+      "type": "image/png",
+      "size": 11575,
+      "url": "https://bestdori.com/res/icon/chara_icon_7.png",
+      "at": "2026-12-12T09:31:05.875Z"
+    },
+    "assets/img/portraits/8.png": {
+      "etag": "\"68f856a7-1b945\"",
+      "type": "image/png",
+      "size": 112965,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/008_rip/image.png",
+      "at": "2026-12-12T09:31:08.502Z"
+    },
+    "assets/img/icons/8.png": {
+      "etag": "\"5ca9bf9f-2a3e\"",
+      "type": "image/png",
+      "size": 10814,
+      "url": "https://bestdori.com/res/icon/chara_icon_8.png",
+      "at": "2026-12-12T09:31:09.672Z"
+    },
+    "assets/img/portraits/9.png": {
+      "etag": "\"68f8349b-16b04\"",
+      "type": "image/png",
+      "size": 92932,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/009_rip/image.png",
+      "at": "2026-12-12T09:31:11.384Z"
+    },
+    "assets/img/icons/9.png": {
+      "etag": "\"5ca9bfa0-2cc7\"",
+      "type": "image/png",
+      "size": 11463,
+      "url": "https://bestdori.com/res/icon/chara_icon_9.png",
+      "at": "2026-12-12T09:31:12.888Z"
+    },
+    "assets/img/band-icons/1.svg": {
+      "etag": "W/\"5d9a2405-7571\"",
+      "type": "image/svg+xml",
+      "size": 30065,
+      "url": "https://bestdori.com/res/icon/band_1.svg",
+      "at": "2026-12-12T09:31:14.580Z"
+    },
+    "assets/img/band-logos/1_L.png": {
+      "etag": "\"68f975ed-35b5\"",
+      "type": "image/png",
+      "size": 13749,
+      "url": "https://bestdori.com/assets/jp/band/logo/001_rip/logoL.png",
+      "at": "2026-12-12T09:31:15.636Z"
+    },
+    "assets/img/band-logos/1_S.png": {
+      "etag": "\"68f975ed-18cc\"",
+      "type": "image/png",
+      "size": 6348,
+      "url": "https://bestdori.com/assets/jp/band/logo/001_rip/logoS.png",
+      "at": "2026-12-12T09:31:16.148Z"
+    },
+    "assets/img/band-icons/2.svg": {
+      "etag": "W/\"5d9a2406-88c1\"",
+      "type": "image/svg+xml",
+      "size": 35009,
+      "url": "https://bestdori.com/res/icon/band_2.svg",
+      "at": "2026-12-12T09:31:18.935Z"
+    },
+    "assets/img/band-logos/2_L.png": {
+      "etag": "\"68f83661-3e97\"",
+      "type": "image/png",
+      "size": 16023,
+      "url": "https://bestdori.com/assets/jp/band/logo/002_rip/logoL.png",
+      "at": "2026-12-12T09:31:21.259Z"
+    },
+    "assets/img/band-logos/2_S.png": {
+      "etag": "\"68f83661-1387\"",
+      "type": "image/png",
+      "size": 4999,
+      "url": "https://bestdori.com/assets/jp/band/logo/002_rip/logoS.png",
+      "at": "2026-12-12T09:31:22.764Z"
+    },
+    "assets/img/band-icons/3.svg": {
+      "etag": "W/\"5d9a2408-983c\"",
+      "type": "image/svg+xml",
+      "size": 38972,
+      "url": "https://bestdori.com/res/icon/band_3.svg",
+      "at": "2026-12-12T09:31:24.455Z"
+    },
+    "assets/img/band-logos/3_L.png": {
+      "etag": "\"68f9775c-32e5\"",
+      "type": "image/png",
+      "size": 13029,
+      "url": "https://bestdori.com/assets/jp/band/logo/003_rip/logoL.png",
+      "at": "2026-12-12T09:31:25.327Z"
+    },
+    "assets/img/band-logos/3_S.png": {
+      "etag": "\"68f9775c-17d3\"",
+      "type": "image/png",
+      "size": 6099,
+      "url": "https://bestdori.com/assets/jp/band/logo/003_rip/logoS.png",
+      "at": "2026-12-12T09:31:27.283Z"
+    },
+    "assets/img/band-icons/4.svg": {
+      "etag": "W/\"5d9a2409-851a\"",
+      "type": "image/svg+xml",
+      "size": 34074,
+      "url": "https://bestdori.com/res/icon/band_4.svg",
+      "at": "2026-12-12T09:31:29.060Z"
+    },
+    "assets/img/band-logos/4_L.png": {
+      "etag": "\"68f8a0dc-4521\"",
+      "type": "image/png",
+      "size": 17697,
+      "url": "https://bestdori.com/assets/jp/band/logo/004_rip/logoL.png",
+      "at": "2026-12-12T09:31:31.717Z"
+    },
+    "assets/img/band-logos/4_S.png": {
+      "etag": "\"68f8a0dc-1e79\"",
+      "type": "image/png",
+      "size": 7801,
+      "url": "https://bestdori.com/assets/jp/band/logo/004_rip/logoS.png",
+      "at": "2026-12-12T09:31:32.564Z"
+    },
+    "assets/img/band-icons/5.svg": {
+      "etag": "W/\"5d9a240b-e532\"",
+      "type": "image/svg+xml",
+      "size": 58674,
+      "url": "https://bestdori.com/res/icon/band_5.svg",
+      "at": "2026-12-12T09:31:34.461Z"
+    },
+    "assets/img/band-logos/5_L.png": {
+      "etag": "\"68f8176a-5dbf\"",
+      "type": "image/png",
+      "size": 23999,
+      "url": "https://bestdori.com/assets/jp/band/logo/005_rip/logoL.png",
+      "at": "2026-12-12T09:31:36.498Z"
+    },
+    "assets/img/band-logos/5_S.png": {
+      "etag": "\"68f8176a-1df9\"",
+      "type": "image/png",
+      "size": 7673,
+      "url": "https://bestdori.com/assets/jp/band/logo/005_rip/logoS.png",
+      "at": "2026-12-12T09:31:37.757Z"
+    },
+    "assets/img/band-icons/18.svg": {
+      "etag": "W/\"5ee016d3-197e\"",
+      "type": "image/svg+xml",
+      "size": 6526,
+      "url": "https://bestdori.com/res/icon/band_18.svg",
+      "at": "2026-12-12T09:31:39.659Z"
+    },
+    "assets/img/band-logos/18_L.png": {
+      "etag": "\"68f88a6c-243b\"",
+      "type": "image/png",
+      "size": 9275,
+      "url": "https://bestdori.com/assets/jp/band/logo/018_rip/logoL.png",
+      "at": "2026-12-12T09:31:41.202Z"
+    },
+    "assets/img/band-logos/18_S.png": {
+      "etag": "\"68f88a6c-123c\"",
+      "type": "image/png",
+      "size": 4668,
+      "url": "https://bestdori.com/assets/jp/band/logo/018_rip/logoS.png",
+      "at": "2026-12-12T09:31:42.876Z"
+    },
+    "assets/img/band-icons/21.svg": {
+      "etag": "W/\"5e6e3daa-372b\"",
+      "type": "image/svg+xml",
+      "size": 14123,
+      "url": "https://bestdori.com/res/icon/band_21.svg",
+      "at": "2026-12-12T09:31:44.462Z"
+    },
+    "assets/img/band-logos/21_L.png": {
+      "etag": "\"68f864c0-3539\"",
+      "type": "image/png",
+      "size": 13625,
+      "url": "https://bestdori.com/assets/jp/band/logo/021_rip/logoL.png",
+      "at": "2026-12-12T09:31:46.530Z"
+    },
+    "assets/img/band-logos/21_S.png": {
+      "etag": "\"68f864c0-1972\"",
+      "type": "image/png",
+      "size": 6514,
+      "url": "https://bestdori.com/assets/jp/band/logo/021_rip/logoS.png",
+      "at": "2026-12-12T09:31:48.811Z"
+    },
+    "assets/img/band-icons/45.svg": {
+      "etag": "W/\"65048b87-1ffa\"",
+      "type": "image/svg+xml",
+      "size": 8186,
+      "url": "https://bestdori.com/res/icon/band_45.svg",
+      "at": "2026-12-12T09:31:49.376Z"
+    },
+    "assets/img/band-logos/45_L.png": {
+      "etag": "\"68f945af-2d9c\"",
+      "type": "image/png",
+      "size": 11676,
+      "url": "https://bestdori.com/assets/jp/band/logo/045_rip/logoL.png",
+      "at": "2026-12-12T09:31:50.514Z"
+    },
+    "assets/img/band-logos/45_S.png": {
+      "etag": "\"68f945af-1a64\"",
+      "type": "image/png",
+      "size": 6756,
+      "url": "https://bestdori.com/assets/jp/band/logo/045_rip/logoS.png",
+      "at": "2026-12-12T09:31:51.609Z"
+    },
+    "assets/img/portraits/25.png": {
+      "etag": "\"68f85e3c-28b9f\"",
+      "type": "image/png",
+      "size": 166815,
+      "url": "https://bestdori.com/assets/jp/ui/character_kv_image/025_rip/image.png",
+      "at": "2026-12-12T09:33:56.560Z"
+    }
+  },
+  "generated": "2026-12-12T09:54:59.363Z",
+  "note": "由 seed-cache.mjs 从 legacy/BestDORI 迁移；之后的变更由 update.mjs 增量写入",
+  "lastUpdate": {
+    "at": "2026-12-12T09:54:59.363Z",
+    "changeCount": 0,
+    "changes": []
+  }
+}

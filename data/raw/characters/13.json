@@ -1,0 +1,354 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "北沢 はぐみ",
+    "Hagumi Kitazawa",
+    "北澤 育美",
+    "北泽 育美",
+    "키타자와 하구미"
+  ],
+  "firstName": [
+    "はぐみ",
+    "Hagumi",
+    "育美",
+    "育美",
+    "하구미"
+  ],
+  "lastName": [
+    "北沢",
+    "Kitazawa",
+    "北澤",
+    "北泽",
+    "키타자와"
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 3,
+  "colorCode": "#FF9922",
+  "sdAssetBundleName": "00013",
+  "defaultCostumeId": 1620,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 13,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00013_2023",
+            "live2dAssetBundleName": "013_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00113",
+            "live2dAssetBundleName": "013_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00013_casual_summer_2023",
+            "live2dAssetBundleName": "013_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00113_summer",
+            "live2dAssetBundleName": "013_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00013_casual_winter_2023",
+            "live2dAssetBundleName": "013_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00113",
+            "live2dAssetBundleName": "013_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00013_casual_winter_2023",
+            "live2dAssetBundleName": "013_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00113",
+            "live2dAssetBundleName": "013_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 13,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00013",
+            "live2dAssetBundleName": "013_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00113",
+            "live2dAssetBundleName": "013_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00013_casual_summer",
+            "live2dAssetBundleName": "013_casual_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00113_summer",
+            "live2dAssetBundleName": "013_school_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00013_casual_winter",
+            "live2dAssetBundleName": "013_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00113",
+            "live2dAssetBundleName": "013_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00013_casual_winter",
+            "live2dAssetBundleName": "013_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00113",
+            "live2dAssetBundleName": "013_school_winter",
+            "seasonType": "season_2"
+          }
+        ]
+      },
+      "season_1": {
+        "entries": [
+          {
+            "characterId": 13,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00013",
+            "live2dAssetBundleName": "013_casual",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00113",
+            "live2dAssetBundleName": "013_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00013_casual_summer",
+            "live2dAssetBundleName": "013_casual_summer",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00113_summer",
+            "live2dAssetBundleName": "013_school_summer",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00013_casual_winter",
+            "live2dAssetBundleName": "013_casual_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00113",
+            "live2dAssetBundleName": "013_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00013_casual_winter",
+            "live2dAssetBundleName": "013_casual_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00113",
+            "live2dAssetBundleName": "013_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 99,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_APRILFOOL",
+            "sdAssetBundleName": "00013_casual_2018_aprilfool",
+            "live2dAssetBundleName": "013_2018af_casual",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 13,
+            "basicSeasonId": 99,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_APRILFOOL",
+            "sdAssetBundleName": "00013_uniform_2018_aprilfool",
+            "live2dAssetBundleName": "013_2018af_school_winter",
+            "seasonType": "season_1"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "きたざわ はぐみ",
+    "　",
+    "Kitazawa Hagumi",
+    "Kitazawa Hagumi",
+    "키타자와 하구미"
+  ],
+  "profile": {
+    "characterVoice": [
+      "吉田有里",
+      "Yuri Yoshida",
+      "吉田有里",
+      "吉田有里",
+      "요시다 유리"
+    ],
+    "favoriteFood": [
+      "自分のお店のコロッケ、お肉、カレー",
+      "Kitazawa croquettes, meat, curry",
+      "自己店裡的可樂餅、肉、咖哩",
+      "自家店里的可乐饼、肉、咖喱",
+      "우리 가게의 크로켓, 고기, 카레"
+    ],
+    "hatedFood": [
+      "なし！",
+      "None!",
+      "無",
+      "没有！",
+      "없음!"
+    ],
+    "hobby": [
+      "マラソン",
+      "Marathons",
+      "馬拉松",
+      "马拉松",
+      "마라톤"
+    ],
+    "selfIntroduction": [
+      "元気いっぱいで、表情豊かなハロー、ハッピーワールド！のベーシスト。コロッケが有名な精肉店の娘で、店番に立つことも多い。キャプテンを務めるソフトボールチームの試合中など、いざという時には頼れるしっかり者の一面を見せる。",
+      "Hello, Happy World!'s animated and expressive bassist. She is also the daughter of a butcher famous for its croquettes and can often be seen manning the store. During critical moments, such as when the softball team she captains has a game, she can be quite dependable as well.",
+      "精神飽滿，表情豐富，Hello, Happy World!的貝斯手。以可樂餅聞名的肉店家的女兒，常常會幫忙顧店。在擔任隊長的壘球隊比賽等的場面，也能見到他在關鍵時刻表現出的值得信賴，能幹的一面。",
+      "充满活力，表情丰富，担任Hello, Happy World! 的贝斯手。是以可乐饼闻名的肉店的女儿，经常在店里帮忙。在垒球队里担任队长，在比赛等重要时刻会展现出值得信赖的可靠一面。",
+      "항상 밝고 활발하며 풍부한 감수성과 순수한 마음을 가지고 있다.\n크로켓이 유명한 정육점의 딸로 고향과 친구를 무척 소중히 하고 상점가 사람들한테\n사랑받고 있다. 운동신경이 뛰어나고 동네 소프트볼팀의 에이스이자 주장이다."
+    ],
+    "school": [
+      "花咲川女子学園",
+      "Hanasakigawa Girls' Academy",
+      "花咲川女子學園",
+      "花咲川女子学园",
+      "hanasakigawa_high"
+    ],
+    "schoolCls": [
+      "E組",
+      "E",
+      "E組",
+      "E班",
+      "E반"
+    ],
+    "schoolYear": [
+      "高校3年生",
+      "High School 3rd-Year",
+      "高中3年級",
+      "高中3年级",
+      2
+    ],
+    "part": "base",
+    "birthday": "964882800000",
+    "constellation": "leo",
+    "height": 152
+  }
+}

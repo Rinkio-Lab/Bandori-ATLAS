@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" data-density="comfortable" data-motion="on">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BanG Dream! ATLAS · 角色图鉴 &amp; CiRCLE 年譜</title>
+<meta name="description" content="BanG Dream! 非官方粉丝资料室：角色立绘与档案、12 支乐队、双线编年史、生日倒计时、Live 与歌曲目录、分类出处。">
+<link rel="icon" href="assets/img/band-icons/1.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/css/shell.css">
+<link rel="stylesheet" href="assets/css/player.css">
+<script src="assets/data/core.js"></script>
+<script src="assets/data/timeline.js"></script>
+<script src="assets/data/lives.js"></script>
+<script src="assets/data/i18n.js"></script>
+<script src="assets/data/bestdori.js"></script>
+<script src="assets/data/catalog.js"></script>
+<script src="assets/data/ournotes.js"></script>
+<script src="assets/data/song-meta.js"></script>
+<script src="assets/data/ui-strings.js"></script>
+<script src="assets/data/atlas-extra.js"></script>
+</head>
+<body>
+<div class="app-shell" id="appShell">
+
+  <!-- ================= 可伸缩侧边栏 ================= -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sb-brand">
+      <div class="sb-logo" title="BanG Dream! ATLAS">BanG Dream! <span>ATLAS</span></div>
+      <button class="sb-toggle icon-btn" id="sbToggle" data-act="sidebar-toggle" data-tip="收起侧边栏" aria-label="收起侧边栏">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+    </div>
+    <button class="sb-search" data-act="global-search" data-tip="全站搜索">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <span class="sb-search-text" data-u="ctl.search">全站搜索</span><kbd>Ctrl K</kbd>
+    </button>
+    <nav class="sb-nav" id="sbNav"></nav>
+    <div class="sb-foot" id="sbFoot"></div>
+  </aside>
+
+  <!-- ================= 工作区 ================= -->
+  <div class="workspace">
+    <header class="topbar">
+      <div class="tb-left">
+        <button class="icon-btn tb-menu" data-act="sidebar-toggle" data-tip="展开/收起侧边栏" aria-label="展开或收起侧边栏">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="crumb" id="crumb"></div>
+      </div>
+      <div class="tb-right">
+        <button class="icon-btn" data-act="popmenu" data-menu="lang" data-tip="界面语言" aria-label="界面语言">文</button>
+        <button class="icon-btn" data-act="popmenu" data-menu="theme" data-tip="主题" aria-label="主题">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a9 9 0 100 18V3z"/></svg>
+        </button>
+        <button class="icon-btn" data-act="popmenu" data-menu="more" data-tip="更多" aria-label="更多">
+          <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="content" id="content">
+      <!-- 主视图：角色图鉴（旧项目结构） -->
+      <section class="view" id="viewChars">
+        <div class="date-bar">
+          <div class="today-date" id="todayDate"></div>
+          <div class="upcoming-birthdays" id="upcomingBirthdays"></div>
+        </div>
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <span class="toolbar-label" data-u="search">搜索:</span>
+            <input type="text" id="searchInput" data-act="char-search" placeholder="Search...">
+          </div>
+          <div class="toolbar-group" id="sortGroup"></div>
+          <div class="toolbar-group">
+            <span class="toolbar-label" data-u="position">位置:</span>
+            <div class="position-filters" id="positionFilters"></div>
+            <div class="filter-mode" id="filterMode"></div>
+          </div>
+          <div class="toolbar-group">
+            <span class="toolbar-label" data-u="constellation">星座:</span>
+            <select id="filterConstellation" data-act="constellation"><option value="all">全部</option></select>
+            <button id="resetBtn" data-act="reset">Reset</button>
+          </div>
+        </div>
+        <div class="stats" id="stats"></div>
+        <div class="band-tabs" id="bandTabs"></div>
+        <div class="char-grid" id="charGrid"></div>
+      </section>
+
+      <!-- 其它分区 -->
+      <main class="view hidden" id="view"></main>
+      <div class="main-footer" id="mainFooter"></div>
+    </div>
+
+    <!-- ================= LyricEx 风格播放器 ================= -->
+    <div class="player" id="player" data-state="idle">
+      <div class="pl-visual" id="plVisual" aria-hidden="true"></div>
+      <div class="pl-progress" id="plProgress" title="拖动定位">
+        <div class="pl-fill" id="plFill"></div><div class="pl-thumb" id="plThumb"></div>
+      </div>
+      <div class="pl-row">
+        <button class="pl-track" id="plTrack" data-act="player-expand" data-tip="展开播放器">
+          <img id="plCover" alt="" src="">
+          <span class="pl-meta"><b id="plTitle">未在播放</b><small id="plSub">从曲目列表点击试听，或打开播放队列</small></span>
+        </button>
+        <div class="pl-ctrl">
+          <button class="pl-btn" id="plPrev" data-act="player-prev" data-tip="上一首" aria-label="上一首"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zm3 7l10-7v14z"/></svg></button>
+          <button class="pl-btn pl-play" id="plPlay" data-act="player-toggle" data-tip="播放/暂停" aria-label="播放或暂停"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7z"/></svg></button>
+          <button class="pl-btn" id="plNext" data-act="player-next" data-tip="下一首" aria-label="下一首"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM5 12l10-7v14z"/></svg></button>
+          <button class="pl-btn" id="plStop" data-act="player-stop" data-tip="停止" aria-label="停止"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="1"/></svg></button>
+        </div>
+        <span class="pl-time" id="plTime">0:00 / 0:00</span>
+        <div class="pl-ext">
+          <button class="pl-btn" id="plMode" data-act="player-mode" data-tip="循环模式" aria-label="循环模式">↻</button>
+          <button class="pl-btn" id="plShuffle" data-act="player-shuffle" data-tip="随机播放" aria-label="随机播放">⤨</button>
+          <button class="pl-btn" id="plMute" data-act="player-mute" data-tip="静音" aria-label="静音">◖))</button>
+          <input type="range" id="plVol" min="0" max="100" value="80" aria-label="音量">
+          <select id="plSpeed" aria-label="播放速度">
+            <option value="0.5">0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1.0x</option>
+            <option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="2">2.0x</option>
+          </select>
+          <button class="pl-btn pl-queue" id="plQueue" data-act="player-queue" data-tip="播放队列" aria-label="播放队列">☰ <span id="plQueueN">0</span></button>
+          <button class="pl-btn" id="plExpand" data-act="player-expand" data-tip="展开播放器" aria-label="展开播放器">⤢</button>
+          <button class="pl-btn" id="plMini" data-act="player-mini" data-tip="迷你模式" aria-label="迷你模式">⤡</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="queue-drawer" id="queueDrawer" hidden>
+      <div class="qd-head"><b id="qdTitle">播放队列</b><button class="icon-btn" data-act="player-queue" aria-label="关闭">×</button></div>
+      <div class="qd-body" id="queueList"></div>
+    </div>
+
+    <div class="player-panel" id="playerPanel" hidden>
+      <div class="pp-head"><span id="ppKicker">NOW PLAYING</span><button class="icon-btn" data-act="player-expand" aria-label="收起">×</button></div>
+      <div class="pp-body">
+        <div class="pp-art"><img id="ppCover" src="" alt=""></div>
+        <div class="pp-info"><h2 id="ppTitle">未在播放</h2><div class="pp-sub" id="ppSub"></div>
+          <div class="pp-fields" id="ppFields"></div>
+          <div class="pp-progress"><div class="pl-progress" id="ppProgress"><div class="pl-fill" id="ppFill"></div><div class="pl-thumb" id="ppThumb"></div></div><span class="pl-time" id="ppTime">0:00 / 0:00</span></div>
+          <div class="pp-ctrl" id="ppCtrl"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mini-player" id="miniPlayer" hidden>
+      <img id="miniCover" src="" alt="">
+      <span id="miniTitle">未在播放</span>
+      <button class="pl-btn" data-act="player-mini-play" aria-label="播放或暂停">▶</button>
+      <button class="pl-btn" data-act="player-next" aria-label="下一首">⏭</button>
+      <button class="pl-btn" data-act="player-mini" data-tip="还原" aria-label="还原">⤢</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 悬浮菜单 ================= -->
+<div class="popmenu" id="popLang" hidden></div>
+<div class="popmenu" id="popTheme" hidden></div>
+<div class="popmenu" id="popMore" hidden></div>
+
+<!-- 详情弹窗 -->
+<div class="modal" id="modal"><div class="modal-inner" id="modalInner"></div></div>
+
+<!-- 全站搜索 -->
+<div class="search-overlay" id="searchOverlay" hidden>
+  <div class="search-box">
+    <div class="search-head"><input type="text" id="globalInput" autocomplete="off"><button data-act="close-search">&times;</button></div>
+    <div class="search-hint" id="searchHint"></div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="assets/js/player.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

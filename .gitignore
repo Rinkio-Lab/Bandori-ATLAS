@@ -1,0 +1,16 @@
+# 依赖与缓存（不上传）
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 本地运行产生的临时/私有文件
+*.log
+*.tmp
+.playwright/
+.env
+.env.*
+
+# 说明：assets/、data/、legacy/、research/ 内的第三方下载资源是刻意保留并上传的，
+# 其版权与许可见 THIRD_PARTY_ASSETS.md 与 NOTICE.md；MIT 许可不适用于这些文件。

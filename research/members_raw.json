@@ -1,0 +1,324 @@
+{
+ "afterglow": [
+  {
+   "cid": "mitake-ran",
+   "name_ja": "美竹 蘭",
+   "initial": "美",
+   "meta": "Vo.&Gt. · 04.10"
+  },
+  {
+   "cid": "aoba-moca",
+   "name_ja": "青葉 モカ",
+   "initial": "青",
+   "meta": "Gt. · 09.03"
+  },
+  {
+   "cid": "uehara-himari",
+   "name_ja": "上原 ひまり",
+   "initial": "上",
+   "meta": "Ba. · 10.23"
+  },
+  {
+   "cid": "udagawa-tomoe",
+   "name_ja": "宇田川 巴",
+   "initial": "宇",
+   "meta": "Dr. · 04.15"
+  },
+  {
+   "cid": "hazawa-tsugumi",
+   "name_ja": "羽沢 つぐみ",
+   "initial": "羽",
+   "meta": "Key. · 01.07"
+  }
+ ],
+ "ave-mujica": [
+  {
+   "cid": "misumi-uika",
+   "name_ja": "ドロリス / 三角 初華",
+   "initial": "ド",
+   "meta": "Gt.&Vo. · 06.26"
+  },
+  {
+   "cid": "wakaba-mutsumi",
+   "name_ja": "モーティス / 若葉 睦",
+   "initial": "モ",
+   "meta": "Gt. · 01.14"
+  },
+  {
+   "cid": "yahata-umiri",
+   "name_ja": "ティモリス / 八幡 海鈴",
+   "initial": "テ",
+   "meta": "Ba. · 04.07"
+  },
+  {
+   "cid": "yutenji-nyamu",
+   "name_ja": "アモーリス / 祐天寺 にゃむ",
+   "initial": "ア",
+   "meta": "Dr. · 06.01"
+  },
+  {
+   "cid": "togawa-sakiko",
+   "name_ja": "オブリビオニス / 豊川 祥子",
+   "initial": "オ",
+   "meta": "Key. · 02.14"
+  }
+ ],
+ "hello-happy-world": [
+  {
+   "cid": "tsurumaki-kokoro",
+   "name_ja": "弦巻 こころ",
+   "initial": "弦",
+   "meta": "Vo. · 08.08"
+  },
+  {
+   "cid": "seta-kaoru",
+   "name_ja": "瀬田 薫",
+   "initial": "瀬",
+   "meta": "Gt. · 02.28"
+  },
+  {
+   "cid": "kitazawa-hagumi",
+   "name_ja": "北沢 はぐみ",
+   "initial": "北",
+   "meta": "Ba. · 07.30"
+  },
+  {
+   "cid": "matsubara-kanon",
+   "name_ja": "松原 花音",
+   "initial": "松",
+   "meta": "Dr. · 05.11"
+  },
+  {
+   "cid": "michelle",
+   "name_ja": "ミッシェル",
+   "initial": "ミ",
+   "meta": "DJ · 10.01"
+  }
+ ],
+ "ikka-dumb-rock": [],
+ "millsage": [],
+ "morfonica": [
+  {
+   "cid": "kurata-mashiro",
+   "name_ja": "倉田 ましろ",
+   "initial": "倉",
+   "meta": "Vo. · 02.19"
+  },
+  {
+   "cid": "kirigaya-toko",
+   "name_ja": "桐ヶ谷 透子",
+   "initial": "桐",
+   "meta": "Gt. · 12.16"
+  },
+  {
+   "cid": "hiromachi-nanami",
+   "name_ja": "広町 七深",
+   "initial": "広",
+   "meta": "Ba. · 06.16"
+  },
+  {
+   "cid": "futaba-tsukushi",
+   "name_ja": "二葉 つくし",
+   "initial": "二",
+   "meta": "Dr. · 09.15"
+  },
+  {
+   "cid": "yashio-rui",
+   "name_ja": "八潮 瑠唯",
+   "initial": "八",
+   "meta": "Vn. · 11.19"
+  }
+ ],
+ "mygo": [
+  {
+   "cid": "takamatsu-tomori",
+   "name_ja": "高松 燈",
+   "initial": "高",
+   "meta": "Vo. · 11.22"
+  },
+  {
+   "cid": "chihaya-anon",
+   "name_ja": "千早 愛音",
+   "initial": "千",
+   "meta": "Gt. · 09.08"
+  },
+  {
+   "cid": "kaname-rana",
+   "name_ja": "要 楽奈",
+   "initial": "要",
+   "meta": "Gt. · 02.22"
+  },
+  {
+   "cid": "nagasaki-soyo",
+   "name_ja": "長崎 そよ",
+   "initial": "長",
+   "meta": "Ba. · 05.27"
+  },
+  {
+   "cid": "shiina-taki",
+   "name_ja": "椎名 立希",
+   "initial": "椎",
+   "meta": "Dr. · 08.09"
+  }
+ ],
+ "pastel-palettes": [
+  {
+   "cid": "maruyama-aya",
+   "name_ja": "丸山 彩",
+   "initial": "丸",
+   "meta": "Vo. · 12.27"
+  },
+  {
+   "cid": "hikawa-hina",
+   "name_ja": "氷川 日菜",
+   "initial": "氷",
+   "meta": "Gt. · 03.20"
+  },
+  {
+   "cid": "shirasagi-chisato",
+   "name_ja": "白鷺 千聖",
+   "initial": "白",
+   "meta": "Ba. · 04.06"
+  },
+  {
+   "cid": "yamato-maya",
+   "name_ja": "大和 麻弥",
+   "initial": "大",
+   "meta": "Dr. · 11.03"
+  },
+  {
+   "cid": "wakamiya-eve",
+   "name_ja": "若宮 イヴ",
+   "initial": "若",
+   "meta": "Key. · 06.27"
+  }
+ ],
+ "poppin-party": [
+  {
+   "cid": "toyama-kasumi",
+   "name_ja": "戸山 香澄",
+   "initial": "戸",
+   "meta": "Gt.&Vo. · 07.14"
+  },
+  {
+   "cid": "hanazono-tae",
+   "name_ja": "花園 たえ",
+   "initial": "花",
+   "meta": "Gt. · 12.04"
+  },
+  {
+   "cid": "ushigome-rimi",
+   "name_ja": "牛込 りみ",
+   "initial": "牛",
+   "meta": "Ba. · 03.23"
+  },
+  {
+   "cid": "yamabuki-saya",
+   "name_ja": "山吹 沙綾",
+   "initial": "山",
+   "meta": "Dr. · 05.19"
+  },
+  {
+   "cid": "ichigaya-arisa",
+   "name_ja": "市ヶ谷 有咲",
+   "initial": "市",
+   "meta": "Key. · 10.27"
+  }
+ ],
+ "raise-a-suilen": [
+  {
+   "cid": "layer",
+   "name_ja": "レイヤ",
+   "initial": "レ",
+   "meta": "Vo.&Ba. · 01.13"
+  },
+  {
+   "cid": "lock",
+   "name_ja": "ロック",
+   "initial": "ロ",
+   "meta": "Gt. · 07.17"
+  },
+  {
+   "cid": "masking",
+   "name_ja": "マスキング",
+   "initial": "マ",
+   "meta": "Dr. · 05.12"
+  },
+  {
+   "cid": "pareo",
+   "name_ja": "パレオ",
+   "initial": "パ",
+   "meta": "Key. · 03.25"
+  },
+  {
+   "cid": "chu2",
+   "name_ja": "チュチュ",
+   "initial": "チ",
+   "meta": "DJ · 12.07"
+  }
+ ],
+ "roselia": [
+  {
+   "cid": "minato-yukina",
+   "name_ja": "湊 友希那",
+   "initial": "湊",
+   "meta": "Vo. · 10.26"
+  },
+  {
+   "cid": "hikawa-sayo",
+   "name_ja": "氷川 紗夜",
+   "initial": "氷",
+   "meta": "Gt. · 03.20"
+  },
+  {
+   "cid": "imai-lisa",
+   "name_ja": "今井 リサ",
+   "initial": "今",
+   "meta": "Ba. · 08.25"
+  },
+  {
+   "cid": "udagawa-ako",
+   "name_ja": "宇田川 あこ",
+   "initial": "宇",
+   "meta": "Dr. · 07.03"
+  },
+  {
+   "cid": "shirokane-rinko",
+   "name_ja": "白金 燐子",
+   "initial": "白",
+   "meta": "Key. · 10.17"
+  }
+ ],
+ "yumemita": [
+  {
+   "cid": "nakamachi-arale",
+   "name_ja": "仲町 あられ",
+   "initial": "仲",
+   "meta": "Vo. · 08.16"
+  },
+  {
+   "cid": "miyanaga-nonoka",
+   "name_ja": "宮永 ののか",
+   "initial": "宮",
+   "meta": "Gt. · 04.17"
+  },
+  {
+   "cid": "minetsuki-ritsu",
+   "name_ja": "峰月 律",
+   "initial": "峰",
+   "meta": "Gt. · 02.07"
+  },
+  {
+   "cid": "fuji-miyako",
+   "name_ja": "藤 都子",
+   "initial": "藤",
+   "meta": "Key. · 09.19"
+  },
+  {
+   "cid": "sengoku-yuno",
+   "name_ja": "千石 ユノ",
+   "initial": "千",
+   "meta": "DJ&Mp. · 11.04"
+  }
+ ]
+}

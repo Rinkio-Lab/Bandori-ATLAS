@@ -1,0 +1,1423 @@
+{
+  "nav.characters": {
+    "zh-CN": "角色图鉴",
+    "zh-TW": "角色圖鑑",
+    "ja": "キャラクター",
+    "en": "Characters",
+    "ko": "캐릭터"
+  },
+  "nav.bands": {
+    "zh-CN": "乐队",
+    "zh-TW": "樂隊",
+    "ja": "バンド",
+    "en": "Bands",
+    "ko": "밴드"
+  },
+  "nav.timeline": {
+    "zh-CN": "年谱（考据）",
+    "zh-TW": "年譜（考據）",
+    "ja": "年譜（考証）",
+    "en": "Chronicle (research)",
+    "ko": "연보 (고증)"
+  },
+  "nav.birthday": {
+    "zh-CN": "生日与倒计时",
+    "zh-TW": "生日與倒數",
+    "ja": "誕生日・カウントダウン",
+    "en": "Birthdays & Countdown",
+    "ko": "생일 · 카운트다운"
+  },
+  "nav.lives": {
+    "zh-CN": "Live 档案",
+    "zh-TW": "Live 檔案",
+    "ja": "ライブ記録",
+    "en": "Live Archive",
+    "ko": "라이브 기록"
+  },
+  "nav.catalog": {
+    "zh-CN": "资料目录",
+    "zh-TW": "資料目錄",
+    "ja": "データ目録",
+    "en": "Catalog",
+    "ko": "데이터 목록"
+  },
+  "nav.sources": {
+    "zh-CN": "资料来源",
+    "zh-TW": "資料來源",
+    "ja": "出典",
+    "en": "Sources",
+    "ko": "출처"
+  },
+  "nav.about": {
+    "zh-CN": "关于",
+    "zh-TW": "關於",
+    "ja": "本サイトについて",
+    "en": "About",
+    "ko": "소개"
+  },
+  "sec.characters": {
+    "zh-CN": "角色图鉴",
+    "zh-TW": "角色圖鑑",
+    "ja": "キャラクター図鑑",
+    "en": "Character Browser",
+    "ko": "캐릭터 도감"
+  },
+  "sec.bands": {
+    "zh-CN": "12 支主要乐队",
+    "zh-TW": "12 支主要樂隊",
+    "ja": "12 の主要バンド",
+    "en": "12 Main Bands",
+    "ko": "12개 주요 밴드"
+  },
+  "sec.timeline": {
+    "zh-CN": "CiRCLE 年譜 · 附属考据",
+    "zh-TW": "CiRCLE 年譜 · 附屬考據",
+    "ja": "CiRCLE 年譜 · 付属考証",
+    "en": "CiRCLE Chronicle · companion",
+    "ko": "CiRCLE 연보 · 부록 고증"
+  },
+  "sec.birthday": {
+    "zh-CN": "最近过生日的人",
+    "zh-TW": "最近過生日的人",
+    "ja": "直近の誕生日",
+    "en": "Nearest Birthday",
+    "ko": "가장 가까운 생일"
+  },
+  "sec.lives": {
+    "zh-CN": "Live 档案",
+    "zh-TW": "Live 檔案",
+    "ja": "ライブ記録",
+    "en": "Live Archive",
+    "ko": "라이브 기록"
+  },
+  "sec.catalog": {
+    "zh-CN": "资料目录与全文检索",
+    "zh-TW": "資料目錄與全文檢索",
+    "ja": "データ目録・全文検索",
+    "en": "Catalog & full-text search",
+    "ko": "데이터 목록 · 전체 검색"
+  },
+  "sec.sources": {
+    "zh-CN": "资料来源与版权",
+    "zh-TW": "資料來源與版權",
+    "ja": "出典・権利表記",
+    "en": "Sources & rights",
+    "ko": "출처 · 권리 표기"
+  },
+  "sec.about": {
+    "zh-CN": "关于本站",
+    "zh-TW": "關於本站",
+    "ja": "本サイトについて",
+    "en": "About this archive",
+    "ko": "이 아카이브에 대해"
+  },
+  "lead.characters": {
+    "zh-CN": "以 Bestdori 公开 API 为底，40 位主线角色的立绘、档案与 Live2D 资源；与考据年谱的人物资料相互链接。",
+    "zh-TW": "以 Bestdori 公開 API 為底，40 位主線角色的立繪、檔案與 Live2D 資源；與考據年譜的人物資料相互連結。",
+    "ja": "Bestdori 公開 API を基に、40 人のメインキャラの立ち絵・プロフィール・Live2D を収録。考証年譜の人物とも相互リンク。",
+    "en": "Built on the public Bestdori API: portraits, profiles and Live2D sets for 40 main characters, cross-linked with the research chronicle.",
+    "ko": "Bestdori 공개 API 기반, 40명 주요 캐릭터의 일러스트·프로필·Live2D. 고증 연보 인물과 상호 연결."
+  },
+  "lead.catalog": {
+    "zh-CN": "歌曲、活动、卡面、服装与卡池的多语言名称都进入全文索引。输入任意语言的名字即可检索。",
+    "zh-TW": "歌曲、活動、卡面、服裝與卡池的多語言名稱都進入全文索引。輸入任意語言的名字即可檢索。",
+    "ja": "楽曲・イベント・カード・衣装・ガチャの多言語名を全文索引に収録。どの言語でも検索できます。",
+    "en": "Multilingual names of songs, events, cards, costumes and gacha are all indexed. Search in any language.",
+    "ko": "곡·이벤트·카드·의상·가챠의 다국어 이름이 모두 색인됩니다. 어떤 언어로도 검색 가능."
+  },
+  "lead.sources": {
+    "zh-CN": "按类别查看，不再是一整条长列表。每条都写明取用范围、检索日、许可、获取方式与备注。",
+    "zh-TW": "按類別查看，不再是一整條長列表。每條都寫明取用範圍、檢索日、許可、取得方式與備註。",
+    "ja": "カテゴリ別に表示。長い一覧ではなく、利用範囲・取得日・ライセンス・取得方法・備考を明記。",
+    "en": "Browse by category instead of one long list. Each entry records scope, access date, licence, method and notes.",
+    "ko": "카테고리별로 탐색. 각 항목에 사용 범위·조회일·라이선스·수집 방법·비고를 명시."
+  },
+  "x.all": {
+    "zh-CN": "全部",
+    "zh-TW": "全部",
+    "ja": "すべて",
+    "en": "All",
+    "ko": "전체"
+  },
+  "x.search": {
+    "zh-CN": "搜索",
+    "zh-TW": "搜尋",
+    "ja": "検索",
+    "en": "Search",
+    "ko": "검색"
+  },
+  "x.searchHere": {
+    "zh-CN": "在此页内搜索…",
+    "zh-TW": "在此頁內搜尋…",
+    "ja": "このページ内を検索…",
+    "en": "Search within this page…",
+    "ko": "이 페이지에서 검색…"
+  },
+  "x.reset": {
+    "zh-CN": "重置",
+    "zh-TW": "重設",
+    "ja": "リセット",
+    "en": "Reset",
+    "ko": "초기화"
+  },
+  "x.results": {
+    "zh-CN": "个结果",
+    "zh-TW": "個結果",
+    "ja": "件",
+    "en": "results",
+    "ko": "개 결과"
+  },
+  "x.noData": {
+    "zh-CN": "暂无数据",
+    "zh-TW": "暫無資料",
+    "ja": "データなし",
+    "en": "No data",
+    "ko": "데이터 없음"
+  },
+  "x.empty": {
+    "zh-CN": "没有匹配的内容，换个词试试。",
+    "zh-TW": "沒有符合的內容，換個詞試試。",
+    "ja": "一致する項目がありません。別の語をお試しください。",
+    "en": "No matches. Try another word.",
+    "ko": "일치하는 항목이 없습니다. 다른 단어를 입력해 보세요."
+  },
+  "x.prev": {
+    "zh-CN": "上一位",
+    "zh-TW": "上一位",
+    "ja": "前へ",
+    "en": "Previous",
+    "ko": "이전"
+  },
+  "x.next": {
+    "zh-CN": "下一位",
+    "zh-TW": "下一位",
+    "ja": "次へ",
+    "en": "Next",
+    "ko": "다음"
+  },
+  "x.detail": {
+    "zh-CN": "查看详情",
+    "zh-TW": "查看詳情",
+    "ja": "詳細を見る",
+    "en": "Details",
+    "ko": "상세 보기"
+  },
+  "x.source": {
+    "zh-CN": "来源",
+    "zh-TW": "來源",
+    "ja": "出典",
+    "en": "Source",
+    "ko": "출처"
+  },
+  "x.license": {
+    "zh-CN": "许可",
+    "zh-TW": "許可",
+    "ja": "ライセンス",
+    "en": "Licence",
+    "ko": "라이선스"
+  },
+  "x.method": {
+    "zh-CN": "获取方式",
+    "zh-TW": "取得方式",
+    "ja": "取得方法",
+    "en": "Method",
+    "ko": "수집 방법"
+  },
+  "x.date": {
+    "zh-CN": "日期",
+    "zh-TW": "日期",
+    "ja": "日付",
+    "en": "Date",
+    "ko": "날짜"
+  },
+  "x.link": {
+    "zh-CN": "打开原文",
+    "zh-TW": "開啟原文",
+    "ja": "元記事を開く",
+    "en": "Open source",
+    "ko": "원문 열기"
+  },
+  "x.category": {
+    "zh-CN": "类别",
+    "zh-TW": "類別",
+    "ja": "カテゴリ",
+    "en": "Category",
+    "ko": "분류"
+  },
+  "x.count": {
+    "zh-CN": "条目",
+    "zh-TW": "條目",
+    "ja": "件",
+    "en": "entries",
+    "ko": "항목"
+  },
+  "x.showAll": {
+    "zh-CN": "展开全部",
+    "zh-TW": "展開全部",
+    "ja": "すべて表示",
+    "en": "Show all",
+    "ko": "전체 보기"
+  },
+  "x.collapse": {
+    "zh-CN": "收起",
+    "zh-TW": "收起",
+    "ja": "折りたたむ",
+    "en": "Collapse",
+    "ko": "접기"
+  },
+  "x.random": {
+    "zh-CN": "随机条目",
+    "zh-TW": "隨機條目",
+    "ja": "ランダム",
+    "en": "Random entry",
+    "ko": "무작위 항목"
+  },
+  "x.more": {
+    "zh-CN": "更多",
+    "zh-TW": "更多",
+    "ja": "もっと見る",
+    "en": "More",
+    "ko": "더 보기"
+  },
+  "x.match": {
+    "zh-CN": "命中",
+    "zh-TW": "命中",
+    "ja": "一致",
+    "en": "matches",
+    "ko": "일치"
+  },
+  "x.copy": {
+    "zh-CN": "复制",
+    "zh-TW": "複製",
+    "ja": "コピー",
+    "en": "Copy",
+    "ko": "복사"
+  },
+  "x.viewAll": {
+    "zh-CN": "查看全部",
+    "zh-TW": "查看全部",
+    "ja": "すべて見る",
+    "en": "View all",
+    "ko": "전체 보기"
+  },
+  "x.generatedAt": {
+    "zh-CN": "数据生成于",
+    "zh-TW": "資料產生於",
+    "ja": "データ生成",
+    "en": "Generated",
+    "ko": "데이터 생성"
+  },
+  "x.rights": {
+    "zh-CN": "版权归原作者所有",
+    "zh-TW": "版權歸原作者所有",
+    "ja": "著作権は原作者に帰属",
+    "en": "All rights belong to the original authors",
+    "ko": "저작권은 원 저작자에게 있습니다"
+  },
+  "x.note": {
+    "zh-CN": "备注",
+    "zh-TW": "備註",
+    "ja": "備考",
+    "en": "Note",
+    "ko": "비고"
+  },
+  "x.use": {
+    "zh-CN": "取用的数据",
+    "zh-TW": "取用的資料",
+    "ja": "利用範囲",
+    "en": "Data used",
+    "ko": "사용한 데이터"
+  },
+  "x.type": {
+    "zh-CN": "类型",
+    "zh-TW": "類型",
+    "ja": "種類",
+    "en": "Type",
+    "ko": "유형"
+  },
+  "x.band": {
+    "zh-CN": "乐队",
+    "zh-TW": "樂隊",
+    "ja": "バンド",
+    "en": "Band",
+    "ko": "밴드"
+  },
+  "x.character": {
+    "zh-CN": "角色",
+    "zh-TW": "角色",
+    "ja": "キャラクター",
+    "en": "Character",
+    "ko": "캐릭터"
+  },
+  "x.rarity": {
+    "zh-CN": "稀有度",
+    "zh-TW": "稀有度",
+    "ja": "レアリティ",
+    "en": "Rarity",
+    "ko": "레어도"
+  },
+  "x.attribute": {
+    "zh-CN": "属性",
+    "zh-TW": "屬性",
+    "ja": "属性",
+    "en": "Attribute",
+    "ko": "속성"
+  },
+  "x.published": {
+    "zh-CN": "发布",
+    "zh-TW": "發布",
+    "ja": "実装日",
+    "en": "Published",
+    "ko": "공개일"
+  },
+  "x.asset": {
+    "zh-CN": "资源名",
+    "zh-TW": "資源名",
+    "ja": "アセット名",
+    "en": "Asset",
+    "ko": "에셋명"
+  },
+  "x.length": {
+    "zh-CN": "时长",
+    "zh-TW": "時長",
+    "ja": "長さ",
+    "en": "Length",
+    "ko": "길이"
+  },
+  "x.levels": {
+    "zh-CN": "难度",
+    "zh-TW": "難度",
+    "ja": "難易度",
+    "en": "Levels",
+    "ko": "난이도"
+  },
+  "cat.songs": {
+    "zh-CN": "歌曲",
+    "zh-TW": "歌曲",
+    "ja": "楽曲",
+    "en": "Songs",
+    "ko": "곡"
+  },
+  "cat.events": {
+    "zh-CN": "活动",
+    "zh-TW": "活動",
+    "ja": "イベント",
+    "en": "Events",
+    "ko": "이벤트"
+  },
+  "cat.cards": {
+    "zh-CN": "卡面",
+    "zh-TW": "卡面",
+    "ja": "カード",
+    "en": "Cards",
+    "ko": "카드"
+  },
+  "cat.costumes": {
+    "zh-CN": "服装",
+    "zh-TW": "服裝",
+    "ja": "衣装",
+    "en": "Costumes",
+    "ko": "의상"
+  },
+  "cat.gacha": {
+    "zh-CN": "卡池",
+    "zh-TW": "卡池",
+    "ja": "ガチャ",
+    "en": "Gacha",
+    "ko": "가챠"
+  },
+  "src.categories": {
+    "zh-CN": "按分类查看",
+    "zh-TW": "按分類查看",
+    "ja": "カテゴリ別",
+    "en": "Browse by category",
+    "ko": "분류별 보기"
+  },
+  "src.search": {
+    "zh-CN": "搜索来源 / 许可 / 用途…",
+    "zh-TW": "搜尋來源 / 許可 / 用途…",
+    "ja": "出典・ライセンス・用途を検索…",
+    "en": "Search sources, licences, usage…",
+    "ko": "출처·라이선스·용도 검색…"
+  },
+  "src.showDetail": {
+    "zh-CN": "展开字段",
+    "zh-TW": "展開欄位",
+    "ja": "詳細を開く",
+    "en": "Show fields",
+    "ko": "필드 펼치기"
+  },
+  "src.hideDetail": {
+    "zh-CN": "收起字段",
+    "zh-TW": "收起欄位",
+    "ja": "詳細を閉じる",
+    "en": "Hide fields",
+    "ko": "필드 접기"
+  },
+  "src.logTitle": {
+    "zh-CN": "增量更新与抓取日志",
+    "zh-TW": "增量更新與抓取日誌",
+    "ja": "差分更新・取得ログ",
+    "en": "Update & fetch log",
+    "ko": "증분 업데이트·수집 로그"
+  },
+  "src.inspTitle": {
+    "zh-CN": "灵感来源 / 二创站点",
+    "zh-TW": "靈感來源 / 二創站點",
+    "ja": "インスピレーション / ファンサイト",
+    "en": "Design inspiration / fan sites",
+    "ko": "영감 출처 / 팬 사이트"
+  },
+  "src.catAll": {
+    "zh-CN": "全部",
+    "zh-TW": "全部",
+    "ja": "すべて",
+    "en": "All",
+    "ko": "전체"
+  },
+  "bd.cards": {
+    "zh-CN": "相关卡面",
+    "zh-TW": "相關卡面",
+    "ja": "関連カード",
+    "en": "Related cards",
+    "ko": "관련 카드"
+  },
+  "bd.portrait": {
+    "zh-CN": "立绘",
+    "zh-TW": "立繪",
+    "ja": "立ち絵",
+    "en": "Key visual",
+    "ko": "일러스트"
+  },
+  "bd.icon": {
+    "zh-CN": "头像",
+    "zh-TW": "頭像",
+    "ja": "アイコン",
+    "en": "Icon",
+    "ko": "아이콘"
+  },
+  "bd.profile": {
+    "zh-CN": "档案",
+    "zh-TW": "檔案",
+    "ja": "プロフィール",
+    "en": "Profile",
+    "ko": "프로필"
+  },
+  "bd.jacket": {
+    "zh-CN": "封面",
+    "zh-TW": "封面",
+    "ja": "ジャケット",
+    "en": "Jacket",
+    "ko": "재킷"
+  },
+  "bd.chronicle": {
+    "zh-CN": "考据档案",
+    "zh-TW": "考據檔案",
+    "ja": "考証データ",
+    "en": "Chronicle record",
+    "ko": "고증 기록"
+  },
+  "bd.l2d": {
+    "zh-CN": "Live2D 资源",
+    "zh-TW": "Live2D 資源",
+    "ja": "Live2D リソース",
+    "en": "Live2D resources",
+    "ko": "Live2D 리소스"
+  },
+  "global.title": {
+    "zh-CN": "全站搜索",
+    "zh-TW": "全站搜尋",
+    "ja": "サイト内検索",
+    "en": "Search everything",
+    "ko": "전체 검색"
+  },
+  "global.placeholder": {
+    "zh-CN": "角色、乐队、年表、Live、歌曲、卡面、来源…（Ctrl / ⌘ + K）",
+    "zh-TW": "角色、樂隊、年表、Live、歌曲、卡面、來源…（Ctrl / ⌘ + K）",
+    "ja": "キャラ・バンド・年表・ライブ・楽曲・カード・出典…（Ctrl / ⌘ + K）",
+    "en": "Characters, bands, timeline, lives, songs, cards, sources… (Ctrl / ⌘ + K)",
+    "ko": "캐릭터·밴드·연보·라이브·곡·카드·출처… (Ctrl / ⌘ + K)"
+  },
+  "global.empty": {
+    "zh-CN": "输入任意语言的关键词开始检索，↑↓ 选择，Enter 打开。",
+    "zh-TW": "輸入任意語言的關鍵詞開始檢索，↑↓ 選擇，Enter 開啟。",
+    "ja": "任意の言語でキーワードを入力。↑↓ で選択、Enter で開く。",
+    "en": "Type a keyword in any language. ↑↓ to select, Enter to open.",
+    "ko": "원하는 언어로 키워드를 입력하세요. ↑↓ 선택, Enter 열기."
+  },
+  "global.group.chars": {
+    "zh-CN": "角色",
+    "zh-TW": "角色",
+    "ja": "キャラクター",
+    "en": "Characters",
+    "ko": "캐릭터"
+  },
+  "global.group.bands": {
+    "zh-CN": "乐队",
+    "zh-TW": "樂隊",
+    "ja": "バンド",
+    "en": "Bands",
+    "ko": "밴드"
+  },
+  "global.group.timeline": {
+    "zh-CN": "年表",
+    "zh-TW": "年表",
+    "ja": "年表",
+    "en": "Timeline",
+    "ko": "연표"
+  },
+  "global.group.lives": {
+    "zh-CN": "Live",
+    "zh-TW": "Live",
+    "ja": "ライブ",
+    "en": "Lives",
+    "ko": "라이브"
+  },
+  "global.group.catalog": {
+    "zh-CN": "资料目录",
+    "zh-TW": "資料目錄",
+    "ja": "データ目録",
+    "en": "Catalog",
+    "ko": "목록"
+  },
+  "global.group.sources": {
+    "zh-CN": "资料来源",
+    "zh-TW": "資料來源",
+    "ja": "出典",
+    "en": "Sources",
+    "ko": "출처"
+  },
+  "bd.bandNames": {
+    "zh-CN": "名称与译名",
+    "zh-TW": "名稱與譯名",
+    "ja": "名称・訳名",
+    "en": "Names & translations",
+    "ko": "이름 · 번역명"
+  },
+  "bd.affiliates": {
+    "zh-CN": "附属 / 关联团体",
+    "zh-TW": "附屬 / 關聯團體",
+    "ja": "関連バンド",
+    "en": "Affiliated bands",
+    "ko": "관련 밴드"
+  },
+  "bd.stats": {
+    "zh-CN": "数据规模",
+    "zh-TW": "資料規模",
+    "ja": "データ規模",
+    "en": "Data coverage",
+    "ko": "데이터 규모"
+  },
+  "bd.noPortrait": {
+    "zh-CN": "上游未提供该角色立绘",
+    "zh-TW": "上游未提供該角色立繪",
+    "ja": "立ち絵は未公開",
+    "en": "No key visual available upstream",
+    "ko": "일러스트 미제공"
+  },
+  "bd.updated": {
+    "zh-CN": "增量更新",
+    "zh-TW": "增量更新",
+    "ja": "差分更新",
+    "en": "Incremental update",
+    "ko": "증분 업데이트"
+  },
+  "x.play": {
+    "zh-CN": "试听",
+    "zh-TW": "試聽",
+    "ja": "試聴",
+    "en": "Preview",
+    "ko": "미리듣기"
+  },
+  "x.pause": {
+    "zh-CN": "暂停",
+    "zh-TW": "暫停",
+    "ja": "一時停止",
+    "en": "Pause",
+    "ko": "일시정지"
+  },
+  "x.playing": {
+    "zh-CN": "正在播放",
+    "zh-TW": "播放中",
+    "ja": "再生中",
+    "en": "Playing",
+    "ko": "재생 중"
+  },
+  "x.audioNote": {
+    "zh-CN": "音频由 Bestdori / OtoNote 提供，点按试听时才向上游请求；版权归原权利人所有。",
+    "zh-TW": "音訊由 Bestdori / OtoNote 提供，點按試聽時才向上游請求；版權歸原權利人所有。",
+    "ja": "音源は Bestdori / OtoNote が提供。試聴時にのみ upstream へリクエストします。権利は原権利者に帰属。",
+    "en": "Audio served by Bestdori / OtoNote, fetched from upstream only when you press play. All rights belong to the original holders.",
+    "ko": "음원은 Bestdori / OtoNote 제공, 재생 버튼을 누를 때만 요청합니다. 저작권은 원 권리자에게 있습니다."
+  },
+  "x.clickDetail": {
+    "zh-CN": "点击任意一行可展开完整字段与出处",
+    "zh-TW": "點擊任意一行可展開完整欄位與出處",
+    "ja": "任意の行をクリックで詳細フィールドと出典を表示",
+    "en": "Click any row for full fields and sources",
+    "ko": "행을 클릭하면 전체 필드와 출처를 볼 수 있습니다"
+  },
+  "x.detailTitle": {
+    "zh-CN": "条目详情",
+    "zh-TW": "條目詳情",
+    "ja": "項目詳細",
+    "en": "Entry details",
+    "ko": "항목 상세"
+  },
+  "x.openHere": {
+    "zh-CN": "在分区中定位",
+    "zh-TW": "在分區中定位",
+    "ja": "該当ページで開く",
+    "en": "Open in section",
+    "ko": "해당 섹션에서 열기"
+  },
+  "x.remote": {
+    "zh-CN": "上游资源（按需加载）",
+    "zh-TW": "上游資源（按需載入）",
+    "ja": "上流リソース（オンデマンド）",
+    "en": "Upstream asset (on demand)",
+    "ko": "업스트림 리소스 (필요 시 로드)"
+  },
+  "cat.onSongs": {
+    "zh-CN": "Our Notes 乐曲",
+    "zh-TW": "Our Notes 樂曲",
+    "ja": "Our Notes 楽曲",
+    "en": "Our Notes songs",
+    "ko": "Our Notes 곡"
+  },
+  "cat.onCards": {
+    "zh-CN": "新团成员卡",
+    "zh-TW": "新團成員卡",
+    "ja": "新バンドメンバー卡",
+    "en": "New-band cards",
+    "ko": "신규 밴드 멤버 카드"
+  },
+  "cat.onSnaps": {
+    "zh-CN": "新团留影",
+    "zh-TW": "新團留影",
+    "ja": "新バンドスナップ",
+    "en": "New-band snaps",
+    "ko": "신규 밴드 스냅"
+  },
+  "band.cards": {
+    "zh-CN": "成员卡与留影",
+    "zh-TW": "成員卡與留影",
+    "ja": "メンバーカード・スナップ",
+    "en": "Cards & snaps",
+    "ko": "멤버 카드 · 스냅"
+  },
+  "on.ourNotes": {
+    "zh-CN": "Our Notes 新团资料",
+    "zh-TW": "Our Notes 新團資料",
+    "ja": "Our Notes 新バンド資料",
+    "en": "Our Notes bands",
+    "ko": "Our Notes 신규 밴드"
+  },
+  "on.staff": {
+    "zh-CN": "制作人员",
+    "zh-TW": "製作人員",
+    "ja": "スタッフ",
+    "en": "Credits",
+    "ko": "제작진"
+  },
+  "on.snap": {
+    "zh-CN": "留影",
+    "zh-TW": "留影",
+    "ja": "スナップ",
+    "en": "Snap",
+    "ko": "스냅"
+  },
+  "on.memberCard": {
+    "zh-CN": "成员卡",
+    "zh-TW": "成員卡",
+    "ja": "メンバーカード",
+    "en": "Member card",
+    "ko": "멤버 카드"
+  },
+  "on.power": {
+    "zh-CN": "综合力",
+    "zh-TW": "綜合力",
+    "ja": "総合力",
+    "en": "Power",
+    "ko": "종합력"
+  },
+  "on.related": {
+    "zh-CN": "同乐队乐曲",
+    "zh-TW": "同樂隊樂曲",
+    "ja": "同バンド楽曲",
+    "en": "Same-band songs",
+    "ko": "같은 밴드 곡"
+  },
+  "on.catch": {
+    "zh-CN": "角色台词",
+    "zh-TW": "角色台詞",
+    "ja": "キャラクターの一言",
+    "en": "Character quote",
+    "ko": "캐릭터 대사"
+  },
+  "global.group.ournotes": {
+    "zh-CN": "Our Notes 资料",
+    "zh-TW": "Our Notes 資料",
+    "ja": "Our Notes 資料",
+    "en": "Our Notes",
+    "ko": "Our Notes 자료"
+  },
+  "x.trimArt": {
+    "zh-CN": "特训后卡面",
+    "zh-TW": "特訓後卡面",
+    "ja": "特訓後イラスト",
+    "en": "Trained artwork",
+    "ko": "특훈 후 일러스트"
+  },
+  "x.normalArt": {
+    "zh-CN": "特训前卡面",
+    "zh-TW": "特訓前卡面",
+    "ja": "特訓前イラスト",
+    "en": "Base artwork",
+    "ko": "특훈 전 일러스트"
+  },
+  "nav.library": {
+    "zh-CN": "资料分类",
+    "zh-TW": "資料分類",
+    "ja": "資料ライブラリ",
+    "en": "Library",
+    "ko": "자료 라이브러리"
+  },
+  "nav.settings": {
+    "zh-CN": "设置",
+    "zh-TW": "設定",
+    "ja": "設定",
+    "en": "Settings",
+    "ko": "설정"
+  },
+  "sec.library": {
+    "zh-CN": "资料分类",
+    "zh-TW": "資料分類",
+    "ja": "資料ライブラリ",
+    "en": "Library",
+    "ko": "자료 라이브러리"
+  },
+  "lead.library": {
+    "zh-CN": "把全站页面按主题分组，点开即用；可置顶常用页，并自动记住最近打开。",
+    "zh-TW": "把全站頁面按主題分組，點開即用；可置頂常用頁，並自動記住最近開啟。",
+    "ja": "全ページをテーマ別に整理。よく使うページをピン留めし、最近開いた履歴も残します。",
+    "en": "Every page grouped by topic, one click away. Pin favourites and keep a recent list.",
+    "ko": "모든 페이지를 주제별로 정리하고 자주 쓰는 페이지를 고정합니다."
+  },
+  "sec.settings": {
+    "zh-CN": "设置",
+    "zh-TW": "設定",
+    "ja": "設定",
+    "en": "Settings",
+    "ko": "설정"
+  },
+  "lead.settings": {
+    "zh-CN": "外观、侧边栏、行为与播放器的所有可调项都在这里，只保存在本机浏览器。",
+    "zh-TW": "外觀、側邊欄、行為與播放器的所有可調項都在這裡，只儲存在本機瀏覽器。",
+    "ja": "外観・サイドバー・動作・プレイヤーの設定はここに集約。保存先は本機ブラウザのみ。",
+    "en": "All appearance, sidebar, behaviour and player options live here. Stored locally only.",
+    "ko": "외형·사이드바·동작·플레이어 설정을 여기서 조정하며 브라우저에만 저장합니다."
+  },
+  "sb.archive": {
+    "zh-CN": "资料室",
+    "zh-TW": "資料室",
+    "ja": "アーカイブ",
+    "en": "Archive",
+    "ko": "아카이브"
+  },
+  "sb.reference": {
+    "zh-CN": "检索与出处",
+    "zh-TW": "檢索與出處",
+    "ja": "検索・出典",
+    "en": "Reference",
+    "ko": "참조"
+  },
+  "sb.system": {
+    "zh-CN": "系统",
+    "zh-TW": "系統",
+    "ja": "システム",
+    "en": "System",
+    "ko": "시스템"
+  },
+  "set.expand": {
+    "zh-CN": "展开侧边栏",
+    "zh-TW": "展開側邊欄",
+    "ja": "サイドバーを展開",
+    "en": "Expand sidebar",
+    "ko": "사이드바 펼치기"
+  },
+  "set.collapse": {
+    "zh-CN": "收起侧边栏",
+    "zh-TW": "收起側邊欄",
+    "ja": "サイドバーを収納",
+    "en": "Collapse sidebar",
+    "ko": "사이드바 접기"
+  },
+  "set.lang": {
+    "zh-CN": "界面语言",
+    "zh-TW": "介面語言",
+    "ja": "表示言語",
+    "en": "Language",
+    "ko": "표시 언어"
+  },
+  "set.theme": {
+    "zh-CN": "主题",
+    "zh-TW": "主題",
+    "ja": "テーマ",
+    "en": "Theme",
+    "ko": "테마"
+  },
+  "set.themeLight": {
+    "zh-CN": "浅色",
+    "zh-TW": "淺色",
+    "ja": "ライト",
+    "en": "Light",
+    "ko": "라이트"
+  },
+  "set.themeDark": {
+    "zh-CN": "深色",
+    "zh-TW": "深色",
+    "ja": "ダーク",
+    "en": "Dark",
+    "ko": "다크"
+  },
+  "set.themeSystem": {
+    "zh-CN": "跟随系统",
+    "zh-TW": "跟隨系統",
+    "ja": "システムに合わせる",
+    "en": "System",
+    "ko": "시스템 따름"
+  },
+  "set.quick": {
+    "zh-CN": "快捷操作",
+    "zh-TW": "快捷操作",
+    "ja": "クイック操作",
+    "en": "Quick actions",
+    "ko": "빠른 작업"
+  },
+  "set.appearance": {
+    "zh-CN": "外观",
+    "zh-TW": "外觀",
+    "ja": "外観",
+    "en": "Appearance",
+    "ko": "외형"
+  },
+  "set.accent": {
+    "zh-CN": "强调色",
+    "zh-TW": "強調色",
+    "ja": "アクセントカラー",
+    "en": "Accent",
+    "ko": "강조색"
+  },
+  "set.accentHint": {
+    "zh-CN": "影响选中态、进度条与按钮",
+    "zh-TW": "影響選取態、進度條與按鈕",
+    "ja": "選択色・進捗バー・ボタンに反映",
+    "en": "Affects selection, progress and buttons",
+    "ko": "선택·진행·버튼에 적용"
+  },
+  "set.density": {
+    "zh-CN": "界面密度",
+    "zh-TW": "介面密度",
+    "ja": "表示密度",
+    "en": "Density",
+    "ko": "화면 밀도"
+  },
+  "set.comfortable": {
+    "zh-CN": "舒适",
+    "zh-TW": "舒適",
+    "ja": "標準",
+    "en": "Comfortable",
+    "ko": "넉넉"
+  },
+  "set.compact": {
+    "zh-CN": "紧凑",
+    "zh-TW": "緊湊",
+    "ja": "コンパクト",
+    "en": "Compact",
+    "ko": "조밀"
+  },
+  "set.motion": {
+    "zh-CN": "动画",
+    "zh-TW": "動畫",
+    "ja": "アニメーション",
+    "en": "Motion",
+    "ko": "애니메이션"
+  },
+  "set.motionHint": {
+    "zh-CN": "关闭后所有过渡与入场效果停用",
+    "zh-TW": "關閉後所有轉場與入場效果停用",
+    "ja": "オフで全てのトランジションを無効化",
+    "en": "Disable every transition",
+    "ko": "모든 전환 효과를 끕니다"
+  },
+  "set.fontScale": {
+    "zh-CN": "字号缩放",
+    "zh-TW": "字號縮放",
+    "ja": "文字サイズ",
+    "en": "Font scale",
+    "ko": "글자 크기"
+  },
+  "set.serifTitles": {
+    "zh-CN": "衬线标题",
+    "zh-TW": "襯線標題",
+    "ja": "セリフ見出し",
+    "en": "Serif titles",
+    "ko": "세리프 제목"
+  },
+  "set.serifHint": {
+    "zh-CN": "左上角站名与页面大标题使用衬线字体",
+    "zh-TW": "左上角站名與頁面大標題使用襯線字體",
+    "ja": "サイト名と見出しにセリフ体",
+    "en": "Use serif for brand and headings",
+    "ko": "사이트명과 제목에 세리프체"
+  },
+  "set.sidebar": {
+    "zh-CN": "侧边栏",
+    "zh-TW": "側邊欄",
+    "ja": "サイドバー",
+    "en": "Sidebar",
+    "ko": "사이드바"
+  },
+  "set.collapseHint": {
+    "zh-CN": "折叠后只显示图标，悬停出提示",
+    "zh-TW": "摺疊後只顯示圖示，懸停出提示",
+    "ja": "折りたたむとアイコンのみ、ホバーで説明",
+    "en": "Icons only; hover for tooltips",
+    "ko": "아이콘만 표시하고 툴팁 제공"
+  },
+  "set.home": {
+    "zh-CN": "默认首页",
+    "zh-TW": "預設首頁",
+    "ja": "既定ページ",
+    "en": "Start page",
+    "ko": "시작 페이지"
+  },
+  "set.homeHint": {
+    "zh-CN": "点击品牌或 #/home 时打开",
+    "zh-TW": "點擊品牌或 #/home 時開啟",
+    "ja": "#/home で開くページ",
+    "en": "Opened by #/home",
+    "ko": "#/home 으로 열리는 페이지"
+  },
+  "set.showHints": {
+    "zh-CN": "显示来源提示条",
+    "zh-TW": "顯示來源提示條",
+    "ja": "出典ヒントを表示",
+    "en": "Show source hints",
+    "ko": "출처 안내 표시"
+  },
+  "set.showHintsHint": {
+    "zh-CN": "页面底部的数据与版权说明",
+    "zh-TW": "頁面底部的資料與版權說明",
+    "ja": "ページ下部のデータ・権利表記",
+    "en": "Footer-level data and rights notes",
+    "ko": "하단의 데이터·권리 표기"
+  },
+  "set.showGroupArt": {
+    "zh-CN": "乐队合照头图",
+    "zh-TW": "樂隊合照頭圖",
+    "ja": "バンド集合イラスト",
+    "en": "Band group artwork",
+    "ko": "밴드 단체 컷"
+  },
+  "set.showGroupArtHint": {
+    "zh-CN": "新团聚焦页顶部的官方合照",
+    "zh-TW": "新團聚焦頁頂部的官方合照",
+    "ja": "新バンドページ上部の集合イラスト",
+    "en": "Official group art on band pages",
+    "ko": "밴드 페이지 상단 일러스트"
+  },
+  "set.behavior": {
+    "zh-CN": "行为与播放器",
+    "zh-TW": "行為與播放器",
+    "ja": "動作・プレイヤー",
+    "en": "Behaviour & player",
+    "ko": "동작 · 플레이어"
+  },
+  "set.pageSize": {
+    "zh-CN": "默认每页条数",
+    "zh-TW": "預設每頁筆數",
+    "ja": "1ページの件数",
+    "en": "Rows per page",
+    "ko": "페이지당 항목"
+  },
+  "set.pageSizeHint": {
+    "zh-CN": "资料目录的初始显示行数",
+    "zh-TW": "資料目錄的初始顯示行數",
+    "ja": "カタログの初期表示件数",
+    "en": "Initial catalog rows",
+    "ko": "카탈로그 초기 행 수"
+  },
+  "set.rowDetail": {
+    "zh-CN": "点击行打开详情",
+    "zh-TW": "點擊行開啟詳情",
+    "ja": "行クリックで詳細",
+    "en": "Rows open details",
+    "ko": "행을 눌러 상세 보기"
+  },
+  "set.rowDetailHint": {
+    "zh-CN": "关闭后表格行不再弹出信息面板",
+    "zh-TW": "關閉後表格行不再彈出資訊面板",
+    "ja": "オフで行クリックを無効化",
+    "en": "Disable row clickthrough",
+    "ko": "행 클릭 상세창 비활성화"
+  },
+  "set.autoNext": {
+    "zh-CN": "自动续播",
+    "zh-TW": "自動續播",
+    "ja": "自動再生",
+    "en": "Auto next",
+    "ko": "자동 다음 곡"
+  },
+  "set.autoNextHint": {
+    "zh-CN": "一首结束后播放队列下一首",
+    "zh-TW": "一首結束後播放佇列下一首",
+    "ja": "曲終了で次の曲へ",
+    "en": "Play next track on end",
+    "ko": "곡이 끝나면 다음 곡"
+  },
+  "set.volume": {
+    "zh-CN": "默认音量",
+    "zh-TW": "預設音量",
+    "ja": "既定音量",
+    "en": "Default volume",
+    "ko": "기본 볼륨"
+  },
+  "set.loop": {
+    "zh-CN": "循环模式",
+    "zh-TW": "循環模式",
+    "ja": "リピート",
+    "en": "Loop",
+    "ko": "반복"
+  },
+  "set.loopOff": {
+    "zh-CN": "不循环",
+    "zh-TW": "不循環",
+    "ja": "なし",
+    "en": "Off",
+    "ko": "끔"
+  },
+  "set.loopAll": {
+    "zh-CN": "列表",
+    "zh-TW": "清單",
+    "ja": "全曲",
+    "en": "All",
+    "ko": "전체"
+  },
+  "set.loopOne": {
+    "zh-CN": "单曲",
+    "zh-TW": "單曲",
+    "ja": "1曲",
+    "en": "One",
+    "ko": "한 곡"
+  },
+  "set.visualBars": {
+    "zh-CN": "节拍视觉条",
+    "zh-TW": "節拍視覺條",
+    "ja": "ビートバー",
+    "en": "Beat bars",
+    "ko": "비트 바"
+  },
+  "set.visualHint": {
+    "zh-CN": "播放时的装饰性律动条，不读取音频频谱",
+    "zh-TW": "播放時的裝飾性律動條，不讀取音訊頻譜",
+    "ja": "装飾用のビート表示（频谱解析なし）",
+    "en": "Decorative pulse, no spectrum analysis",
+    "ko": "장식용 맥대, 스펙트럼 분석 없음"
+  },
+  "set.data": {
+    "zh-CN": "数据与维护",
+    "zh-TW": "資料與維護",
+    "ja": "データ・メンテナンス",
+    "en": "Data & upkeep",
+    "ko": "데이터 · 관리"
+  },
+  "set.reset": {
+    "zh-CN": "恢复默认",
+    "zh-TW": "恢復預設",
+    "ja": "初期化",
+    "en": "Reset",
+    "ko": "초기화"
+  },
+  "set.resetHint": {
+    "zh-CN": "清除本机设置并重新载入页面",
+    "zh-TW": "清除本機設定並重新載入頁面",
+    "ja": "本機設定を消して再読込",
+    "en": "Clear local settings and reload",
+    "ko": "로컬 설정을 지우고 새로고침"
+  },
+  "set.clearRecent": {
+    "zh-CN": "最近打开",
+    "zh-TW": "最近開啟",
+    "ja": "最近開いたページ",
+    "en": "Recent pages",
+    "ko": "최근 페이지"
+  },
+  "set.clearQueue": {
+    "zh-CN": "播放队列",
+    "zh-TW": "播放佇列",
+    "ja": "再生キュー",
+    "en": "Play queue",
+    "ko": "재생 목록"
+  },
+  "set.clear": {
+    "zh-CN": "清除",
+    "zh-TW": "清除",
+    "ja": "クリア",
+    "en": "Clear",
+    "ko": "지우기"
+  },
+  "set.cleared": {
+    "zh-CN": "已清除",
+    "zh-TW": "已清除",
+    "ja": "クリアしました",
+    "en": "Cleared",
+    "ko": "지웠습니다"
+  },
+  "set.localOnly": {
+    "zh-CN": "设置保存在 localStorage，不上传、不写入项目数据；更新脚本不会覆盖。",
+    "zh-TW": "設定儲存在 localStorage，不上傳、不寫入專案資料；更新腳本不會覆蓋。",
+    "ja": "設定は localStorage のみ。アップロードもデータ書き換えも行いません。",
+    "en": "Settings stay in localStorage. Nothing is uploaded or written to project data.",
+    "ko": "설정은 localStorage 에만 저장되며 업로드하거나 프로젝트 데이터를 바꾸지 않습니다."
+  },
+  "set.note": {
+    "zh-CN": "所有选项即时生效；播放器音频仍是按需加载的上游资源，版权归原权利人所有。",
+    "zh-TW": "所有選項即時生效；播放器音訊仍是按需載入的上游資源，版權歸原權利人所有。",
+    "ja": "設定は即時反映。音源は按需読み込みで権利は権利者に帰属します。",
+    "en": "Changes apply instantly. Streamed audio still belongs to its rights holders.",
+    "ko": "설정은 즉시 적용되며 음원 권리는 원 권리자에게 있습니다."
+  },
+  "pl.queue": {
+    "zh-CN": "播放队列",
+    "zh-TW": "播放佇列",
+    "ja": "再生キュー",
+    "en": "Play queue",
+    "ko": "재생 목록"
+  },
+  "pl.expand": {
+    "zh-CN": "展开播放器",
+    "zh-TW": "展開播放器",
+    "ja": "プレイヤーを展開",
+    "en": "Expand player",
+    "ko": "플레이어 펼치기"
+  },
+  "lib.all": {
+    "zh-CN": "全部",
+    "zh-TW": "全部",
+    "ja": "すべて",
+    "en": "All",
+    "ko": "전체"
+  },
+  "lib.chars": {
+    "zh-CN": "角色与乐队",
+    "zh-TW": "角色與樂隊",
+    "ja": "キャラ・バンド",
+    "en": "Characters & bands",
+    "ko": "캐릭터 · 밴드"
+  },
+  "lib.chronicle": {
+    "zh-CN": "年谱与考据",
+    "zh-TW": "年譜與考據",
+    "ja": "年表・考証",
+    "en": "Chronicle",
+    "ko": "연표 · 고증"
+  },
+  "lib.music": {
+    "zh-CN": "曲库与卡面",
+    "zh-TW": "曲庫與卡面",
+    "ja": "楽曲・カード",
+    "en": "Music & cards",
+    "ko": "곡 · 카드"
+  },
+  "lib.live": {
+    "zh-CN": "演出与活动",
+    "zh-TW": "演出與活動",
+    "ja": "ライブ・イベント",
+    "en": "Lives & events",
+    "ko": "라이브 · 이벤트"
+  },
+  "lib.system": {
+    "zh-CN": "来源与系统",
+    "zh-TW": "來源與系統",
+    "ja": "出典・システム",
+    "en": "Sources & system",
+    "ko": "출처 · 시스템"
+  },
+  "lib.pinned": {
+    "zh-CN": "已置顶",
+    "zh-TW": "已置頂",
+    "ja": "ピン留め",
+    "en": "Pinned",
+    "ko": "고정됨"
+  },
+  "lib.recent": {
+    "zh-CN": "最近打开",
+    "zh-TW": "最近開啟",
+    "ja": "最近開いたページ",
+    "en": "Recent",
+    "ko": "최근 열어본 페이지"
+  },
+  "lib.pin": {
+    "zh-CN": "置顶 / 取消置顶",
+    "zh-TW": "置頂 / 取消置頂",
+    "ja": "ピン留め / 解除",
+    "en": "Pin / unpin",
+    "ko": "고정 / 해제"
+  },
+  "lib.note": {
+    "zh-CN": "分类只是快捷入口，数据仍来自各原始页面；置顶与最近打开保存在本机。",
+    "zh-TW": "分類只是快捷入口，資料仍來自各原始頁面；置頂與最近開啟儲存在本機。",
+    "ja": "分類はショートカットです。データ元は各ページ、ピンと履歴は本機保存。",
+    "en": "Categories are shortcuts; data still comes from the original pages. Pins and recent pages stay local.",
+    "ko": "분류는 바로가기이며 데이터는 원래 페이지에서 옵니다. 고정·기록은 로컬 저장입니다."
+  },
+  "lib.p.world": {
+    "zh-CN": "世界观年谱",
+    "zh-TW": "世界觀年譜",
+    "ja": "世界観年表",
+    "en": "World chronicle",
+    "ko": "세계관 연표"
+  },
+  "lib.p.real": {
+    "zh-CN": "现实年谱",
+    "zh-TW": "現實年譜",
+    "ja": "現実年表",
+    "en": "Real-world chronicle",
+    "ko": "현실 연표"
+  },
+  "lib.p.compare": {
+    "zh-CN": "双线对照",
+    "zh-TW": "雙線對照",
+    "ja": "二軸対照",
+    "en": "Dual timeline",
+    "ko": "이중 연표"
+  },
+  "lib.d.chars": {
+    "zh-CN": "立绘、档案、五语姓名与全文匹配的角色图鉴。",
+    "zh-TW": "立繪、檔案、五語姓名與全文匹配的角色圖鑑。",
+    "ja": "立ち絵・プロフィール・五言語名のキャラ図鑑。",
+    "en": "Portraits, profiles, five-language names and full-text search.",
+    "ko": "일러스트·프로필·5개 국어 이름과 전체 검색."
+  },
+  "lib.d.bands": {
+    "zh-CN": "12 支主要乐队的徽标、官方 LOGO 与规范译名。",
+    "zh-TW": "12 支主要樂隊的徽標、官方 LOGO 與規範譯名。",
+    "ja": "12 バンドのエンブレム・ロゴ・正式表記。",
+    "en": "Marks, official logos and canonical names for 12 bands.",
+    "ko": "12개 밴드의 엠블럼·로고·공식 표기."
+  },
+  "lib.d.focus": {
+    "zh-CN": "乐队聚焦：成员、乐曲、成员卡与留影图集、相关年表。",
+    "zh-TW": "樂隊聚焦：成員、樂曲、成員卡與留影圖集、相關年表。",
+    "ja": "バンド特集：メンバー・楽曲・カード・スナップ・関連年表。",
+    "en": "Band focus: members, songs, cards, snaps and related chronicle.",
+    "ko": "밴드 집중: 멤버·곡·카드·스냅·관련 연표."
+  },
+  "lib.d.timeline": {
+    "zh-CN": "逐条考据事件、类别筛选与来源角标。",
+    "zh-TW": "逐條考據事件、類別篩選與來源角標。",
+    "ja": "考証イベント、種別絞り込み、出典タグ。",
+    "en": "Sourced events with filters and citation tags.",
+    "ko": "출처 표기가 달린 고증 이벤트와 필터."
+  },
+  "lib.d.compare": {
+    "zh-CN": "世界观线与现实世界线并排对照。",
+    "zh-TW": "世界觀線與現實世界線並排對照。",
+    "ja": "世界観・現実の二軸を並べて対照。",
+    "en": "World and real-world lines side by side.",
+    "ko": "세계관·현실 두 축을 나란히 비교."
+  },
+  "lib.d.birthday": {
+    "zh-CN": "最近过生日的人、秒级倒计时与全年生日表。",
+    "zh-TW": "最近過生日的人、秒級倒數與全年生日表。",
+    "ja": "直近の誕生日、秒単位カウントダウン、年間一覧。",
+    "en": "Nearest birthday, live countdown and full-year table.",
+    "ko": "가장 가까운 생일, 실시간 카운트다운, 연간 표."
+  },
+  "lib.d.lives": {
+    "zh-CN": "演出档案、会场、官方链接与今日聚焦。",
+    "zh-TW": "演出檔案、會場、官方連結與今日聚焦。",
+    "ja": "ライブ記録・会場・公式リンク・今日の公演。",
+    "en": "Live archive, venues, official links and today focus.",
+    "ko": "라이브 기록·공연장·공식 링크·오늘의 공연."
+  },
+  "lib.d.events": {
+    "zh-CN": "活动一览与奖励卡面。",
+    "zh-TW": "活動一覽與獎勵卡面。",
+    "ja": "イベント一覧と報酬カード。",
+    "en": "Event list and reward cards.",
+    "ko": "이벤트 목록과 보상 카드."
+  },
+  "lib.d.gacha": {
+    "zh-CN": "卡池名称、类型与开放期间。",
+    "zh-TW": "卡池名稱、類型與開放期間。",
+    "ja": "ガチャ名・種類・期間。",
+    "en": "Gacha names, types and periods.",
+    "ko": "가챠 이름·유형·기간."
+  },
+  "lib.d.songs": {
+    "zh-CN": "Bestdori 全曲库：封面、试听、制作人员与难度。",
+    "zh-TW": "Bestdori 全曲庫：封面、試聽、制作人员與難度。",
+    "ja": "Bestdori 全楽曲：ジャケット・試聴・スタッフ・難易度。",
+    "en": "Bestdori songs: covers, preview, credits and difficulty.",
+    "ko": "Bestdori 전곡: 표지·미리듣기·제작진·난이도."
+  },
+  "lib.d.onsongs": {
+    "zh-CN": "Our Notes 新团曲库与 OtoNote 试听直链。",
+    "zh-TW": "Our Notes 新團曲庫與 OtoNote 試聽直鏈。",
+    "ja": "Our Notes 新バンド楽曲と OtoNote 試聴リンク。",
+    "en": "Our Notes songs with OtoNote preview links.",
+    "ko": "Our Notes 신규 밴드 곡과 OtoNote 미리듣기."
+  },
+  "lib.d.cards": {
+    "zh-CN": "Bestdori 卡面，含特训前 / 后两版预览。",
+    "zh-TW": "Bestdori 卡面，含特訓前 / 後兩版預覽。",
+    "ja": "Bestdori カード（特訓前後のイラスト付き）。",
+    "en": "Bestdori cards with base and trained artwork.",
+    "ko": "Bestdori 카드와 특훈 전후 일러스트."
+  },
+  "lib.d.oncards": {
+    "zh-CN": "新团成员卡图集，缩略图直接显示。",
+    "zh-TW": "新團成員卡圖集，縮圖直接顯示。",
+    "ja": "新バンドのメンバーカード、サムネイル直表示。",
+    "en": "New-band member cards with inline thumbnails.",
+    "ko": "신규 밴드 멤버 카드와 바로 보이는 썸네일."
+  },
+  "lib.d.onsnaps": {
+    "zh-CN": "新团留影图集与相关角色跳转。",
+    "zh-TW": "新團留影圖集與相關角色跳轉。",
+    "ja": "新バンドのスナップと関連キャラへの導線。",
+    "en": "New-band snaps with links to related characters.",
+    "ko": "신규 밴드 스냅과 관련 캐릭터 링크."
+  },
+  "lib.d.costumes": {
+    "zh-CN": "Live2D 服装与资源名检索。",
+    "zh-TW": "Live2D 服裝與資源名檢索。",
+    "ja": "Live2D 衣装とアセット名の検索。",
+    "en": "Live2D costumes and asset-name search.",
+    "ko": "Live2D 의상과 에셋 검색."
+  },
+  "lib.d.sources": {
+    "zh-CN": "按分类查看的逐条出处、许可与获取方式。",
+    "zh-TW": "按分類查看的逐條出處、許可與獲取方式。",
+    "ja": "分類別の出典・ライセンス・取得方法。",
+    "en": "Categorised sources, licences and fetch methods.",
+    "ko": "분류별 출처·라이선스·수집 방법."
+  },
+  "lib.d.settings": {
+    "zh-CN": "主题、语言、侧栏、密度、动画与播放器设置。",
+    "zh-TW": "主題、語言、側欄、密度、動畫與播放器設定。",
+    "ja": "テーマ・言語・サイドバー・密度・アニメ・プレイヤー設定。",
+    "en": "Theme, language, sidebar, density, motion and player settings.",
+    "ko": "테마·언어·사이드바·밀도·애니메이션·플레이어 설정."
+  },
+  "lib.d.about": {
+    "zh-CN": "项目由来、数据统计与更新命令。",
+    "zh-TW": "專案由來、資料統計與更新命令。",
+    "ja": "プロジェクト概要・統計・更新コマンド。",
+    "en": "Project background, stats and update commands.",
+    "ko": "프로젝트 개요·통계·업데이트 명령."
+  }
+}

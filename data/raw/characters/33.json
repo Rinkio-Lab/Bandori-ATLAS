@@ -1,0 +1,188 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "佐藤 ますき",
+    "Masuki Sato",
+    "MASKING",
+    "佐藤 益木",
+    "사토 마스키"
+  ],
+  "firstName": [
+    "ますき",
+    "Masuki",
+    "益木",
+    "益木",
+    "마스키"
+  ],
+  "lastName": [
+    "佐藤",
+    "Sato",
+    "佐藤",
+    "佐藤",
+    "사토"
+  ],
+  "nickname": [
+    "マスキング",
+    "MASKING",
+    "MASKING",
+    "MASKING",
+    "마스킹"
+  ],
+  "bandId": 18,
+  "colorCode": "#EEBB44",
+  "sdAssetBundleName": "00033",
+  "defaultCostumeId": 1640,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 33,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00033_2023",
+            "live2dAssetBundleName": "033_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 33,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00033_casual_summer_2023",
+            "live2dAssetBundleName": "033_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 33,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00033_casual_winter_2023",
+            "live2dAssetBundleName": "033_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 33,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00033_casual_winter_2023",
+            "live2dAssetBundleName": "033_casual_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 33,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00033_casual",
+            "live2dAssetBundleName": "033_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 33,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00033_casual",
+            "live2dAssetBundleName": "033_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 33,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00033_casual",
+            "live2dAssetBundleName": "033_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 33,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00033_casual",
+            "live2dAssetBundleName": "033_casual",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "さとう ますき",
+    "　",
+    "Sato Masuki",
+    "Satou Masuki",
+    "사토 마스키"
+  ],
+  "profile": {
+    "characterVoice": [
+      "夏芽",
+      "Natsume",
+      "夏芽",
+      "夏芽",
+      "나츠메"
+    ],
+    "favoriteFood": [
+      "ラーメン、野菜カレー",
+      "Ramen, vegetable curry",
+      "拉麵、蔬菜咖哩",
+      "拉面、蔬菜咖喱",
+      "라멘, 야채카레"
+    ],
+    "hatedFood": [
+      "なし",
+      "None",
+      "無",
+      "无",
+      "없음"
+    ],
+    "hobby": [
+      "漫画を読むこと",
+      "Reading manga",
+      "看漫畫",
+      "看漫画",
+      "만화책 읽기"
+    ],
+    "selfIntroduction": [
+      "一見ぶっきらぼうで、周囲からは怖がられることも多いが、実は熱い心を持った人情家。ライブハウスを経営する父に憧れドラマーの道を選ぶ。周りに忖度しない派手なドラムパフォーマンスから『狂犬』と呼ばれたことも。",
+      "Appears gruff at first glance and is often feared by others, but is passionate and caring in actuality. The reason she became a drummer is because she looks up to her father, who operates a live house. At one point, her flashy and self-centered playstyle earned her the nickname Mad Dog.",
+      "乍看下粗枝大葉，常常被以為是可怕的人，但其實是個熱心的好人。崇拜經營LIVE HOUSE的父親，所以走上了鼓手之路。擁有毫不在意旁人的華麗鼓技，也因此獲得「狂犬」的稱號",
+      "表面看起来举止粗鲁，经常让周围的人感到害怕，但实际上是一个热心肠的人。因为憧憬经营LIVEHOUSE的父亲而选择了鼓手这条道路。敲起鼓来会不顾虑周围人，展现激烈的鼓技，因此也被称为『狂犬』。",
+      "퉁명스럽지만 뜨거운 마음을 지녔으며 인정이 넘친다. \n라이브 하우스 「Galaxy」 오너의 딸로 드러머인 아버지를 동경해 드럼을 시작했다. \n연주 실력은 확실하지만, 한번 몰두하면 고난이도 즉흥 연주로 다른 연주자를 흔들어 예전에는 밴드에 참여하지 못했다."
+    ],
+    "school": [
+      "白雪学園",
+      "Shirayuki Academy",
+      "白雪學園",
+      "白雪学园",
+      "shirayuki_high"
+    ],
+    "schoolCls": [
+      "B組",
+      "B",
+      "B組",
+      "B班",
+      "B반"
+    ],
+    "schoolYear": [
+      "高校3年生",
+      "High School 3rd-Year",
+      "高中3年級",
+      "高中3年级",
+      2
+    ],
+    "part": "drum",
+    "birthday": "958057200000",
+    "constellation": "taurus",
+    "height": 170
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "朝日 六花",
+    "Rokka Asahi",
+    "LOCK",
+    "朝日 六花",
+    "아사히 롯카"
+  ],
+  "firstName": [
+    "六花",
+    "Rokka",
+    "六花",
+    "六花",
+    "롯카"
+  ],
+  "lastName": [
+    "朝日",
+    "Asahi",
+    "朝日",
+    "朝日",
+    "아사히"
+  ],
+  "nickname": [
+    "ロック",
+    "LOCK",
+    "LOCK",
+    "LOCK",
+    "록"
+  ],
+  "bandId": 18,
+  "colorCode": "#AAEE22",
+  "sdAssetBundleName": "00032",
+  "defaultCostumeId": 1639,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 32,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00032_2023",
+            "live2dAssetBundleName": "032_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00132_2023",
+            "live2dAssetBundleName": "032_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00032_casual_summer_2023",
+            "live2dAssetBundleName": "032_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00132_summer_2023",
+            "live2dAssetBundleName": "032_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00032_casual_winter_2023",
+            "live2dAssetBundleName": "032_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00132_2023",
+            "live2dAssetBundleName": "032_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00032_casual_winter_2023",
+            "live2dAssetBundleName": "032_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00132_2023",
+            "live2dAssetBundleName": "032_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 32,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00032",
+            "live2dAssetBundleName": "032_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00032_casual",
+            "live2dAssetBundleName": "032_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00032",
+            "live2dAssetBundleName": "032_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00032_casual",
+            "live2dAssetBundleName": "032_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00032",
+            "live2dAssetBundleName": "032_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00032_casual",
+            "live2dAssetBundleName": "032_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00032",
+            "live2dAssetBundleName": "032_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 32,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00032_casual",
+            "live2dAssetBundleName": "032_casual",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "あさひ ろっか",
+    "　",
+    "Asahi Rokka",
+    "Asahi Rokka",
+    "아사히 롯카"
+  ],
+  "profile": {
+    "characterVoice": [
+      "小原莉子",
+      "Riko Kohara",
+      "小原莉子",
+      "小原莉子",
+      "코하라 리코"
+    ],
+    "favoriteFood": [
+      "あんこ、焼き芋",
+      "Sweet bean paste, roasted sweet potato",
+      "紅豆泥、烤地瓜",
+      "红豆沙、烤番薯",
+      "단팥, 군고구마"
+    ],
+    "hatedFood": [
+      "お店で食べるラーメン（焦ってしまうので）",
+      "Eating ramen in a shop (she feels rushed)",
+      "內用的拉麵（因為會燒焦）",
+      "在店里吃的拉面（因为会着急）",
+      "가게에서 먹는 라멘(마음이 급해져서)"
+    ],
+    "hobby": [
+      "ギター",
+      "Guitar",
+      "吉他",
+      "吉他",
+      "기타"
+    ],
+    "selfIntroduction": [
+      "何事にも一生懸命な頑張り屋さん。Poppin'Partyに憧れ上京し、現在は親戚が経営している旭湯で住み込みで働きながら、RAISE A SUILENのギターを務めている。ギターに対する情熱は折り紙つき。岐阜出身で、時折方言が出てしまう。",
+      "Always does her best. She came to Tokyo because of how much she loves Poppin'Party. Her relatives operate Asahi Bathhouse, and she lives and works there while serving as RAISE A SUILEN's guitarist. Her passion when it comes to guitar is second to none. Hailing from Gifu Prefecture, her dialect sometimes slips out.",
+      "做任何事都很拚勁十足的拼命三郎。因崇拜Poppin'Party到來東京，現在住在親戚經營的「旭澡堂」打工。RAISE A SUILEN吉他手。對吉他的熱情無庸置疑。故鄉在歧阜縣，偶爾會冒出歧阜方言。",
+      "无论什么事都会拼命努力的类型。因为憧憬着Poppin'Party而决定去东京，现在寄宿在亲戚经营的澡堂旭汤，一边打工一边担任RAISE A SUILEN的吉他手。对于吉他的热情毋庸置疑。来自岐阜县，偶尔会说方言。",
+      "무엇이든 열심히 하는 노력가. \nPoppin'Party의 엄청난 팬으로 그들의 라이브를 보고 상경을 결심했다. \n기후현 출신으로 종종 사투리가 튀어나온다. \n친척이 경영하는 목욕탕, 아사히유에서 일하며 지내고 라이브 하우스 「Galaxy」에서도 아르바이트 중이다."
+    ],
+    "school": [
+      "羽丘女子学園",
+      "Haneoka Girls' Academy",
+      "羽丘女子學園",
+      "羽丘女子学园",
+      "haneoka_high"
+    ],
+    "schoolCls": [
+      "A組",
+      "A",
+      "A組",
+      "A班",
+      "A반"
+    ],
+    "schoolYear": [
+      "高校2年生",
+      "High School 2nd-Year",
+      "高中2年級",
+      "高中2年级",
+      1
+    ],
+    "part": "guitar",
+    "birthday": "963759600000",
+    "constellation": "cancer",
+    "height": 155
+  }
+}

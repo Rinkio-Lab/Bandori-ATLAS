@@ -1,0 +1,354 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "美竹 蘭",
+    "Ran Mitake",
+    "美竹 蘭",
+    "美竹 兰",
+    "미타케 란"
+  ],
+  "firstName": [
+    "蘭",
+    "Ran",
+    "蘭",
+    "兰",
+    "란"
+  ],
+  "lastName": [
+    "美竹",
+    "Mitake",
+    "美竹",
+    "美竹",
+    "미타케"
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 2,
+  "colorCode": "#EE0022",
+  "sdAssetBundleName": "00006",
+  "defaultCostumeId": 1613,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 6,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00006_2023",
+            "live2dAssetBundleName": "006_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00106_2023",
+            "live2dAssetBundleName": "006_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00006_casual_summer_2023",
+            "live2dAssetBundleName": "006_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00106_summer_2023",
+            "live2dAssetBundleName": "006_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00006_casual_winter_2023",
+            "live2dAssetBundleName": "006_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00106_2023",
+            "live2dAssetBundleName": "006_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00006_casual_winter_2023",
+            "live2dAssetBundleName": "006_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00106_2023",
+            "live2dAssetBundleName": "006_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 6,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00006",
+            "live2dAssetBundleName": "006_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00106",
+            "live2dAssetBundleName": "006_school_winter_s2",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00006_casual_summer",
+            "live2dAssetBundleName": "006_casual_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00106_summer",
+            "live2dAssetBundleName": "006_school_summer_s2",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00006_casual_winter",
+            "live2dAssetBundleName": "006_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00106",
+            "live2dAssetBundleName": "006_school_winter_s2",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00006_casual_winter",
+            "live2dAssetBundleName": "006_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00106",
+            "live2dAssetBundleName": "006_school_winter_s2",
+            "seasonType": "season_2"
+          }
+        ]
+      },
+      "season_1": {
+        "entries": [
+          {
+            "characterId": 6,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00006",
+            "live2dAssetBundleName": "006_casual",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00106",
+            "live2dAssetBundleName": "006_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00006_casual_summer",
+            "live2dAssetBundleName": "006_casual_summer",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00106_summer",
+            "live2dAssetBundleName": "006_school_summer",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00006_casual_winter",
+            "live2dAssetBundleName": "006_casual_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00106",
+            "live2dAssetBundleName": "006_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00006_casual_winter",
+            "live2dAssetBundleName": "006_casual_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00106",
+            "live2dAssetBundleName": "006_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 99,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_APRILFOOL",
+            "sdAssetBundleName": "00006_casual_2018_aprilfool",
+            "live2dAssetBundleName": "006_2018af_casual",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 6,
+            "basicSeasonId": 99,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_APRILFOOL",
+            "sdAssetBundleName": "00006_uniform_2018_aprilfool",
+            "live2dAssetBundleName": "006_2018af_school_winter",
+            "seasonType": "season_1"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "みたけ らん",
+    "　",
+    "Mitake Ran",
+    "Mitake Ran",
+    "미타케 란"
+  ],
+  "profile": {
+    "characterVoice": [
+      "佐倉綾音",
+      "Ayane Sakura",
+      "佐倉綾音",
+      "佐仓绫音",
+      "사쿠라 아야네"
+    ],
+    "favoriteFood": [
+      "ビター系のお菓子",
+      "Dark chocolate sweets",
+      "偏苦的點心",
+      "苦味的点心",
+      "쓴맛이 나는 과자"
+    ],
+    "hatedFood": [
+      "グリンピース",
+      "Peas",
+      "豌豆",
+      "青豌豆",
+      "완두콩"
+    ],
+    "hobby": [
+      "なし",
+      "None",
+      "無",
+      "无",
+      "없음"
+    ],
+    "selfIntroduction": [
+      "１００年以上の歴史がある華道の家元のー人娘。Afterglowではギターボーカルを担当。クールで近寄りがたい印象を受けるが、実際は仲間をとても大切にする優しい心の持ち主。華道とバンド活動、その両方にストイックに取り組んでいる。",
+      "The only daughter of the head of a school of flower arrangement with over 100 years of history. She serves as Afterglow's guitarist and vocalist. Though seemingly aloof and unapproachable, in actuality, she is kind and cares deeply for her friends. She engages in both flower arrangement and band activities with tireless dedication.",
+      "擁有百年以上歷史的花道宗家的獨生女。在Afterglow中擔任吉他主唱。看似冷淡不易親近，但事實上極重視夥伴，且擁有一顆溫柔的心。十分認真看待花道和樂團，在兩者上投注了莫大的心血。",
+      "拥有100年以上历史的花道世家的独生女。是Afterglow的吉他主唱。虽然给人冷酷且难以接近的印象，但实际上有着一颗温柔的心，非常重视同伴。对于花道和乐队活动都会严格认真地对待。",
+      "100년 이상 된 유서 깊은 화도 가문의 외동딸. 당차고 쿨한 성격으로\n오해받기 쉽지만 실은 누구보다도 뜨거운 마음을 가지고 있다.\n아버지와의 충돌을 극복한 뒤로 화도와도 똑바로 마주할 수 있게 되었다.\n네 명의 소꿉친구를 보물처럼 생각한다."
+    ],
+    "school": [
+      "羽丘女子学園",
+      "Haneoka Girls' Academy",
+      "羽丘女子學園",
+      "羽丘女子学园",
+      "haneoka_high"
+    ],
+    "schoolCls": [
+      "A組",
+      "A",
+      "A組",
+      "A班",
+      "A반"
+    ],
+    "schoolYear": [
+      "高校3年生",
+      "High School 3rd-Year",
+      "高中3年級",
+      "高中3年级",
+      2
+    ],
+    "part": "guitar_vocal",
+    "birthday": "955292400000",
+    "constellation": "aries",
+    "height": 157
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "鳰原 令王那",
+    "Reona Nyubara",
+    "PAREO",
+    "鳰原 令王那",
+    "뉴바라 레오나"
+  ],
+  "firstName": [
+    "令王那",
+    "Reona",
+    "令王那",
+    "令王那",
+    "레오나"
+  ],
+  "lastName": [
+    "鳰原",
+    "Nyubara",
+    "鳰原",
+    "鳰原",
+    "뉴바라"
+  ],
+  "nickname": [
+    "パレオ",
+    "PAREO",
+    "PAREO",
+    "PAREO",
+    "파레오"
+  ],
+  "bandId": 18,
+  "colorCode": "#FF99BB",
+  "sdAssetBundleName": "00034",
+  "defaultCostumeId": 1641,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 34,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00034_2023",
+            "live2dAssetBundleName": "034_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 34,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00034_casual_summer_2023",
+            "live2dAssetBundleName": "034_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 34,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00034_casual_winter_2023",
+            "live2dAssetBundleName": "034_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 34,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00034_casual_winter_2023",
+            "live2dAssetBundleName": "034_casual_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 34,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00034_casual",
+            "live2dAssetBundleName": "034_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 34,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00034_casual",
+            "live2dAssetBundleName": "034_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 34,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00034_casual",
+            "live2dAssetBundleName": "034_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 34,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00034_casual",
+            "live2dAssetBundleName": "034_casual",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "にゅうばら れおな",
+    "　",
+    "Nyubara Reona",
+    "Nyuubara Reona",
+    "뉴바라 레오나"
+  ],
+  "profile": {
+    "characterVoice": [
+      "倉知玲鳳",
+      "Reo Kurachi",
+      "倉知玲鳳",
+      "仓知玲凤",
+      "쿠라치 레오"
+    ],
+    "favoriteFood": [
+      "キャベツ",
+      "Cabbage",
+      "高麗菜",
+      "卷心菜",
+      "양배추"
+    ],
+    "hatedFood": [
+      "パクチー、生たまねぎ",
+      "Coriander, raw onions",
+      "香菜、生洋蔥",
+      "香菜、生洋葱",
+      "고수, 생양파"
+    ],
+    "hobby": [
+      "アイドル",
+      "Idols",
+      "偶像",
+      "偶像",
+      "아이돌"
+    ],
+    "selfIntroduction": [
+      "“かわいい”に強いこだわりがある、RAISE A SUILENのキーボード担当。Pastel＊Palettesの大ファンで、ライブやラジオは必ずチェックしている。自分の新しい一面を見つけてくれたチュチュのことが大好きで、チュチュのことになると我を忘れることも。",
+      "RAISE A SUILEN's keyboardist is obsessed with cuteness. A major Pastel＊Palettes fan, she always checks out their concerts and radio shows. Because CHU² is the one who found this new side of her, she deeply adores CHU². Sometimes, however, her adoration for CHU² makes her lose control of herself.",
+      "對於「可愛」有強烈的執著，RAISE A SUILEN的鍵盤女僕。Pastel＊Palettes的忠實粉絲，每次有LIVE或電台都絕對不會漏看。最喜歡發掘出自己新的一面的CHU²，只要事情牽扯到CHU²就會非常激動。",
+      "对“可爱”有着强烈的执着，担任RAISE A SUILEN的键盘手。是Pastel＊Palettes的忠实粉丝，不会错过任何演出和广播。非常喜欢发掘了自己新的一面的CHU²，一旦遇到关乎CHU²的事，就会非常忘我。",
+      "「귀여운 것」을 고집해 늘 밝게 행동하는 여자아이. \n좋아하는 밴드는 Pastel*Palettes.\nRAS에 스카우트해준 츄츄에게 은혜를 느껴 「츄츄 님」, 「주인님」이라 부르고 주변 일을 챙겨주기도 한다."
+    ],
+    "school": [
+      "加茂川中央中学校",
+      "Kamogawa Central Middle School",
+      "加茂川中央國中",
+      "加茂川中央中学",
+      "kamogawa_middle"
+    ],
+    "schoolCls": [
+      "7組",
+      "7",
+      "7組",
+      "7班",
+      "7반"
+    ],
+    "schoolYear": [
+      "中学3年生",
+      "Middle School 3rd-Year",
+      "國中3年級",
+      "初中3年级",
+      2
+    ],
+    "part": "keyboard",
+    "birthday": "953910000000",
+    "constellation": "aries",
+    "height": 162
+  }
+}

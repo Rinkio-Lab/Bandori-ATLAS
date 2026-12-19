@@ -1,0 +1,224 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "珠手 ちゆ",
+    "Chiyu Tamade",
+    "CHU²",
+    "珠手 知由",
+    "타마데 치유"
+  ],
+  "firstName": [
+    "ちゆ",
+    "Chiyu",
+    "知由",
+    "知由",
+    "치유"
+  ],
+  "lastName": [
+    "珠手",
+    "Tamade",
+    "珠手",
+    "珠手",
+    "타마데"
+  ],
+  "nickname": [
+    "チュチュ",
+    "CHU²",
+    "CHU²",
+    "CHU²",
+    "츄츄"
+  ],
+  "bandId": 18,
+  "colorCode": "#00BBFF",
+  "sdAssetBundleName": "00035",
+  "defaultCostumeId": 1642,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 35,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00035_2023",
+            "live2dAssetBundleName": "035_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 35,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00035_casual_summer_2023",
+            "live2dAssetBundleName": "035_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 35,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00035_casual_winter_2023",
+            "live2dAssetBundleName": "035_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 35,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00035_casual_winter_2023",
+            "live2dAssetBundleName": "035_casual_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 35,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00035",
+            "live2dAssetBundleName": "035_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 35,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00035_school_winter",
+            "live2dAssetBundleName": "035_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 35,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00035",
+            "live2dAssetBundleName": "035_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 35,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00035_school_winter",
+            "live2dAssetBundleName": "035_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 35,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00035",
+            "live2dAssetBundleName": "035_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 35,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00035_school_winter",
+            "live2dAssetBundleName": "035_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 35,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00035",
+            "live2dAssetBundleName": "035_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 35,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00035_school_winter",
+            "live2dAssetBundleName": "035_school_winter",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "たまで ちゆ",
+    "　",
+    "Tamade Chiyu",
+    "Tamade Chiyu",
+    "타마데 치유"
+  ],
+  "profile": {
+    "characterVoice": [
+      "紡木吏佐",
+      "Risa Tsumugi",
+      "紡木吏佐",
+      "纺木吏佐",
+      "츠무기 리사"
+    ],
+    "favoriteFood": [
+      "ジャーキー",
+      "Jerky",
+      "肉乾",
+      "牛肉干",
+      "육포"
+    ],
+    "hatedFood": [
+      "サラダ（ドレッシングをかければ少し食べられる）",
+      "Salad (can eat some w/ dressing)",
+      "沙拉（有加醬的話可以勉強吃下口）",
+      "沙拉（加上调味汁的话可以吃一点）",
+      "샐러드(드레싱을 뿌리면 조금 먹을 수 있다)"
+    ],
+    "hobby": [
+      "音楽鑑賞",
+      "Listening to music",
+      "音樂鑑賞",
+      "音乐鉴赏",
+      "음악 감상"
+    ],
+    "selfIntroduction": [
+      "作詞作曲をこなすRAISE A SUILENの敏腕音楽プロデューサー。子供っぽくわがままな面もあるが、音楽への想いは一流。世界的音楽家である母親にコンプレックスがあったが、バンドの仲間と乗り越えた。ジャーキーが大好物。",
+      "RAISE A SUILEN's ace producer and writer and composer of the band's songs. Although she can be childish and selfish at times, her passion for music is first-rate. She used to have issues with regard to her world-class musician mother but overcame them with the help of the band. Loves jerky.",
+      "作詞作曲都難不倒他，RAISE A SUILEN的優秀音樂製作人。仍留有孩子氣的一面，但對音樂的熱情無疑是一流的。過去對聞名世界的音樂家母親抱持著矛盾情感，後來與樂團團員們一起克服了。最喜歡肉乾。",
+      "能同时驾驭作词作曲，是RAISE A SUILEN中多才多艺的制作人。虽然有着孩子气的任性一面，但对于音乐的热情超乎寻常。曾经对身为世界级音乐家的母亲有着一些复杂的感情，但和乐队的同伴们一起克服了心理障碍。最喜欢牛肉干。",
+      "국제학교에 다니는 귀국 자녀. \n14살이지만 성적이 우수해 월반을 했다. \n작사 작곡이 가능한 실력 있는 음악 프로듀서. \n자신감 넘치고 프로 의식이 높지만 어린애 같은 면도 드문드문 보인다.\n육포를 굉장히 좋아한다."
+    ],
+    "school": [
+      "セロシアインターナショナルスクール",
+      "Celosia International School",
+      "青箱國際學校",
+      "瑟罗希亚国际学校",
+      "celosia_international"
+    ],
+    "schoolCls": [
+      "なし",
+      "N/A",
+      "無",
+      "无",
+      "없음"
+    ],
+    "schoolYear": [
+      "高校3年生（12年生）",
+      "High School 3rd-Year (Grade 12)",
+      "高中3年級(12年級)",
+      "高中3年级（12年级）",
+      2
+    ],
+    "part": "dj",
+    "birthday": "976114800000",
+    "constellation": "sagittarius",
+    "height": 140
+  }
+}

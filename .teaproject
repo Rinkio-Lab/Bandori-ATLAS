@@ -1,0 +1,40 @@
+# ---- 标识区（手写，扫描器不覆盖）----
+name: "Bandori ATLAS"
+path: E:\Projects\Bandori ATLAS
+type: static_site
+category: "网页/静态站"
+language: HTML/CSS
+tech_stack: [原生 JS, Node.js, Playwright, Noto CJK]
+status: 进行中
+quality: 整洁
+description: "BanG Dream! ATLAS：Bestdori Character Browser × CiRCLE 年譜 × Our Notes 新团资料的融合资料室。纯静态 SPA，五语 i18n、双主题、双线年表、61 位角色立绘、931 首曲目试听、9,151 条全站索引与分类参考文献；Node 零依赖增量更新脚本链。"
+intent: "把旧 BestDori 角色浏览器、考据双线编年史与两个 Our Notes 系 wiki 的资料合进一个离线可开的本地软件式资料室，补齐新团立绘/徽标/LOGO 与歌曲试听。"
+tags: [BanG Dream, 静态站, 资料库, 考据, i18n, 本地优先]
+ai: true
+
+# ---- 自动区（每次 tea scan --write 刷新）----
+last_active: "2026-12-13"
+created: "2026-12-13"
+code_files: 70
+code_size_kb: 6980
+total_size_mb: 75.93
+git:
+    repo: false
+deps:
+    - node_modules
+
+# ---- 操作与备注（手写）----
+notes: "2026-12-13 由 E:\\ai_temp\\bandori-chronicle 按 Tea PM 规则迁入；旧项目只读副本在 legacy/BestDORI/，上一版年谱在 legacy/chronicle-v1/。站点现名 BanG Dream! ATLAS，故目录名从不匹配旧名的 Bandori Chronicle 改为 Bandori ATLAS。"
+commands:
+    - name: 本地预览
+      command: npm run serve
+    - name: 探测更新
+      command: npm run check
+    - name: 增量更新
+      command: npm run update
+    - name: 重建数据
+      command: npm run build
+    - name: 全站自检
+      command: npm run verify
+    - name: 重建第三方文件清单
+      command: npm run legal:assets

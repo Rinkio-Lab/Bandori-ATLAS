@@ -1,0 +1,260 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "桐ヶ谷 透子",
+    "Toko Kirigaya",
+    "桐谷 透子",
+    "桐谷 透子",
+    "키리가야 토우코"
+  ],
+  "firstName": [
+    "透子",
+    "Toko",
+    "透子",
+    "透子",
+    "토우코"
+  ],
+  "lastName": [
+    "桐ヶ谷",
+    "Kirigaya",
+    "桐谷",
+    "桐谷",
+    "키리가야"
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 21,
+  "colorCode": "#EE6666",
+  "sdAssetBundleName": "00027",
+  "defaultCostumeId": 1634,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 27,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00027_2023",
+            "live2dAssetBundleName": "027_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00127",
+            "live2dAssetBundleName": "027_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00027_casual_summer_2023",
+            "live2dAssetBundleName": "027_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00127_summer",
+            "live2dAssetBundleName": "027_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00027_casual_winter_2023",
+            "live2dAssetBundleName": "027_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00127",
+            "live2dAssetBundleName": "027_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00027_casual_winter_2023",
+            "live2dAssetBundleName": "027_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00127",
+            "live2dAssetBundleName": "027_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 27,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00027",
+            "live2dAssetBundleName": "027_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00127",
+            "live2dAssetBundleName": "027_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00027_casual_summer",
+            "live2dAssetBundleName": "027_casual_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00127_summer",
+            "live2dAssetBundleName": "027_school_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00027_casual_winter",
+            "live2dAssetBundleName": "027_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00127",
+            "live2dAssetBundleName": "027_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00027_casual_winter",
+            "live2dAssetBundleName": "027_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 27,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00127",
+            "live2dAssetBundleName": "027_school_winter",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "きりがや とうこ",
+    "　",
+    "Kirigaya Touko",
+    "Kirigaya Toko",
+    "키리가야 토우코"
+  ],
+  "profile": {
+    "characterVoice": [
+      "直田姫奈",
+      "Hina Suguta",
+      "直田姬奈",
+      "直田姬奈",
+      "스구타 히나"
+    ],
+    "favoriteFood": [
+      "カップ焼きそば",
+      "Instant yakisoba",
+      "炒杯麵",
+      "杯装炒面",
+      "야키소바 컵라면"
+    ],
+    "hatedFood": [
+      "ミント系のガム",
+      "Mint gum",
+      "薄荷口香糖",
+      "薄荷味口香糖",
+      "민트계의 껌"
+    ],
+    "hobby": [
+      "SNS、服のデザイン",
+      "Social media, clothing design",
+      "社群軟體、服裝設計",
+      "社交网络、服装设计",
+      "SNS, 의상 디자인"
+    ],
+    "selfIntroduction": [
+      "常に明るく前向きな、ポジティブ女子高生。カラッとした性格で、交友関係も広く、学校でもSNSでも周りに人が集まる人気者。今まで何をしても長続きすることはなかったが、バンドを始めてからは、徐々にその魅力にハマりつつある。",
+      "A positive high school girl who is always sunny. She doesn't sweat the details and is popular both at school and on social media. Although she has always had difficulty committing to any one thing for long, she finds her interest and attachment toward the band growing.",
+      "十分正向開朗，積極的高中女孩。個性大而化之，交友也很廣闊，不論在學校或社群都非常受歡迎的人氣之星。過去雖然做什麼事都只有三分鐘熱度，但在組樂團之後，就漸漸迷上了樂團的魅力。",
+      "总是非常积极开朗的女高中生。因为其爽朗的性格，交友圈子很广，无论在学校里还是社交网络上都是有着许多追随者的风云人物。虽然至今为止做什么事都无法长久，但自从加入乐队后，逐渐开始沉迷于乐队的魅力。",
+      "학교에서도 SNS에서도 주변에 사람이 모여드는 인기인. \n밝고 호기로운 성격이지만 계획 없이 되는 대로 행동해서 주변 사람을 휘두르는 일도 자주 있다. \n예전부터 계속 포목점을 하던 집에서 자랐으며 의외로 엄격한 가정교육을 받았다."
+    ],
+    "school": [
+      "月ノ森女子学園",
+      "Tsukinomori Girls' Academy",
+      "月森女子學園",
+      "月之森女子学园",
+      "tsukinomori_high"
+    ],
+    "schoolCls": [
+      "A組",
+      "A",
+      "A組",
+      "A班",
+      "B반"
+    ],
+    "schoolYear": [
+      "高校2年生",
+      "High School 2nd-Year",
+      "高中2年級",
+      "高中2年级",
+      1
+    ],
+    "part": "guitar",
+    "birthday": "976892400000",
+    "constellation": "sagittarius",
+    "height": 164
+  }
+}

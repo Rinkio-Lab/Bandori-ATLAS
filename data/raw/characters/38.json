@@ -1,0 +1,184 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "要 楽奈",
+    "Rana Kaname",
+    "要 樂奈",
+    "要 乐奈",
+    null
+  ],
+  "firstName": [
+    "楽奈",
+    "Rana",
+    "樂奈",
+    "乐奈",
+    null
+  ],
+  "lastName": [
+    "要",
+    "Kaname",
+    "要",
+    "要",
+    null
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 45,
+  "colorCode": "#77DD77",
+  "sdAssetBundleName": "00038",
+  "defaultCostumeId": 1788,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 38,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00038_2023",
+            "live2dAssetBundleName": "038_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 38,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00138",
+            "live2dAssetBundleName": "038_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 38,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00038_2023",
+            "live2dAssetBundleName": "038_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 38,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00138_summer",
+            "live2dAssetBundleName": "038_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 38,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00038_2023",
+            "live2dAssetBundleName": "038_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 38,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00138",
+            "live2dAssetBundleName": "038_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 38,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00038_2023",
+            "live2dAssetBundleName": "038_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 38,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00138",
+            "live2dAssetBundleName": "038_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "かなめ らーな",
+    "　",
+    "Rana Kaname",
+    "Kaname Rana",
+    null
+  ],
+  "profile": {
+    "characterVoice": [
+      "青木陽菜",
+      "Hina Aoki",
+      "青木陽菜",
+      "青木阳菜",
+      null
+    ],
+    "favoriteFood": [
+      "抹茶、そば",
+      "Matcha, soba noodles",
+      "抹茶、蕎麥",
+      "抹茶、荞麦面",
+      null
+    ],
+    "hatedFood": [
+      "ニラ、とろろ",
+      "Garlic chives, grated yam",
+      "韭菜、山藥泥",
+      "韭菜、山芋",
+      null
+    ],
+    "hobby": [
+      "ねこと遊ぶこと",
+      "Playing with cats",
+      "跟貓玩",
+      "和猫一起玩",
+      null
+    ],
+    "selfIntroduction": [
+      "本能のままに生きる自由気ままな性格。興味のあるものにはまっしぐらだが、興味のないものは視界に入らなかったり、好き嫌いの差が激しい。自分のエゴを強く持っている人が好き。音楽に囲まれて育ったので、演奏の腕前はプロにも引けを取らない。",
+      "A free-spirited personality who lives by her instincts. Her likes and dislikes are straightforward as she shows an interest in anything she likes and ignores things that are uninteresting to her. She likes people who have a strong sense of self. Growing up surrounded by music, her playing skills can rival those of professionals.",
+      "依靠本能生存自由自在的個性。容易沉迷於喜歡的事情上，但對沒興趣的事情完全不放在眼裡，喜惡落差很大。喜歡自我主張强烈的人。因為是被音樂包圍著成長的，演奏的技巧連專業人士都無法小覷。",
+      "凭直觉行事，拥有自由随性的个性。对待喜爱和讨厌的事物反差很强烈，感兴趣的事会全情投入，不感兴趣的事则会完全忽视。喜欢自我主张强烈的人。因为从小在音乐环境中成长，所以演奏的技艺甚至不亚于职业乐手。",
+      null
+    ],
+    "school": [
+      "花咲川女子学園",
+      "Hanasakigawa Girls' Academy",
+      "花咲川女子學園",
+      "花咲川女子学园",
+      null
+    ],
+    "schoolCls": [
+      "A組",
+      "A",
+      "A組",
+      "A班",
+      null
+    ],
+    "schoolYear": [
+      "中学3年生",
+      "Middle School 3rd-Year",
+      "國中3年級",
+      "初中3年级",
+      null
+    ],
+    "part": "guitar",
+    "birthday": "951148800000",
+    "constellation": "pisces",
+    "height": 150
+  }
+}

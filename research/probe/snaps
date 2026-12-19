@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="flyer" data-palette="fluoro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101010">
+<title>留影一览（85 张）| Our Notes Wiki</title>
+<meta name="description" content="《BanG Dream! Our Notes》全部 85 张留影：稀有度、属性、三维数值与支援技能效果。可按稀有度与属性筛选。">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="sogou_site_verification" content="UOITtPDNZo">
+<link rel="canonical" href="https://ournotes-wiki.xyz/snaps">
+<link rel="alternate" type="application/rss+xml" title="BanG Dream! Our Notes 中文 Wiki · 最新更新" href="/feed.xml">
+<link rel="icon" href="/favicon.svg?v=20261028-06" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BanG Dream! Our Notes 中文 Wiki">
+<meta property="og:title" content="留影一览（85 张）| Our Notes Wiki">
+<meta property="og:description" content="《BanG Dream! Our Notes》全部 85 张留影：稀有度、属性、三维数值与支援技能效果。可按稀有度与属性筛选。">
+<meta property="og:url" content="https://ournotes-wiki.xyz/snaps">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ournotes-wiki.xyz/img/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="留影一览（85 张）| Our Notes Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="留影一览（85 张）| Our Notes Wiki">
+<meta name="twitter:description" content="《BanG Dream! Our Notes》全部 85 张留影：稀有度、属性、三维数值与支援技能效果。可按稀有度与属性筛选。">
+<meta name="twitter:image" content="https://ournotes-wiki.xyz/img/og-default.jpg">
+
+<style>
+/* 加载遮罩的关键样式内联：即使外部 css 还在旧缓存里，也不会在左上角露出裸文字 */
+#loader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:radial-gradient(900px 480px at 50% 18%,rgba(123,104,199,.55),transparent 65%),linear-gradient(160deg,#181430 0%,#262047 52%,#141128 100%);color:#fff;opacity:1;visibility:visible;transition:opacity .4s ease,visibility 0s linear .4s;animation:onLoaderFallback .5s ease 3.4s forwards}
+#loader.is-done{animation:none;opacity:0;visibility:hidden;pointer-events:none}
+#loader .loader-inner{display:flex;flex-direction:column;align-items:center;gap:18px;transform:translateY(-2vh)}
+#loader .loader-spark{font-size:26px;line-height:1;color:#d8c7ff;text-shadow:0 0 10px rgba(216,199,255,.9),0 0 34px rgba(167,139,250,.75);animation:onSpark 3.2s linear infinite}
+#loader .loader-text{font-size:clamp(19px,4.4vw,32px);font-weight:700;letter-spacing:.055em;white-space:nowrap;background:linear-gradient(90deg,#fff 0%,#e9c7ff 28%,#a9d6ff 58%,#fff 100%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:onShimmer 2.4s linear infinite,onFloat 2.8s ease-in-out infinite}
+#loader .loader-bar{width:min(240px,58vw);height:3px;border-radius:99px;background:rgba(255,255,255,.16);overflow:hidden}
+#loader .loader-bar i{display:block;width:42%;height:100%;border-radius:99px;background:linear-gradient(90deg,#a78bfa,#f0abfc,#93c5fd);box-shadow:0 0 12px rgba(240,171,252,.8);animation:onBar 1.15s cubic-bezier(.45,0,.25,1) infinite}
+@keyframes onLoaderFallback{to{opacity:0;visibility:hidden}}
+@keyframes onSpark{0%{transform:rotate(0) scale(1)}50%{transform:rotate(180deg) scale(1.18)}100%{transform:rotate(360deg) scale(1)}}
+@keyframes onShimmer{0%{background-position:130% 50%}100%{background-position:-130% 50%}}
+@keyframes onFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes onBar{0%{transform:translateX(-120%)}100%{transform:translateX(340%)}}
+@media (prefers-reduced-motion:reduce){#loader{display:none!important}}
+</style>
+<link rel="stylesheet" href="/theme.css?v=20261028-06">
+<link rel="stylesheet" href="/wiki.css?v=20261028-06">
+<script src="/theme.js?v=20261028-06"></script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ournotes-wiki.xyz/wiki"},{"@type":"ListItem","position":2,"name":"留影","item":"https://ournotes-wiki.xyz/snaps"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"留影一览","inLanguage":"zh-CN","url":"https://ournotes-wiki.xyz/snaps"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Our Notes 留影","numberOfItems":85,"itemListElement":[{"@type":"ListItem","position":1,"name":"在迷失中，相伴一生","url":"https://ournotes-wiki.xyz/snaps/51"},{"@type":"ListItem","position":2,"name":"牵手，向前迈进","url":"https://ournotes-wiki.xyz/snaps/52"},{"@type":"ListItem","position":3,"name":"及时行乐的盛宴","url":"https://ournotes-wiki.xyz/snaps/53"},{"@type":"ListItem","position":4,"name":"半梦半醒之际的，我们","url":"https://ournotes-wiki.xyz/snaps/54"},{"@type":"ListItem","position":5,"name":"梦想交叠，梦限大！","url":"https://ournotes-wiki.xyz/snaps/55"},{"@type":"ListItem","position":6,"name":"夜晚的海、篝火与青春","url":"https://ournotes-wiki.xyz/snaps/56"},{"@type":"ListItem","position":7,"name":"只为迎接圆满结局","url":"https://ournotes-wiki.xyz/snaps/57"},{"@type":"ListItem","position":8,"name":"我们才是主角","url":"https://ournotes-wiki.xyz/snaps/58"},{"@type":"ListItem","position":9,"name":"为了珍视之人，守护珍视之所","url":"https://ournotes-wiki.xyz/snaps/59"},{"@type":"ListItem","position":10,"name":"终于能说出口的『我回来了』","url":"https://ournotes-wiki.xyz/snaps/60"},{"@type":"ListItem","position":11,"name":"苍蓝焰心","url":"https://ournotes-wiki.xyz/snaps/62"},{"@type":"ListItem","position":12,"name":"魔法露露・应援！","url":"https://ournotes-wiki.xyz/snaps/63"},{"@type":"ListItem","position":13,"name":"赤橙之中","url":"https://ournotes-wiki.xyz/snaps/65"},{"@type":"ListItem","position":14,"name":"为了你","url":"https://ournotes-wiki.xyz/snaps/66"},{"@type":"ListItem","position":15,"name":"直到选择了「正确答案」","url":"https://ournotes-wiki.xyz/snaps/71"},{"@type":"ListItem","position":16,"name":"氧气必备！弱不禁风的奇旅","url":"https://ournotes-wiki.xyz/snaps/72"},{"@type":"ListItem","position":17,"name":"突然袭击的入镜","url":"https://ournotes-wiki.xyz/snaps/75"},{"@type":"ListItem","position":18,"name":"幽灵之眼","url":"https://ournotes-wiki.xyz/snaps/76"},{"@type":"ListItem","position":19,"name":"空洞的眼眸","url":"https://ournotes-wiki.xyz/snaps/78"},{"@type":"ListItem","position":20,"name":"月啊，请赐予怜悯之光","url":"https://ournotes-wiki.xyz/snaps/79"},{"@type":"ListItem","position":21,"name":"你出现了","url":"https://ournotes-wiki.xyz/snaps/82"},{"@type":"ListItem","position":22,"name":"黄昏应援团","url":"https://ournotes-wiki.xyz/snaps/83"},{"@type":"ListItem","position":23,"name":"心爱的企鹅们","url":"https://ournotes-wiki.xyz/snaps/26"},{"@type":"ListItem","position":24,"name":"GREAT IDEA!!!!!","url":"https://ournotes-wiki.xyz/snaps/27"},{"@type":"ListItem","position":25,"name":"三年级生","url":"https://ournotes-wiki.xyz/snaps/28"},{"@type":"ListItem","position":26,"name":"不愿放手的归宿","url":"https://ournotes-wiki.xyz/snaps/29"},{"@type":"ListItem","position":27,"name":"为了奏响这句话","url":"https://ournotes-wiki.xyz/snaps/30"},{"@type":"ListItem","position":28,"name":"深爱星星的少女的谎言","url":"https://ournotes-wiki.xyz/snaps/31"},{"@type":"ListItem","position":29,"name":"垂下眼睑","url":"https://ournotes-wiki.xyz/snaps/32"},{"@type":"ListItem","position":30,"name":"化悲愤为血拼","url":"https://ournotes-wiki.xyz/snaps/33"},{"@type":"ListItem","position":31,"name":"不为人知的软弱","url":"https://ournotes-wiki.xyz/snaps/34"},{"@type":"ListItem","position":32,"name":"朝荒谬的世界怒吼","url":"https://ournotes-wiki.xyz/snaps/35"},{"@type":"ListItem","position":33,"name":"成为真正的自己","url":"https://ournotes-wiki.xyz/snaps/36"},{"@type":"ListItem","position":34,"name":"真是的～～～～～～～～～～～～！！","url":"https://ournotes-wiki.xyz/snaps/37"},{"@type":"ListItem","position":35,"name":"不想被听到的声音","url":"https://ournotes-wiki.xyz/snaps/38"},{"@type":"ListItem","position":36,"name":"藤都子在此！！！","url":"https://ournotes-wiki.xyz/snaps/39"},{"@type":"ListItem","position":37,"name":"起始之音，已然可闻","url":"https://ournotes-wiki.xyz/snaps/40"},{"@type":"ListItem","position":38,"name":"从未见过的景色","url":"https://ournotes-wiki.xyz/snaps/41"},{"@type":"ListItem","position":39,"name":"胜负还未见分晓","url":"https://ournotes-wiki.xyz/snaps/42"},{"@type":"ListItem","position":40,"name":"怀揣交错的心绪","url":"https://ournotes-wiki.xyz/snaps/43"},{"@type":"ListItem","position":41,"name":"为什么……为什么啊","url":"https://ournotes-wiki.xyz/snaps/44"},{"@type":"ListItem","position":42,"name":"渴望那足以燃尽一切的才能","url":"https://ournotes-wiki.xyz/snaps/45"},{"@type":"ListItem","position":43,"name":"非这个莫属！！","url":"https://ournotes-wiki.xyz/snaps/46"},{"@type":"ListItem","position":44,"name":"符合她们风格的曲子","url":"https://ournotes-wiki.xyz/snaps/47"},{"@type":"ListItem","position":45,"name":"成为那个强大的我","url":"https://ournotes-wiki.xyz/snaps/48"},{"@type":"ListItem","position":46,"name":"千樱梨来夸你！！","url":"https://ournotes-wiki.xyz/snaps/49"},{"@type":"ListItem","position":47,"name":"为了更加了解Family","url":"https://ournotes-wiki.xyz/snaps/50"},{"@type":"ListItem","position":48,"name":"圆圆小憩","url":"https://ournotes-wiki.xyz/snaps/64"},{"@type":"ListItem","position":49,"name":"向那道光、伸出手","url":"https://ournotes-wiki.xyz/snaps/67"},{"@type":"ListItem","position":50,"name":"一共1775圆","url":"https://ournotes-wiki.xyz/snaps/73"},{"@type":"ListItem","position":51,"name":"搬运、装饰","url":"https://ournotes-wiki.xyz/snaps/77"},{"@type":"ListItem","position":52,"name":"过近的距离","url":"https://ournotes-wiki.xyz/snaps/80"},{"@type":"ListItem","position":53,"name":"不行不行不行不行","url":"https://ournotes-wiki.xyz/snaps/84"},{"@type":"ListItem","position":54,"name":"预注册KV","url":"https://ournotes-wiki.xyz/snaps/61"},{"@type":"ListItem","position":55,"name":"DIMENSIONAL OVERLAP","url":"https://ournotes-wiki.xyz/snaps/68"},{"@type":"ListItem","position":56,"name":"prima aurora","url":"https://ournotes-wiki.xyz/snaps/69"},{"@type":"ListItem","position":57,"name":"Abracadabra","url":"https://ournotes-wiki.xyz/snaps/70"},{"@type":"ListItem","position":58,"name":"Virtus","url":"https://ournotes-wiki.xyz/snaps/74"},{"@type":"ListItem","position":59,"name":"つなぎ目の向こうに - 神戸再景編 -","url":"https://ournotes-wiki.xyz/snaps/81"},{"@type":"ListItem","position":60,"name":"我最喜欢的东西","url":"https://ournotes-wiki.xyz/snaps/85"},{"@type":"ListItem","position":61,"name":"好想成为人类","url":"https://ournotes-wiki.xyz/snaps/1"},{"@type":"ListItem","position":62,"name":"可爱全开♡","url":"https://ournotes-wiki.xyz/snaps/2"},{"@type":"ListItem","position":63,"name":"猫咪，闲逛","url":"https://ournotes-wiki.xyz/snaps/3"},{"@type":"ListItem","position":64,"name":"巧妙地伪装","url":"https://ournotes-wiki.xyz/snaps/4"},{"@type":"ListItem","position":65,"name":"强势到底","url":"https://ournotes-wiki.xyz/snaps/5"},{"@type":"ListItem","position":66,"name":"视线的前方","url":"https://ournotes-wiki.xyz/snaps/6"},{"@type":"ListItem","position":67,"name":"静静伫立","url":"https://ournotes-wiki.xyz/snaps/7"},{"@type":"ListItem","position":68,"name":"商务性的距离感","url":"https://ournotes-wiki.xyz/snaps/8"},{"@type":"ListItem","position":69,"name":"精心计算的上镜角度","url":"https://ournotes-wiki.xyz/snaps/9"},{"@type":"ListItem","position":70,"name":"高尚的品格","url":"https://ournotes-wiki.xyz/snaps/10"},{"@type":"ListItem","position":71,"name":"好想聊聊天！","url":"https://ournotes-wiki.xyz/snaps/11"},{"@type":"ListItem","position":72,"name":"一路兴奋向前冲！","url":"https://ournotes-wiki.xyz/snaps/12"},{"@type":"ListItem","position":73,"name":"一本正经的灵光一现","url":"https://ournotes-wiki.xyz/snaps/13"},{"@type":"ListItem","position":74,"name":"看似文静沉稳","url":"https://ournotes-wiki.xyz/snaps/14"},{"@type":"ListItem","position":75,"name":"慵懒低耗能","url":"https://ournotes-wiki.xyz/snaps/15"},{"@type":"ListItem","position":76,"name":"纯真无瑕的光芒","url":"https://ournotes-wiki.xyz/snaps/16"},{"@type":"ListItem","position":77,"name":"炽烈的斗志","url":"https://ournotes-wiki.xyz/snaps/17"},{"@type":"ListItem","position":78,"name":"成熟的眼神","url":"https://ournotes-wiki.xyz/snaps/18"},{"@type":"ListItem","position":79,"name":"面带笑容的统筹者","url":"https://ournotes-wiki.xyz/snaps/19"},{"@type":"ListItem","position":80,"name":"掩藏于美丽外表下","url":"https://ournotes-wiki.xyz/snaps/20"},{"@type":"ListItem","position":81,"name":"Peace开演！","url":"https://ournotes-wiki.xyz/snaps/21"},{"@type":"ListItem","position":82,"name":"戴着假面的温柔","url":"https://ournotes-wiki.xyz/snaps/22"},{"@type":"ListItem","position":83,"name":"胆小鬼的武装","url":"https://ournotes-wiki.xyz/snaps/23"},{"@type":"ListItem","position":84,"name":"千樱梨联盟头号人物！","url":"https://ournotes-wiki.xyz/snaps/24"},{"@type":"ListItem","position":85,"name":"不谙世事的小公主","url":"https://ournotes-wiki.xyz/snaps/25"}]}</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <span class="loader-spark">✦</span>
+    <span class="loader-text">Ciallo～(∠・ω&lt; )⌒★</span>
+    <span class="loader-bar"><i></i></span>
+  </div>
+</div>
+<div class="scroll-line" id="scrollLine" aria-hidden="true"></div>
+<header class="hd">
+  <a class="brand" href="/wiki">
+    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8ff0ff"/><stop offset="1" stop-color="#ff9ad5"/></linearGradient></defs><path class="logo-star" d="M32 3 L38.5 24.2 L60 30.5 L38.5 36.8 L32 58 L25.5 36.8 L4 30.5 L25.5 24.2 Z" fill="url(#lg)"/><path class="logo-mono" d="M32 3 L38.5 24.2 L60 30.5 L38.5 36.8 L32 58 L25.5 36.8 L4 30.5 L25.5 24.2 Z" fill="currentColor"/>
+<path d="M32 3 L38.5 24.2 L60 30.5 L38.5 36.8 L32 58 L25.5 36.8 L4 30.5 L25.5 24.2 Z" fill="currentColor"/>
+</svg>
+    <span class="brand-txt">BanG Dream! Our Notes 中文 Wiki</span>
+  </a>
+  <nav class="nav"><a class="nav-link" href="/wiki">首页</a><a class="nav-link" href="/stories">剧情</a><a class="nav-link" href="/forum">论坛</a><a class="nav-link" href="/members">成员</a><a class="nav-link is-active" href="/snaps">留影</a><a class="nav-link" href="/songs">乐曲</a><a class="nav-link" href="/characters">角色</a><a class="nav-link" href="/events">活动</a><a class="nav-link" href="/gachas">招募</a><a class="nav-link" href="/library">资料库</a><a class="nav-link" href="/apps">工具</a></nav>
+  <form class="hd-search" action="/search" method="get" role="search">
+    <input type="search" name="q" value="" placeholder="搜索成员 / 留影 / 乐曲 / 角色" aria-label="站内搜索" autocomplete="off">
+  </form>
+<div class="hd-actions">
+    <a class="hd-search-jump" href="/search" aria-label="站内搜索">
+      <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12.6 12.6L17 17" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+    </a>
+    <div class="theme-picker" data-theme-picker>
+      <button class="theme-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="themeMenu" aria-label="切换视觉风格">
+        <span class="theme-btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M8 1.8a6.2 6.2 0 0 0 0 12.4z" fill="currentColor"/></svg></span>
+        <span class="theme-btn-txt">风格切换</span>
+      </button>
+      <div class="theme-menu" id="themeMenu" role="menu" aria-label="视觉风格" hidden>
+        <p class="theme-menu-h">视觉风格 / STYLE</p>
+        <button type="button" role="menuitemradio" data-set-theme="original" aria-checked="false">
+          <i class="theme-sw is-original" aria-hidden="true"></i>
+          <span><b>原版</b><small>紫色渐变 · 圆角卡片</small></span>
+        </button>
+        <button type="button" role="menuitemradio" data-set-theme="flyer" aria-checked="true">
+          <i class="theme-sw is-flyer" aria-hidden="true"></i>
+          <span><b>演出传单</b><small>硬边 · 复印感</small></span>
+        </button>
+        <button type="button" role="menuitemradio" data-set-theme="archive" aria-checked="false">
+          <i class="theme-sw is-archive" aria-hidden="true"></i>
+          <span><b>档案馆</b><small>索引卡 · 衬线</small></span>
+        </button>
+        <button type="button" role="menuitemradio" data-set-theme="score" aria-checked="false">
+          <i class="theme-sw is-score" aria-hidden="true"></i>
+          <span><b>乐谱</b><small>五线谱 · 目次</small></span>
+        </button>
+      </div>
+      <div class="theme-tip" data-theme-tip role="note" hidden>
+        <span>这里可以换风格 <b aria-hidden="true">↑</b></span>
+        <button class="theme-tip-close" type="button" data-theme-tip-close aria-label="关闭风格提示">×</button>
+      </div>
+    </div>
+    <div class="theme-picker palette-picker" data-palette-picker>
+      <button class="theme-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="paletteMenu" aria-label="切换配色">
+        <span class="theme-btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M8 1.8a6.2 6.2 0 0 0 0 12.4z" fill="currentColor"/></svg></span>
+        <span class="theme-btn-txt">配色切换</span>
+      </button>
+      <div class="theme-menu palette-menu" id="paletteMenu" role="menu" aria-label="配色" hidden></div>
+    </div>
+    <a class="uchip" href="/login" data-user>登录</a>
+  </div>
+</header>
+<main class="wrap page-enter">
+<nav class="crumb"><a href="/wiki">首页</a><i>/</i><span>留影</span></nav>
+
+<div class="ph"><h1>留影一览</h1><span class="note">共 85 张</span></div>
+<div class="filter-row"><span class="filter-label">稀有度</span><div class="chips"><a class="chip is-active" href="/snaps" rel="nofollow">全部<span class="chip-n">85</span></a><a class="chip" href="/snaps?rarity=10" rel="nofollow">10<span class="chip-n">7</span></a><a class="chip" href="/snaps?rarity=4" rel="nofollow">SSR<span class="chip-n">22</span></a><a class="chip" href="/snaps?rarity=3" rel="nofollow">SR<span class="chip-n">31</span></a><a class="chip" href="/snaps?rarity=2" rel="nofollow">R<span class="chip-n">25</span></a></div></div>
+<div class="filter-row"><span class="filter-label">属性</span><div class="chips"><a class="chip is-active" href="/snaps" rel="nofollow">全部</a><a class="chip" href="/snaps?type=1" rel="nofollow">绯红属性<span class="chip-n">17</span></a><a class="chip" href="/snaps?type=2" rel="nofollow">绀碧属性<span class="chip-n">17</span></a><a class="chip" href="/snaps?type=3" rel="nofollow">翡翠属性<span class="chip-n">14</span></a><a class="chip" href="/snaps?type=4" rel="nofollow">琉金属性<span class="chip-n">20</span></a><a class="chip" href="/snaps?type=5" rel="nofollow">紫苑属性<span class="chip-n">17</span></a></div></div>
+<div class="filter-row"><span class="filter-label">排序</span><div class="chips"><a class="chip is-active" href="/snaps" rel="nofollow">按合计</a><a class="chip" href="/snaps?sort=start" rel="nofollow">按实装时间</a></div></div>
+<p class="count-line">当前筛选结果：<strong>85</strong> 张</p>
+<div class="grid"><a class="card card-art card-wide rar-ssr" href="/snaps/51" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/51.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">在迷失中，相伴一生</span>
+    <span class="card-s">高松灯 / 千早爱音 / 要乐奈 / 长崎爽世 / 椎名立希</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/52" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/52.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">牵手，向前迈进</span>
+    <span class="card-s">高松灯 / 千早爱音</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/53" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/53.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">及时行乐的盛宴</span>
+    <span class="card-s">Doloris / 三角初华 / Mortis / 若叶睦 / Timoris / 八幡海铃 / Amoris / 祐天寺若麦 / Oblivionis / 丰川祥子</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/54" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/54.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">半梦半醒之际的，我们</span>
+    <span class="card-s">Doloris / 三角初华 / Oblivionis / 丰川祥子</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/55" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/55.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">梦想交叠，梦限大！</span>
+    <span class="card-s">仲町阿拉蕾 / 宫永野乃花 / 峰月律 / 藤都子 / 千石由乃</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/56" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/56.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">夜晚的海、篝火与青春</span>
+    <span class="card-s">宫永野乃花 / 藤都子 / 千石由乃</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/57" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/57.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">只为迎接圆满结局</span>
+    <span class="card-s">汐见萤</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/58" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/58.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">我们才是主角</span>
+    <span class="card-s">伊泽枣 / 琴平凪 / 滨崎茉幌 / 和泉朋花</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/59" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/59.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">为了珍视之人，守护珍视之所</span>
+    <span class="card-s">须贺蕾叶</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/60" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/60.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">终于能说出口的『我回来了』</span>
+    <span class="card-s">须贺蕾叶 / 马桥心玖 / 矢仓蓬咲 / 梅里千樱梨 / 四宫宁月</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/62" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/62.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">苍蓝焰心</span>
+    <span class="card-s">千石由乃</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/63" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/63.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">魔法露露・应援！</span>
+    <span class="card-s">仲町阿拉蕾 / 宫永野乃花 / 峰月律 / 藤都子</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/65" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/65.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">赤橙之中</span>
+    <span class="card-s">琴平凪</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/66" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/66.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">为了你</span>
+    <span class="card-s">滨崎茉幌 / 琴平凪</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/71" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/71.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">直到选择了「正确答案」</span>
+    <span class="card-s">四宫宁月</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/72" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/72.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">氧气必备！弱不禁风的奇旅</span>
+    <span class="card-s">矢仓蓬咲 / 梅里千樱梨 / 四宫宁月</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/75" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/75.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">突然袭击的入镜</span>
+    <span class="card-s">长崎爽世 / 千早爱音</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/76" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/76.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">幽灵之眼</span>
+    <span class="card-s">Timoris / 八幡海铃 / Mortis / 若叶睦 / Amoris / 祐天寺若麦</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/78" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/78.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">空洞的眼眸</span>
+    <span class="card-s">Mortis / 若叶睦</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/79" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/79.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">月啊，请赐予怜悯之光</span>
+    <span class="card-s">Oblivionis / 丰川祥子</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/82" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/82.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">你出现了</span>
+    <span class="card-s">藤都子</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-ssr" href="/snaps/83" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/83.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SSR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">黄昏应援团</span>
+    <span class="card-s">峰月律 / 仲町阿拉蕾 / 千石由乃</span>
+    <span class="card-n">10,200</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/26" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/26.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">心爱的企鹅们</span>
+    <span class="card-s">高松灯</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/27" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/27.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">GREAT IDEA!!!!!</span>
+    <span class="card-s">千早爱音</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/28" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/28.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">三年级生</span>
+    <span class="card-s">要乐奈</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/29" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/29.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">不愿放手的归宿</span>
+    <span class="card-s">长崎爽世</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/30" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/30.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">为了奏响这句话</span>
+    <span class="card-s">椎名立希</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/31" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/31.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">深爱星星的少女的谎言</span>
+    <span class="card-s">Doloris / 三角初华</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/32" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/32.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">垂下眼睑</span>
+    <span class="card-s">Mortis / 若叶睦</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/33" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/33.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">化悲愤为血拼</span>
+    <span class="card-s">Timoris / 八幡海铃</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/34" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/34.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">不为人知的软弱</span>
+    <span class="card-s">Amoris / 祐天寺若麦</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/35" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/35.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">朝荒谬的世界怒吼</span>
+    <span class="card-s">Oblivionis / 丰川祥子</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/36" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/36.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">成为真正的自己</span>
+    <span class="card-s">仲町阿拉蕾</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/37" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/37.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">真是的～～～～～～～～～～～～！！</span>
+    <span class="card-s">宫永野乃花</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/38" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/38.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">不想被听到的声音</span>
+    <span class="card-s">峰月律</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/39" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/39.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">藤都子在此！！！</span>
+    <span class="card-s">藤都子</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/40" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/40.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">起始之音，已然可闻</span>
+    <span class="card-s">千石由乃</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/41" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/41.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">从未见过的景色</span>
+    <span class="card-s">汐见萤</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/42" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/42.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">胜负还未见分晓</span>
+    <span class="card-s">伊泽枣</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/43" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/43.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">怀揣交错的心绪</span>
+    <span class="card-s">琴平凪</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/44" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/44.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">为什么……为什么啊</span>
+    <span class="card-s">滨崎茉幌</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/45" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/45.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">渴望那足以燃尽一切的才能</span>
+    <span class="card-s">和泉朋花</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/46" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/46.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">非这个莫属！！</span>
+    <span class="card-s">须贺蕾叶</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/47" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/47.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">符合她们风格的曲子</span>
+    <span class="card-s">马桥心玖</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/48" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/48.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">成为那个强大的我</span>
+    <span class="card-s">矢仓蓬咲</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/49" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/49.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">千樱梨来夸你！！</span>
+    <span class="card-s">梅里千樱梨</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/50" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/50.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">为了更加了解Family</span>
+    <span class="card-s">四宫宁月</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/64" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/64.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">圆圆小憩</span>
+    <span class="card-s">藤都子 / 峰月律</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/67" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/67.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">向那道光、伸出手</span>
+    <span class="card-s">汐见萤</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/73" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/73.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">一共1775圆</span>
+    <span class="card-s">梅里千樱梨</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/77" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/77.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">搬运、装饰</span>
+    <span class="card-s">Mortis / 若叶睦 / Doloris / 三角初华</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/80" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/80.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">过近的距离</span>
+    <span class="card-s">Timoris / 八幡海铃 / Amoris / 祐天寺若麦</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-sr" href="/snaps/84" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/84.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">SR</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">不行不行不行不行</span>
+    <span class="card-s">千石由乃</span>
+    <span class="card-n">5,100</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-10" href="/snaps/61" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/61.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">10</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">预注册KV</span>
+    <span class="card-s">高松灯 / Oblivionis / 丰川祥子 / 仲町阿拉蕾 / 汐见萤 / 须贺蕾叶</span>
+    <span class="card-n">3,900</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-10" href="/snaps/68" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/68.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">10</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">DIMENSIONAL OVERLAP</span>
+    <span class="card-s">仲町阿拉蕾 / 宫永野乃花 / 峰月律 / 藤都子 / 千石由乃</span>
+    <span class="card-n">3,900</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-10" href="/snaps/69" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/69.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">10</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">prima aurora</span>
+    <span class="card-s">Doloris / 三角初华 / Mortis / 若叶睦 / Timoris / 八幡海铃 / Amoris / 祐天寺若麦 / Oblivionis / 丰川祥子</span>
+    <span class="card-n">3,900</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-10" href="/snaps/70" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/70.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">10</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">Abracadabra</span>
+    <span class="card-s">Doloris / 三角初华 / Mortis / 若叶睦 / Timoris / 八幡海铃 / Amoris / 祐天寺若麦 / Oblivionis / 丰川祥子</span>
+    <span class="card-n">3,900</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-10" href="/snaps/74" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/74.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">10</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">Virtus</span>
+    <span class="card-s">Doloris / 三角初华 / Mortis / 若叶睦 / Timoris / 八幡海铃 / Amoris / 祐天寺若麦 / Oblivionis / 丰川祥子</span>
+    <span class="card-n">3,900</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-10" href="/snaps/81" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/81.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">10</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">つなぎ目の向こうに - 神戸再景編 -</span>
+    <span class="card-s">高松灯 / 千早爱音 / 要乐奈 / 长崎爽世 / 椎名立希</span>
+    <span class="card-n">3,900</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-10" href="/snaps/85" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/85.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">10</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">我最喜欢的东西</span>
+    <span class="card-s">仲町阿拉蕾 / 宫永野乃花 / 峰月律 / 藤都子 / 千石由乃</span>
+    <span class="card-n">3,900</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/1" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/1.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">好想成为人类</span>
+    <span class="card-s">高松灯</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/2" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/2.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">可爱全开♡</span>
+    <span class="card-s">千早爱音</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/3" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/3.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">猫咪，闲逛</span>
+    <span class="card-s">要乐奈</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/4" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/4.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">巧妙地伪装</span>
+    <span class="card-s">长崎爽世</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/5" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/5.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">强势到底</span>
+    <span class="card-s">椎名立希</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/6" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/6.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">视线的前方</span>
+    <span class="card-s">Doloris / 三角初华</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/7" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/7.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">静静伫立</span>
+    <span class="card-s">Mortis / 若叶睦</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/8" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/8.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">商务性的距离感</span>
+    <span class="card-s">Timoris / 八幡海铃</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/9" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/9.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">精心计算的上镜角度</span>
+    <span class="card-s">Amoris / 祐天寺若麦</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/10" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/10.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">高尚的品格</span>
+    <span class="card-s">Oblivionis / 丰川祥子</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/11" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/11.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">好想聊聊天！</span>
+    <span class="card-s">仲町阿拉蕾</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/12" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/12.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">一路兴奋向前冲！</span>
+    <span class="card-s">宫永野乃花</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/13" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/13.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">一本正经的灵光一现</span>
+    <span class="card-s">峰月律</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/14" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/14.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">看似文静沉稳</span>
+    <span class="card-s">藤都子</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/15" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/15.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">慵懒低耗能</span>
+    <span class="card-s">千石由乃</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/16" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/16.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">纯真无瑕的光芒</span>
+    <span class="card-s">汐见萤</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/17" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/17.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">炽烈的斗志</span>
+    <span class="card-s">伊泽枣</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/18" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/18.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">成熟的眼神</span>
+    <span class="card-s">琴平凪</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/19" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/19.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">面带笑容的统筹者</span>
+    <span class="card-s">滨崎茉幌</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/20" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/20.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">掩藏于美丽外表下</span>
+    <span class="card-s">和泉朋花</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/21" style="--c:#a855f7">
+  <span class="pic">
+    <img class="art" src="/img/snaps/21.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">紫苑属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">Peace开演！</span>
+    <span class="card-s">须贺蕾叶</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/22" style="--c:#3b82f6">
+  <span class="pic">
+    <img class="art" src="/img/snaps/22.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">绀碧属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">戴着假面的温柔</span>
+    <span class="card-s">马桥心玖</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/23" style="--c:#22c55e">
+  <span class="pic">
+    <img class="art" src="/img/snaps/23.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">翡翠属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">胆小鬼的武装</span>
+    <span class="card-s">矢仓蓬咲</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/24" style="--c:#eab308">
+  <span class="pic">
+    <img class="art" src="/img/snaps/24.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">琉金属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">千樱梨联盟头号人物！</span>
+    <span class="card-s">梅里千樱梨</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a>
+<a class="card card-art card-wide rar-r" href="/snaps/25" style="--c:#e5484d">
+  <span class="pic">
+    <img class="art" src="/img/snaps/25.webp" alt="" loading="lazy" decoding="async">
+    <span class="rar">R</span>
+    <span class="attr">绯红属性</span>
+    
+  </span>
+  <span class="card-b">
+    <span class="card-t">不谙世事的小公主</span>
+    <span class="card-s">四宫宁月</span>
+    <span class="card-n">1,500</span>
+  </span>
+</a></div>
+
+</main>
+<footer class="foot">
+  <p>非官方粉丝站点。游戏数据与素材版权归原权利人所有，本站仅作玩家交流与查询之用。</p>
+  <p>数据取自游戏内 Master 表并自动生成 · 构建于 2026-11-20 06:04 · <a href="/about">关于本站</a> · <a href="/guides">攻略指南</a> · <a href="/forum">玩家论坛</a></p>
+  <p class="foot-stat" title="每天北京时间 0 点刷新">今日 <b>398</b> 次访问 · 累计 <b>25389</b> 次</p>
+</footer>
+
+
+<script src="/anim.js?v=20261028-06" defer></script>
+<script src="/user.js?v=20261028-06" defer></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "name": "bang-dream-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BanG Dream! ATLAS — Bestdori Character Browser × CiRCLE 年譜 融合资料室（纯静态 + Node 增量更新脚本）",
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "check": "node scripts/check-update.mjs",
+    "check:full": "node scripts/check-update.mjs --full",
+    "update": "node scripts/update.mjs",
+    "update:force": "node scripts/update.mjs --force",
+    "update:data-only": "node scripts/update.mjs --no-assets",
+    "build": "node scripts/build-data.mjs",
+    "assets": "node scripts/fetch-assets.mjs",
+    "assets:force": "node scripts/fetch-assets.mjs --force",
+    "seed": "node scripts/seed-cache.mjs",
+    "scrape:on": "node scripts/scrape-ournotes.mjs",
+    "scrape:on:lists": "node scripts/scrape-ournotes.mjs --lists-only",
+    "scrape:songs": "node scripts/scrape-bestdori-songs.mjs",
+    "media": "node scripts/fetch-media.mjs",
+    "fonts": "node scripts/fetch-fonts.mjs",
+    "verify": "node scripts/verify.mjs",
+    "legal:assets": "node scripts/gen-third-party.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {},
+  "devDependencies": { "playwright": "^1.59.0-alpha-1770426101000" },
+  "license": "MIT (original code only; see NOTICE.md and THIRD_PARTY_ASSETS.md)"
+}

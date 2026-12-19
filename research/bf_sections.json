@@ -1,0 +1,3017 @@
+{
+ "afterglow": {
+  "成员": {
+   "rows": [],
+   "tiles": [
+    {
+     "href": "/zh-Hans/character/character%3Amitake-ran",
+     "name": "美竹 蘭‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Vo.&Gt. · 04.10"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Aaoba-moca",
+     "name": "青葉 モカ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 09.03"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Auehara-himari",
+     "name": "上原 ひまり‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Ba. · 10.23"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Audagawa-tomoe",
+     "name": "宇田川 巴‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Dr. · 04.15"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ahazawa-tsugumi",
+     "name": "羽沢 つぐみ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Key. · 01.07"
+    }
+   ]
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/say-cheese",
+     "date": "2025-07-02",
+     "title": "\"Say cheese!!!!!\"‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/a-sunset-so-bright",
+     "date": "2025-07-02",
+     "title": "A Sunset So Bright‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/afterglow-mini-dorama",
+     "date": "2017-09-06",
+     "title": "Afterglowミニドラマ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/against-the-light",
+     "date": "2027-02-10",
+     "title": "Against the Light‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/bunny-girl",
+     "date": "2025-10-15",
+     "title": "Bunny Girl‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/butter-fly",
+     "date": "2023-04-26",
+     "title": "Butter-Fly‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/chainsaw-blood",
+     "date": "2024-10-30",
+     "title": "CHAINSAW BLOOD‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/colors",
+     "date": "2023-09-06",
+     "title": "COLORS‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/comic-panic",
+     "date": "2019-02-20",
+     "title": "COMIC PANIC!!!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/comic-panic-instrumental",
+     "date": "2019-02-20",
+     "title": "COMIC PANIC!!! -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/bang-dream-10-th-anniversary-live-in-the-name-of-bang-dream",
+     "date": "2026-02-28",
+     "title": "BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-special-live-girls-band-party-2020-2022",
+     "date": "2022-11-12",
+     "title": "BanG Dream! Special☆LIVE Girls Band Party! 2020→2022‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/kaisai-enki-bang-dream-special-live-girls-band-party-2020-2021",
+     "date": "2021-06-05",
+     "title": "【開催延期】BanG Dream! Special☆LIVE Girls Band Party! 2020→2021‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/afterglow-sound-only-live-as-ever",
+     "date": "2020-12-19",
+     "title": "Afterglow Sound Only Live「As ever」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/kaisai-enki-bang-dream-special-live-girls-band-party-2020",
+     "date": "2020-05-03",
+     "title": "【開催延期】BanG Dream! Special☆LIVE Girls Band Party! 2020‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/gekijo-ban-bang-dream-film-live-butai-aisatsu-tsua",
+     "date": "2019-09-14",
+     "title": "劇場版「BanG Dream! FILM LIVE」舞台挨拶ツアー‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/tokyo-mx-presents-bang-dream-7-th-live",
+     "date": "2019-02-21",
+     "title": "TOKYO MX presents「BanG Dream! 7th☆LIVE」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/garuparaibu-and-garupati-in-tokyo",
+     "date": "2018-01-13",
+     "title": "ガルパライブ&ガルパーティ!in東京‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/jr-tokai-presents-shuppatsu-shinko-bandori-10-shunen-kinen-tokujani-2-bu",
+     "date": "2026-01-25",
+     "title": "JR東海 presents 出発進行!バンドリ!10周年記念トークジャーニー! 2部‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/jr-tokai-presents-shuppatsu-shinko-bandori-10-shunen-kinen-tokujani-1-bu",
+     "date": "2026-01-25",
+     "title": "JR東海 presents 出発進行!バンドリ!10周年記念トークジャーニー! 1部‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/85cf53b6-d9d4-50f7-b0e7-53d69aacf6cf",
+     "date": "2026-12-08",
+     "title": "西武新宿站前Uniqavision于12月9日(周三)~12月13日(周日)「BanG Dream!特集」确定播放！‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/62f599f5-461a-50d6-8b0c-77fe0c0dd240",
+     "date": "2026-11-26",
+     "title": "「ガルパ10周年展 バンド活動(ライフ)メモリーズ!」核心视觉已公开!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/c3dd6a97-2b54-5fb9-938e-2917e3fd78d8",
+     "date": "2025-09-20",
+     "title": "电视动画《卡牌战斗!! 先导者 Divinez 豪华决赛篇》ED主题 Afterglow《Part of the Life(TV Size)》数字发布!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/bb7dc55b-9ebc-5858-9ed5-1ba636b679cc",
+     "date": "2025-06-18",
+     "title": "Afterglow迷你专辑「GLOW GOES ON」Apple Music・Spotify事前预订(Pre-add / Pre-save)活动举办‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/10d94c84-ad9b-5b92-bf62-89cb0cc6eb73",
+     "date": "2024-11-30",
+     "title": "Afterglow「Start as Usual」、Pastel*Palettes「With～きみとわたしたちの物語～」、Hello, Happy World!「Listen to Smile!」的数字发行决定!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/34d19085-5dee-5c15-aa53-d01e9f737b3b",
+     "date": "2027-02-10",
+     "title": "Afterglow ミニAlbum「OVERGLOW」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/d06f6a9d-b896-582f-b890-778aad4580dd",
+     "date": "2025-07-02",
+     "title": "Afterglow ミニAlbum「GLOW GOES ON」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/f5069446-18bd-5a09-9a4e-c2f4adc9348d",
+     "date": "2024-04-03",
+     "title": "Afterglow ミニAlbum「忘れらんない日々のこと」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/99c99f61-e7d9-5fba-bb9e-d3dcd45a5132",
+     "date": "2023-04-26",
+     "title": "Afterglow 2nd Album「STAY GLOW」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/0df574b3-3f0a-58c4-a51f-1fe0851e36f2",
+     "date": "2021-03-24",
+     "title": "Afterglow 1st Album「ONE OF US」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/5510bf8a-e348-5a7c-96ce-de82e13d2be2",
+     "date": "2020-10-28",
+     "title": "Afterglow 7th Single「Sasanqua」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/0cf384f6-bba2-5d7b-82ca-a02651e52129",
+     "date": "2020-03-11",
+     "title": "Afterglow 6th Single「Easy come, Easy go!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/a91d8b06-e4f8-5d02-97e1-f85164343b81",
+     "date": "2020-02-19",
+     "title": "TOKYO MX presents「BanG Dream! 7th☆LIVE」 DAY2 : RAISE A SUILEN「Genesis」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/69077bc7-bd0c-5600-ab7a-fbd7d7577723",
+     "date": "2019-10-23",
+     "title": "Afterglow 5th Single「ON YOUR MARK」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/08f5f33a-f6cd-5e80-8ae1-f7c9a92a312b",
+     "date": "2019-02-20",
+     "title": "Afterglow 4th Single「Y.O.L.O!!!!!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [],
+   "tiles": []
+  }
+ },
+ "ave-mujica": {
+  "成员": {
+   "rows": [],
+   "tiles": [
+    {
+     "href": "/zh-Hans/character/character%3Amisumi-uika",
+     "name": "ドロリス / 三角 初華‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt.&Vo. · 06.26"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Awakaba-mutsumi",
+     "name": "モーティス / 若葉 睦‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 01.14"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ayahata-umiri",
+     "name": "ティモリス / 八幡 海鈴‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Ba. · 04.07"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ayutenji-nyamu",
+     "name": "アモーリス / 祐天寺 にゃむ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Dr. · 06.01"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Atogawa-sakiko",
+     "name": "オブリビオニス / 豊川 祥子‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Key. · 02.14"
+    }
+   ]
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/s-the-way",
+     "date": "2025-12-10",
+     "title": "'S/' The Way‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/s-the-way-instrumental",
+     "date": "2025-12-10",
+     "title": "'S/' The Way -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/a-song-of-romance",
+     "date": "2026-10-21",
+     "title": "A Song Of Romance‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/a-song-of-romance-pt-2",
+     "date": "2026-10-21",
+     "title": "A Song Of Romance Pt.2‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/angles",
+     "date": "2024-04-24",
+     "title": "Angles‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/angles-instrumental",
+     "date": "2024-04-24",
+     "title": "Angles -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/ave-mujica",
+     "date": "2023-09-13",
+     "title": "Ave Mujica‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/baddy-baddy",
+     "date": "2026-10-21",
+     "title": "BADDY BADDY‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/choir-s-choir",
+     "date": "2023-09-13",
+     "title": "Choir 'S' Choir‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/crucifix-x",
+     "date": "2025-04-23",
+     "title": "Crucifix X‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/ave-mujica-8-th-live-discrimen-fati",
+     "date": "2027-05-29",
+     "title": "Ave Mujica 8th LIVE「Discrimen Fati」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/anisama-fukuoka-2027",
+     "date": "2027-03-13",
+     "title": "ANISAMA FUKUOKA 2027‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/ave-mujica-4-th-single-ririsu-kinen-raibu-anima-incorrupta",
+     "date": "2027-02-27",
+     "title": "Ave Mujica 4th single リリース記念ライブ「Anima Incorrupta」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/ave-mujica-7-th-live-virtus",
+     "date": "2026-10-24",
+     "title": "Ave Mujica 7th LIVE「Virtus」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/summer-sonic-2026",
+     "date": "2026-08-14",
+     "title": "SUMMER SONIC 2026‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/ave-mujica-live-tour-2026-exitus-taipei-tsuika-koen",
+     "date": "2026-08-08",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」台北追加公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/beat-ax-summer-edition-2026",
+     "date": "2026-07-12",
+     "title": "BEAT AX -SUMMER EDITION 2026-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/ave-mujica-live-tour-2026-exitus-final",
+     "date": "2026-06-19",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」-FINAL‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/ave-mujica-live-tour-2026-exitus-tokyo-koen",
+     "date": "2026-05-04",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」東京公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/ave-mujica-live-tour-2026-exitus-aichi-koen",
+     "date": "2026-05-01",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」愛知公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/2f5b47ed-cf19-539c-a9b4-c80ffed72c3c",
+     "date": "2026-11-20",
+     "title": "Ave Mujica 将出演日本电视系「最佳艺人2026」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/e438bbc0-4acd-58f4-92a0-fa54530ac8f4",
+     "date": "2026-11-13",
+     "title": "ABEMA平台电视动画「BanG Dream! It's MyGO!!!!!」、电视动画「BanG Dream! Ave Mujica」全话一同配信!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/53908d2c-f84e-519e-960d-5b0adfa857b4",
+     "date": "2026-10-25",
+     "title": "Ave Mujica 7th LIVE「Virtus」的歌单播放列表已公开!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/693a2192-3e8b-5d73-9d5b-173d01449f6c",
+     "date": "2026-10-25",
+     "title": "Ave Mujica 8th LIVE「Discrimen Fati」举办决定‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/59adad19-3226-545d-aa3d-a7dc0f62c646",
+     "date": "2026-10-14",
+     "title": "在ABEMA上，电视动画「BanG Dream! It's MyGO!!!!!」、电视动画「BanG Dream! Ave Mujica」、电视动画「バンドリ! ゆめ∞みた」全集一次配信!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/8baaaf01-9984-5aae-b459-fb9b3feb2c5c",
+     "date": "2027-03-10",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」台北追加公演 Blu-ray‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/d5df121e-a650-5ca3-a4bd-67962ef85d70",
+     "date": "2026-12-23",
+     "title": "映画「BanG Dream! Ave Mujica prima aurora」Blu-ray‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/ca8bff65-5dbf-5eb7-a880-b1fdcd609bb7",
+     "date": "2026-10-21",
+     "title": "Ave Mujica ミニAlbum「神の名を」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/4ef2eb67-3512-53ce-af2e-fa8cebc9db7e",
+     "date": "2026-06-17",
+     "title": "Ave Mujica Best Album「Ave Música」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/9221c0a8-abed-53c3-b53d-669c3ffb6ab0",
+     "date": "2026-05-20",
+     "title": "Ave Mujica「Completeness」【完全生産限定盤/アナログ盤】‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/30591925-7693-5710-b890-1162a0746a01",
+     "date": "2025-12-10",
+     "title": "Ave Mujica 3rd Single「'S/' The Way / Sophie」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/e4daa789-9943-5982-8185-e21a1af79c46",
+     "date": "2025-05-28",
+     "title": "TVアニメ「BanG Dream! Ave Mujica」Blu-ray 上巻‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/cf5083ea-bbfb-5300-b981-65ee4d151b13",
+     "date": "2025-05-28",
+     "title": "TVアニメ「BanG Dream! Ave Mujica」Blu-ray 下巻‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/42a760a5-7f77-57c3-81b6-8924c1d7c76a",
+     "date": "2025-04-23",
+     "title": "Ave Mujica 1st Album「Completeness」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/0ad6075c-b696-5aff-b3ff-fab61bf9dd53",
+     "date": "2025-01-15",
+     "title": "Ave Mujica 2nd Single「KiLLKiSS」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [
+    {
+     "href": "/zh-Hans/setlist/5ee0c8ff-cd49-5adc-a77f-0f071b35fc86",
+     "date": "2026-06-20",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」-FINAL-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/0d63a797-1e5f-5642-b4ec-5afdc22e3fbb",
+     "date": "2026-06-19",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」-FINAL-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/478fb221-d871-5c67-8828-c01f2187a809",
+     "date": "2026-05-04",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」東京公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/fbb9c5c6-b8c5-59df-840a-2e9221d14b94",
+     "date": "2026-05-01",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」愛知公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/35e16e68-862f-5291-b358-a7644ccc041a",
+     "date": "2026-04-26",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」大阪公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/0ca9596f-1e89-51c1-a5c9-187bd4da3ab5",
+     "date": "2026-04-17",
+     "title": "Ave Mujica LIVE TOUR 2026「Exitus」福岡公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/047127c8-da90-55f8-9fe3-6e6e6bca4faf",
+     "date": "2026-04-11",
+     "title": "BanG Dream! Special LIVE in TAIPEI DAY1 : MyGO!!!!!×Ave Mujica「\"moment / memory\"」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/84bdacd3-7cd2-521c-8d05-628220ca2a3f",
+     "date": "2026-03-20",
+     "title": "MEGA VEGAS 2026 Ave Mujica出演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/a83ded3b-3526-59a5-9f87-5ff956f4995b",
+     "date": "2026-01-15",
+     "title": "Ave Mujica 6th LIVE「Ulterius Procedere」 大阪公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/fe2e741b-07f3-552b-a35a-60a5449dd42c",
+     "date": "2025-12-14",
+     "title": "Ave Mujica 6th LIVE「Ulterius Procedere」 東京公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  }
+ },
+ "hello-happy-world": {
+  "成员": {
+   "rows": [],
+   "tiles": [
+    {
+     "href": "/zh-Hans/character/character%3Atsurumaki-kokoro",
+     "name": "弦巻 こころ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Vo. · 08.08"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Aseta-kaoru",
+     "name": "瀬田 薫‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 02.28"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Akitazawa-hagumi",
+     "name": "北沢 はぐみ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Ba. · 07.30"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Amatsubara-kanon",
+     "name": "松原 花音‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Dr. · 05.11"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Amichelle",
+     "name": "ミッシェル‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "DJ · 10.01"
+    }
+   ]
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/dragon-night",
+     "date": "2019-03-16",
+     "title": "Dragon Night‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/expose-burn-out-haro-happi-warudo",
+     "date": "",
+     "title": "EXPOSE ʻBurn out!!!ʼ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/go-go-maniac",
+     "date": "2019-03-16",
+     "title": "GO! GO! MANIAC‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/goka-gokai-phantom-thief",
+     "date": "",
+     "title": "Goka! Gokai!? Phantom Thief!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/happy-girl",
+     "date": "2023-06-28",
+     "title": "Happy Girl‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/happy-happier-happiest",
+     "date": "2023-06-28",
+     "title": "Happy! Happier! Happiest!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/listen-to-smile",
+     "date": "2025-09-24",
+     "title": "Listen to Smile!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/nico-x-nico-hyper-smile-power",
+     "date": "",
+     "title": "Nico x Nico = Hyper Smile Power!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/shiny-days",
+     "date": "2021-11-10",
+     "title": "SHINY DAYS‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/tomorrow",
+     "date": "2023-09-06",
+     "title": "TOMORROW‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/bang-dream-10-th-anniversary-live-in-the-name-of-bang-dream",
+     "date": "2026-02-28",
+     "title": "BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-special-live-girls-band-party-2020-2022",
+     "date": "2022-11-12",
+     "title": "BanG Dream! Special☆LIVE Girls Band Party! 2020→2022‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/kaisai-enki-bang-dream-special-live-girls-band-party-2020-2021",
+     "date": "2021-06-05",
+     "title": "【開催延期】BanG Dream! Special☆LIVE Girls Band Party! 2020→2021‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/haro-happi-warudo-sound-only-live-u-erukamu-to-our-music",
+     "date": "2021-05-15",
+     "title": "ハロー、ハッピーワールド! Sound Only Live「うぇるかむ to OUR MUSIC♪」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/kaisai-enki-bang-dream-special-live-girls-band-party-2020",
+     "date": "2020-05-03",
+     "title": "【開催延期】BanG Dream! Special☆LIVE Girls Band Party! 2020‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/gekijo-ban-bang-dream-film-live-butai-aisatsu-tsua",
+     "date": "2019-09-14",
+     "title": "劇場版「BanG Dream! FILM LIVE」舞台挨拶ツアー‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/raise-a-suilen-tandoku-raibu-heaven-and-earth",
+     "date": "2019-07-13",
+     "title": "RAISE A SUILEN 単独ライブ「Heaven and Earth」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/tokyo-mx-presents-bang-dream-7-th-live",
+     "date": "2019-02-21",
+     "title": "TOKYO MX presents「BanG Dream! 7th☆LIVE」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-6-th-live",
+     "date": "2018-12-07",
+     "title": "BanG Dream! 6th☆LIVE‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/garuparaibu-and-garupati-in-tokyo",
+     "date": "2018-01-13",
+     "title": "ガルパライブ&ガルパーティ!in東京‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/ac49d467-7291-5bee-87a6-40bf699b061c",
+     "date": "2026-12-09",
+     "title": "Hello, Happy World! 迷你专辑「MERRY GO SMILE!」Apple Music・Spotify预购(Pre-add / Pre-save)活动启动‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/d825a21c-6025-5cf3-b7d1-d62cd438c6af",
+     "date": "2025-12-18",
+     "title": "OSTER project提供歌曲,Hello, Happy World!「スマイリーキャロル」数字发行!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/76889ccb-4c9e-5ef4-b3c4-80183b14ce19",
+     "date": "2025-09-10",
+     "title": "Hello, Happy World! 迷你Album「いっつあ!すまいるわーるど!!」的Apple Music・Spotify事前预订(Pre-add / Pre-save)活动开始‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/56a5d692-eb8a-5597-8eac-f72d59445bb4",
+     "date": "2025-08-09",
+     "title": "电视动画「Cardfight!! Vanguard Divinez Deluxe Finals」ED主题曲 Hello, Happy World!「Sta~ring ☆Self☆(TV Size)」数字版发布!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/0ca6a7e2-44d4-5847-87af-f1e64b556e88",
+     "date": "2024-05-20",
+     "title": "Hello, Happy World!「サンバロハッピ～!」的数字版发行决定了!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/681f0dd2-e73e-5c7b-8e6e-199bbe6f3b6f",
+     "date": "2026-12-16",
+     "title": "ハロー、ハッピーワールド! ミニAlbum「MERRY GO SMILE!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/8ffa791a-4806-5e03-be30-285b2bb39fa0",
+     "date": "2025-09-24",
+     "title": "ハロー、ハッピーワールド! ミニAlbum「いっつあ!すまいるわーるど!!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/c9a2804c-aec6-5821-874b-50234186c203",
+     "date": "2024-06-19",
+     "title": "ハロー、ハッピーワールド! ミニAlbum「どうしたってカーニバル!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/770660f0-c3cc-5c98-a1cf-37e4390a5210",
+     "date": "2023-06-28",
+     "title": "ハロー、ハッピーワールド! 2nd Album「SMILE ON PARADE」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/a509b7fe-5544-574e-97ca-cd8919edc3af",
+     "date": "2021-07-14",
+     "title": "ハロー、ハッピーワールド! 1st Album「にこにこねくと!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/b4f0c814-c3b6-5eb2-95bb-0db7515b5440",
+     "date": "2020-11-25",
+     "title": "ハロー、ハッピーワールド! 7th Single「うぃーきゃん☆フレフレっ!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/ce5e8ec8-8395-5b01-9534-e10218fea5f9",
+     "date": "2020-03-18",
+     "title": "ハロー、ハッピーワールド! 6th Single「にこ×にこ=ハイパースマイルパワー!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/1893c5b2-7b6a-5f99-9bd0-73dc5d3bf14d",
+     "date": "2019-08-21",
+     "title": "ハロー、ハッピーワールド! 5th Single「えがお・シング・あ・ソング」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/d8a20546-8861-5d66-bd2c-d0a7da39d81f",
+     "date": "2019-02-20",
+     "title": "ハロー、ハッピーワールド! 4th Single「ハイファイブ∞あどべんちゃっ」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/ee112c99-990e-542b-bd26-f0d9b426520c",
+     "date": "2018-12-05",
+     "title": "ハロー、ハッピーワールド! 3rd Single「キミがいなくちゃっ!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [],
+   "tiles": []
+  }
+ },
+ "ikka-dumb-rock": {
+  "成员": {
+   "rows": [],
+   "tiles": []
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/keep-on-riddim",
+     "date": "2026-09-30",
+     "title": "Keep on Riddim‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/keep-on-riddim-instrumental",
+     "date": "2026-09-30",
+     "title": "Keep on Riddim -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/airaiku-yuaraiku",
+     "date": "2027-02-24",
+     "title": "アイライク・ユアライク‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/airaiku-yuaraiku-instrumental",
+     "date": "2027-02-24",
+     "title": "アイライク・ユアライク -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/pisufuru-pishizu",
+     "date": "2026-09-30",
+     "title": "ピースフル・ピーシーズ!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/pisufuru-pishizu-instrumental",
+     "date": "2026-09-30",
+     "title": "ピースフル・ピーシーズ! -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/homi-taitsu",
+     "date": "",
+     "title": "ホーミー・タイッ!!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/raido-on-puraido",
+     "date": "2027-02-24",
+     "title": "ライド・オン・プライド!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/raido-on-puraido-instrumental",
+     "date": "2027-02-24",
+     "title": "ライド・オン・プライド! -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/ikka-dumb-rock-tandoku-raibu",
+     "date": "2027-05-08",
+     "title": "一家Dumb Rock! 単独ライブ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/lisani-tokyo-2027",
+     "date": "2027-02-20",
+     "title": "LISANI!TOKYO 2027‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/millsage-ikka-dumb-rock-special-live",
+     "date": "2027-01-11",
+     "title": "millsage×一家Dumb Rock! SPECIAL LIVE‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/ikka-dumb-rock-1-st-gig-pisu-and-guruvu",
+     "date": "2026-12-12",
+     "title": "一家Dumb Rock! 1st GIG「ピース&グルーヴ」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/mygo-9-th-live-tsunagime-no-muko-ni",
+     "date": "2026-07-18",
+     "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/mygo-ave-mujica-tsumanraibu-moment-memory",
+     "date": "2026-03-01",
+     "title": "MyGO!!!!!×Ave Mujica ツーマンライブ「\"moment / memory\"」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/machi-asobi-vol-31",
+     "date": "2026-10-18",
+     "title": "マチ★アソビ vol.31‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/machi-asobi-vol-31-2026-10-17",
+     "date": "2026-10-17",
+     "title": "マチ★アソビ vol.31‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/schedule%3A55b43595-31b0-5137-9c25-264d960df17e",
+     "date": "2026-10-09",
+     "title": "millsage×一家Dumb Rock! SPECIAL LIVE‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/schedule%3A7c24aa04-cc41-52b5-bdd3-d8467750d66a",
+     "date": "2026-09-30",
+     "title": "一家Dumb Rock! 1st GIG「ピース&グルーヴ」 最速先行抽選(受付終了)‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/56431505-5600-54e2-8aaf-13092c1d364e",
+     "date": "2026-11-20",
+     "title": "一个Dumb Rock! 单独演唱会 确定举办!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/f5e244ed-e85e-582f-a08f-178683d9c120",
+     "date": "2026-11-11",
+     "title": "Ikka Dumb Rock!「サムライハート(Some Like It Hot!!)(Cover)」数字发行！‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/066b59c1-a0d8-5d65-bd6d-a66fa53397d0",
+     "date": "2026-10-26",
+     "title": "一家Dumb Rock!「アイライク・ユアライク」数字发行！‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/2db61c1b-427f-5540-ab95-1a748f944623",
+     "date": "2026-09-25",
+     "title": "一家Dumb Rock! 1st Single「ピースフル・ピーシーズ!」的Apple Music・Spotify事前预约(Pre-add / Pre-save)活动启动‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/e6f794f4-3494-584f-a727-b66fa1cf6fa9",
+     "date": "2026-09-21",
+     "title": "一家Dumb Rock!「微笑みの爆弾(Cover)」数字版发行!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/d631c80a-4f9a-53a3-9af4-2875f34a2718",
+     "date": "2027-02-24",
+     "title": "一家Dumb Rock! 2nd Single「アイライク・ユアライク」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/aa2f3612-5345-58e4-81d6-3d41f7d5b4eb",
+     "date": "2026-09-30",
+     "title": "一家Dumb Rock! 1st Single「ピースフル・ピーシーズ!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [
+    {
+     "href": "/zh-Hans/setlist/db458f6b-987e-5383-bc0a-127f64ada53e",
+     "date": "2026-07-19",
+     "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」 (MyGO!!!!!)‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  }
+ },
+ "millsage": {
+  "成员": {
+   "rows": [],
+   "tiles": []
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/odd-dice",
+     "date": "2027-02-17",
+     "title": "Odd Dice‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/kaneshon-no-saku-hi-ni",
+     "date": "2026-09-30",
+     "title": "カーネーションの咲く日に‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/kaneshon-no-saku-hi-ni-instrumental",
+     "date": "2026-09-30",
+     "title": "カーネーションの咲く日に -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/byakuya-so-kyoku",
+     "date": "2027-02-17",
+     "title": "白夜奏曲‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/kishi-kaisen",
+     "date": "",
+     "title": "起死開戦‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/narasu",
+     "date": "2026-09-30",
+     "title": "鳴らす‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/narasu-instrumental",
+     "date": "2026-09-30",
+     "title": "鳴らす -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/millsage-live-002",
+     "date": "2027-05-13",
+     "title": "millsage LIVE 002‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/lisani-tokyo-2027",
+     "date": "2027-02-20",
+     "title": "LISANI!TOKYO 2027‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/millsage-ikka-dumb-rock-special-live",
+     "date": "2027-01-11",
+     "title": "millsage×一家Dumb Rock! SPECIAL LIVE‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/millsage-live-001-goku-yoru",
+     "date": "2026-12-25",
+     "title": "millsage LIVE 001「極夜」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/mygo-9-th-live-tsunagime-no-muko-ni",
+     "date": "2026-07-18",
+     "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/mygo-ave-mujica-tsumanraibu-moment-memory",
+     "date": "2026-03-01",
+     "title": "MyGO!!!!!×Ave Mujica ツーマンライブ「\"moment / memory\"」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/schedule%3A55b43595-31b0-5137-9c25-264d960df17e",
+     "date": "2026-10-09",
+     "title": "millsage×一家Dumb Rock! SPECIAL LIVE‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/schedule%3Afad84e90-4516-54e7-9790-3158854d9030",
+     "date": "2026-09-30",
+     "title": "millsage LIVE 001「極夜」 最速先行抽選(受付終了)‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/schedule%3Af4d5b1a0-b2af-5858-acef-6d4ca2132bf6",
+     "date": "2026-04-29",
+     "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」 プレイガイド二次先行‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/schedule%3A9d319a74-859c-5f40-a8e5-19221051ca20",
+     "date": "2026-02-26",
+     "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」 プレイガイド先行(受付終了)‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/14634d73-ee1a-5802-91b9-313ba82d370b",
+     "date": "2026-12-04",
+     "title": "millsage「ドラマツルギー(Cover)」数字发行!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/05bbf2e6-0f81-5d51-841f-797e36b75b67",
+     "date": "2026-11-29",
+     "title": "millsage「反照は背理」数字发行‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/d7fadeab-3c12-5fee-95d7-b879aa39a396",
+     "date": "2026-11-20",
+     "title": "millsage LIVE 002 确定举办‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/dcd5a8f7-c387-5b4a-b8aa-a9876da3bfab",
+     "date": "2026-10-17",
+     "title": "millsage「Odd Dice」数字发行‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/7afc1e3b-300e-54dd-b601-8632beefce4d",
+     "date": "2026-10-09",
+     "title": "millsage×一家Dumb Rock! SPECIAL LIVE 开幕决定!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/f2afe299-d3e4-50d2-9e84-e89937803b87",
+     "date": "2027-02-17",
+     "title": "millsage 2nd Single「白夜奏曲」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/7de02095-fe5b-5489-ab8c-f5e47cea2e72",
+     "date": "2026-09-30",
+     "title": "millsage 1st Single「鳴らす」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [
+    {
+     "href": "/zh-Hans/setlist/c1b66c47-ec3c-594e-921e-6f6351e44d08",
+     "date": "2026-07-18",
+     "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」 DAY1‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/02b9d92b-aa8c-57e6-9f23-cbb14a158d84",
+     "date": "2026-03-01",
+     "title": "MyGO!!!!!×Ave Mujica ツーマンライブ「\"moment / memory\"」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  }
+ },
+ "morfonica": {
+  "成员": {
+   "rows": [],
+   "tiles": [
+    {
+     "href": "/zh-Hans/character/character%3Akurata-mashiro",
+     "name": "倉田 ましろ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Vo. · 02.19"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Akirigaya-toko",
+     "name": "桐ヶ谷 透子‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 12.16"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ahiromachi-nanami",
+     "name": "広町 七深‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Ba. · 06.16"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Afutaba-tsukushi",
+     "name": "二葉 つくし‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Dr. · 09.15"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ayashio-rui",
+     "name": "八潮 瑠唯‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Vn. · 11.19"
+    }
+   ]
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/alive",
+     "date": "2023-09-06",
+     "title": "ALIVE‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/angel-s-ladder",
+     "date": "2025-03-12",
+     "title": "Angel's Ladder‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/bloom-bloom",
+     "date": "",
+     "title": "Bloom Bloom‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/colorful-box",
+     "date": "2022-12-14",
+     "title": "COLORFUL BOX‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/cqcq",
+     "date": "2021-11-10",
+     "title": "CQCQ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/chikai-no-wingbeat",
+     "date": "",
+     "title": "Chikai no Wingbeat‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/color-of-us",
+     "date": "2025-08-27",
+     "title": "Color of Us‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/color-of-us-instrumental",
+     "date": "2025-08-27",
+     "title": "Color of Us -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/colorful-liberty",
+     "date": "",
+     "title": "Colorful Liberty‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/daylight-morfonica",
+     "date": "",
+     "title": "Daylight‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/morfonica-live-eleganza",
+     "date": "2027-01-09",
+     "title": "Morfonica LIVE「eleganza」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/morfonica-live-movement",
+     "date": "2026-09-22",
+     "title": "Morfonica LIVE「Movement」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/kimchikura-fes-26",
+     "date": "2026-08-08",
+     "title": "KIMCHIKURA Fes '26‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-10-th-anniversary-live-in-the-name-of-bang-dream",
+     "date": "2026-02-28",
+     "title": "BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/morfonica-5-th-anniversary-live-maestoso",
+     "date": "2025-12-30",
+     "title": "Morfonica 5th Anniversary LIVE「Maestoso」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/morfonica-live-rubato",
+     "date": "2025-04-19",
+     "title": "Morfonica LIVE「Rubato」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/morfonica-concept-live-ff",
+     "date": "2024-10-12",
+     "title": "Morfonica Concept LIVE「ff」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/morfonica-concept-live-forte",
+     "date": "2024-04-14",
+     "title": "Morfonica Concept LIVE「forte」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/vaisushuvarutsu-15-shunen-kinen-raibu",
+     "date": "2023-11-02",
+     "title": "ヴァイスシュヴァルツ15周年記念ライブ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/animelo-summer-live-2023-axel",
+     "date": "2023-08-25",
+     "title": "Animelo Summer Live 2023 -AXEL‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/0d59ec4f-5d7a-52b9-ae09-a46fbcc8c7ef",
+     "date": "2026-10-29",
+     "title": "Morfonica「LaVI-Bavellabion(Cover)」的数字发行已决定!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/7a7ebe32-31a3-59e2-b5ac-91e46899426f",
+     "date": "2026-09-22",
+     "title": "Morfonica LIVE「Movement」的歌单播放列表已公开!同时正在开展壁纸赠送活动!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/f8e781d0-f13b-5541-9b18-24059373fe60",
+     "date": "2026-04-15",
+     "title": "Morfonica 第9单曲「Resonant Strings」Apple Music・Spotify事前预约(Pre-add / Pre-save)活动开启‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/01c4086a-59a0-5727-a6c2-10daa7b6852d",
+     "date": "2026-03-14",
+     "title": "Morfonica「Resonant Strings」的数字发行已决定！‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/7ae855f0-4ed0-5410-a610-90350c24877f",
+     "date": "2026-02-12",
+     "title": "Morfonica 9th Single「Resonant Strings」发行纪念「Morfonica的校外学习 Vol.4」举办决定!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/74019f29-e51f-5059-aaf0-e91efe11853e",
+     "date": "2027-03-03",
+     "title": "Morfonica 10th Single「reflection 'I'」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/93fbbe5a-aaf9-54cf-b365-630a33cadbaa",
+     "date": "2026-04-22",
+     "title": "Morfonica 9th Single「Resonant Strings」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/c4b43318-d792-5e0a-a92e-54fcf2b18c0f",
+     "date": "2025-08-27",
+     "title": "Morfonica 8th Single「Feathered Dreams」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/271530e0-2323-5445-94e7-e632d7c53633",
+     "date": "2025-03-12",
+     "title": "Morfonica 2nd Album「Polyphony」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/3ca0dfeb-6448-5cd3-844f-0afaa0aff46f",
+     "date": "2024-10-09",
+     "title": "Morfonica 7th Single「Tempest/Wreath of Brave」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/2e2ddae7-2bab-5a10-8332-f787ebc88e73",
+     "date": "2024-05-01",
+     "title": "Morfonica 6th Single「両翼のBrilliance」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/b327db8b-9951-5684-9433-99ca01e62f18",
+     "date": "2023-12-06",
+     "title": "Morfonica ミニAlbum「forte」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/6887d77f-b610-5174-b373-2407338b8fc8",
+     "date": "2023-03-15",
+     "title": "Morfonica 1st Album「QUINTET」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/ade74e41-faa1-5cba-8c4a-1e1460c330bd",
+     "date": "2022-09-14",
+     "title": "Morfonica 5th Single「寄る辺のSunny, Sunny」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/56778e88-59e6-5285-86f8-69302a59b82f",
+     "date": "2022-03-30",
+     "title": "Morfonica 4th Single「fly with the night」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [
+    {
+     "href": "/zh-Hans/setlist/76bc23e1-d432-5b6b-93a6-555677b6ea9f",
+     "date": "2025-12-30",
+     "title": "Morfonica 5th Anniversary LIVE「Maestoso」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/8b50c3d2-6392-5091-82e8-92b0134874cf",
+     "date": "2025-04-19",
+     "title": "Morfonica LIVE「Rubato」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/b7c062a5-f8ae-5522-b35e-e47769a11c5a",
+     "date": "2024-10-12",
+     "title": "Morfonica Concept LIVE「ff」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/2409cbce-5383-58e8-98ed-5566958fd1f3",
+     "date": "2024-04-14",
+     "title": "Morfonica Concept LIVE「forte」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/863faba6-964d-5b34-93b2-a71f453bae5f",
+     "date": "2023-10-05",
+     "title": "Morfonica ZEPP TOUR 2023「forte」 東京公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/e2a50392-48a2-5d58-b9cc-c31898da2b62",
+     "date": "2023-09-06",
+     "title": "Morfonica ZEPP TOUR 2023「forte」 名古屋公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/e5e09848-80e4-5d1b-afba-912f09a5d76f",
+     "date": "2023-07-20",
+     "title": "Morfonica ZEPP TOUR 2023「forte」 大阪公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/519b09dd-be96-58dd-ae0e-6ad62d6ac96b",
+     "date": "2022-09-23",
+     "title": "BanG Dream! 10th☆LIVE DAY2 : Morfonica「Reverberation」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/6c1460b3-9da3-5176-830c-9467682b8d24",
+     "date": "2022-06-18",
+     "title": "RAISE A SUILEN×Morfonica「Mythology Chapter 2」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/8455f633-3a93-5c78-82a4-d00cc8cfb92e",
+     "date": "2022-04-24",
+     "title": "Morfonica Concept LIVE「Resonance」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  }
+ },
+ "mygo": {
+  "成员": {
+   "rows": [],
+   "tiles": [
+    {
+     "href": "/zh-Hans/character/character%3Atakamatsu-tomori",
+     "name": "高松 燈‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Vo. · 11.22"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Achihaya-anon",
+     "name": "千早 愛音‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 09.08"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Akaname-rana",
+     "name": "要 楽奈‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 02.22"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Anagasaki-soyo",
+     "name": "長崎 そよ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Ba. · 05.27"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ashiina-taki",
+     "name": "椎名 立希‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Dr. · 08.09"
+    }
+   ]
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/1-st-live-boku-tachi-wa-koko-de-sakebu-afuta-toku",
+     "date": "2022-11-09",
+     "title": "1st LIVE「僕たちはここで叫ぶ」アフタートーク‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/2-nd-live-sonomama-o-dakishime-te-afuta-toku",
+     "date": "2022-11-09",
+     "title": "2nd LIVE「そのままを抱きしめて」アフタートーク‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/henceforth",
+     "date": "",
+     "title": "Henceforth‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/mayoi-uta",
+     "date": "",
+     "title": "Mayoi Uta‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/swim",
+     "date": "2024-07-10",
+     "title": "swim‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/dare-ka-no-shinzo-ni-nare-ta-nara",
+     "date": "2025-10-15",
+     "title": "だれかの心臓になれたなら‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/egakumirai",
+     "date": "2025-12-03",
+     "title": "エガクミライ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/egakumirai-instrumental",
+     "date": "2025-12-03",
+     "title": "エガクミライ -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/shiruetto-dansu",
+     "date": "",
+     "title": "シルエットダンス‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/merodikkurodomubi",
+     "date": "",
+     "title": "メロディックロードムービー‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/mygo-10-th-live-boku-tachi-no-ima-o-koe-te",
+     "date": "2027-04-29",
+     "title": "MyGO!!!!! 10th LIVE「僕たちのいまを越えて」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/anisama-fukuoka-2027",
+     "date": "2027-03-13",
+     "title": "ANISAMA FUKUOKA 2027‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/mygo-9-th-live-tsunagime-no-muko-ni-honkon-kae-so-hen",
+     "date": "2027-01-03",
+     "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」- 香港還想編 -‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/wonderlivet-2026",
+     "date": "2026-11-21",
+     "title": "WONDERLIVET 2026‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/mygo-9-th-live-tsunagime-no-muko-ni-kobe-sai-kei-hen",
+     "date": "2026-11-14",
+     "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」- 神戸再景編‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bushiroad-fashion-journey",
+     "date": "2026-10-25",
+     "title": "Bushiroad Fashion Journey‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/luckyfes-26",
+     "date": "2026-08-09",
+     "title": "LuckyFes'26‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/mygo-9-th-live-tsunagime-no-muko-ni",
+     "date": "2026-07-18",
+     "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/music-awards-japan-week-special-live-risuani-live-on-tokyo-anime-music-highlights",
+     "date": "2026-06-09",
+     "title": "MUSIC AWARDS JAPAN WEEK SPECIAL LIVE リスアニ!LIVE on TOKYO ANIME MUSIC HIGHLIGHTS‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-special-live-in-taipei-day-1-mygo-ave-mujica-moment-memory",
+     "date": "2026-04-11",
+     "title": "BanG Dream! Special LIVE in TAIPEI DAY1 : MyGO!!!!!×Ave Mujica「\"moment / memory\"」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/c1df29ff-e855-569b-b959-cbe319db0059",
+     "date": "2026-12-08",
+     "title": "MyGO!!!!!「叶有灯」数码发行‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/bc4c0c34-48e2-5b4b-9a2e-d25e9c54bc39",
+     "date": "2026-11-20",
+     "title": "纪念 MyGO!!!!! 10th LIVE：MyGO!!!!! 现场演出视频全部免费公开「赞颂此刻」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/0cc92f35-c47d-551f-9ff9-c18df215bc89",
+     "date": "2026-11-15",
+     "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」- 神户再景编 - 的歌单播放列表已公开!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/dddf0c4c-a1c6-56ae-aa99-7808a5b2bdda",
+     "date": "2026-11-15",
+     "title": "MyGO!!!!! 10th LIVE「僕たちのいまを越えて」举办决定‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/38b4ca72-6440-5eee-9132-6764f650c93a",
+     "date": "2026-11-04",
+     "title": "MyGO!!!!! 第9单曲「世点彩」Apple Music・Spotify事前预约(Pre-add / Pre-save)活动开启‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/8f28a5df-084f-5c6b-a692-5df1cb2a12dc",
+     "date": "2027-01-27",
+     "title": "MyGO!!!!!×Ave Mujica ツーマンライブ「\"moment / memory\"」台北追加公演 Blu-ray‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/597b5c85-b1c1-54d4-98a7-4362bb915adb",
+     "date": "2026-11-11",
+     "title": "MyGO!!!!! 9th Single「世点彩」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/fb0f1aca-eecf-5827-944d-229a099f42eb",
+     "date": "2026-09-30",
+     "title": "MyGO!!!!!×Ave Mujica ツーマンライブ「\"moment / memory\"」Blu-ray‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/02d81dbb-20e0-5117-84f4-e7aa34dc57e4",
+     "date": "2026-07-15",
+     "title": "MyGO!!!!! 3rd Album「致並跡」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/d1646417-be1d-5c9a-b2cc-970c09ab8ab4",
+     "date": "2026-05-27",
+     "title": "MyGO!!!!!×Ave Mujica 合同ライブ「わかれ道の、その先へ」上海追加公演 Blu-ray‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/4ccbc2d9-4ed9-5e55-b2e2-f359154f96fd",
+     "date": "2026-04-08",
+     "title": "MyGO!!!!!「迷跡波」【カラーヴァイナル仕様/完全生産限定盤/アナログ盤】‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/125a006f-e3d4-570a-ad7b-365b67aa1952",
+     "date": "2026-03-11",
+     "title": "MyGO!!!!!「跡暖空」【完全生産限定盤/アナログ盤】‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/ab2a4089-23f5-515b-83de-4268c8e2c313",
+     "date": "2025-12-03",
+     "title": "MyGO!!!!! 8th Single「静降想」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/b37ee350-87dc-583c-8dd1-b5b8583f4a97",
+     "date": "2025-11-12",
+     "title": "MyGO!!!!!×Ave Mujica 合同ライブ「わかれ道の、その先へ」Blu-ray‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/915d2109-a70e-5990-9c8c-4078d1391c3c",
+     "date": "2025-11-05",
+     "title": "劇場版「BanG Dream! It's MyGO!!!!! 前編 : 春の陽だまり、迷い猫」Blu-ray‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [
+    {
+     "href": "/zh-Hans/setlist/f3aeaff9-932d-5ed8-9bcc-3dfc66c7366a",
+     "date": "2025-12-06",
+     "title": "MyGO!!!!! 8th LIVE「想いのかたちが積もるとき」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/533eacc8-6f20-507b-a7fb-38cc10fe1145",
+     "date": "2025-08-07",
+     "title": "MyGO!!!!! ZEPP TOUR 2025「心のはしを辿って」北海道公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/1fad7553-c896-5333-a896-3f1ef93f6beb",
+     "date": "2025-07-30",
+     "title": "MyGO!!!!! ZEPP TOUR 2025「心のはしを辿って」愛知公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/86f1d3cf-95f0-51b8-a0c9-6872244e64e4",
+     "date": "2025-07-12",
+     "title": "MyGO!!!!! ZEPP TOUR 2025「心のはしを辿って」大阪公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/5c7a0b01-9db5-599d-bd79-0d5abf26d3d3",
+     "date": "2025-07-01",
+     "title": "MyGO!!!!! ZEPP TOUR 2025「心のはしを辿って」東京公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/ff5d77f4-f2bd-58c1-b1eb-8625808e4d35",
+     "date": "2025-01-12",
+     "title": "MyGO!!!!!×トゲナシトゲアリ「Avoid Note」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/0bb4bab5-cdfe-5f05-8c44-181ed8dcc2ff",
+     "date": "2024-09-21",
+     "title": "MyGO!!!!! 6th LIVE「見つけた景色、たずさえて」上海追加公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/b2ce717b-c046-51e2-accd-744ebf81e649",
+     "date": "2024-07-28",
+     "title": "MyGO!!!!! 6th LIVE「見つけた景色、たずさえて」 DAY2‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/586238c7-9128-5c1f-b0c3-94265c316531",
+     "date": "2024-07-27",
+     "title": "MyGO!!!!! 6th LIVE「見つけた景色、たずさえて」 DAY1‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/cfe2c535-1144-51c1-803e-6bda1f7276ed",
+     "date": "2024-04-29",
+     "title": "Poppin'Party×MyGO!!!!! 合同ライブ「Divide/Unite」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  }
+ },
+ "pastel-palettes": {
+  "成员": {
+   "rows": [],
+   "tiles": [
+    {
+     "href": "/zh-Hans/character/character%3Amaruyama-aya",
+     "name": "丸山 彩‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Vo. · 12.27"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ahikawa-hina",
+     "name": "氷川 日菜‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 03.20"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ashirasagi-chisato",
+     "name": "白鷺 千聖‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Ba. · 04.06"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ayamato-maya",
+     "name": "大和 麻弥‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Dr. · 11.03"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Awakamiya-eve",
+     "name": "若宮 イヴ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Key. · 06.27"
+    }
+   ]
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/baby-sweet-berry-love",
+     "date": "2020-05-27",
+     "title": "Baby Sweet Berry Love‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/brand-new-pastel-road",
+     "date": "2023-05-31",
+     "title": "Brand new Pastel Road!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/come-to-see-you",
+     "date": "2027-01-13",
+     "title": "Come to see YOU!!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/dance-o-ja-majo",
+     "date": "2023-05-31",
+     "title": "DANCE! おジャ魔女‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/discotheque",
+     "date": "2023-05-31",
+     "title": "DISCOTHEQUE‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/fantastic-future",
+     "date": "2019-12-18",
+     "title": "Fantastic future‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/make-it",
+     "date": "2023-09-06",
+     "title": "Make it!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/mou-ichido-luminous",
+     "date": "",
+     "title": "Mou Ichido Luminous‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/power-of-love",
+     "date": "2021-05-19",
+     "title": "Power of LOVE!!!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/q-and-a-risaitaru",
+     "date": "2020-05-27",
+     "title": "Q&A リサイタル!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/bang-dream-10-th-anniversary-live-in-the-name-of-bang-dream",
+     "date": "2026-02-28",
+     "title": "BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/pastel-palettes-special-event-together",
+     "date": "2025-02-24",
+     "title": "Pastel*Palettes Special Event「Together!!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-special-live-girls-band-party-2020-2022",
+     "date": "2022-11-12",
+     "title": "BanG Dream! Special☆LIVE Girls Band Party! 2020→2022‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/pastel-palettes-special-live-title-dream",
+     "date": "2021-07-08",
+     "title": "Pastel*Palettes Special Live 「TITLE DREAM」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/kaisai-enki-bang-dream-special-live-girls-band-party-2020-2021",
+     "date": "2021-06-05",
+     "title": "【開催延期】BanG Dream! Special☆LIVE Girls Band Party! 2020→2021‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/pastel-palettes-sound-only-live-flowerful",
+     "date": "2021-02-27",
+     "title": "Pastel*Palettes Sound Only Live「Flowerful*」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-8-th-live-natsu-no-yagai-3-days",
+     "date": "2020-08-23",
+     "title": "BanG Dream! 8th☆LIVE 夏の野外3DAYS‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/kaisai-enki-bang-dream-special-live-girls-band-party-2020",
+     "date": "2020-05-03",
+     "title": "【開催延期】BanG Dream! Special☆LIVE Girls Band Party! 2020‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/pastel-palettes-tokubetsu-koen-mamma-ru-oyama-ni-irodori-supesharu",
+     "date": "2020-01-27",
+     "title": "Pastel*Palettes特別公演 ~まんまるお山に彩りスペシャル☆~‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/gekijo-ban-bang-dream-film-live-butai-aisatsu-tsua",
+     "date": "2019-09-14",
+     "title": "劇場版「BanG Dream! FILM LIVE」舞台挨拶ツアー‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/b76bc939-8f65-5e7e-bceb-b9b2d97896b1",
+     "date": "2025-11-13",
+     "title": "Pastel*Palettes×美乐蒂「♡桃色片想い♡」数字发行决定!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/b0d11bac-895a-571c-94ea-8feaf3b9ce33",
+     "date": "2025-08-23",
+     "title": "电视动画「カードファイト!! ヴァンガード Divinez デラックス決勝編」ED主题曲 Pastel*Palettes「スキ×すき×カラフリィ(TV Size)」数字版发行!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/c444022c-0004-5b71-8700-09048d9b5764",
+     "date": "2025-08-05",
+     "title": "Pastel*Palettes迷你专辑「与你 Stage by Stage」Apple Music・Spotify预订(Pre-add / Pre-save)活动‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/7aa466cd-3247-5d53-93cd-7be33e355784",
+     "date": "2024-05-10",
+     "title": "Pastel*Palettes座谈&迷你现场演唱会活动举办确定!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/6f5e2033-7f91-54e4-b47f-4ef843ab5180",
+     "date": "2024-05-07",
+     "title": "Pastel*Palettes「トリドリ*パレット」的数字版发行已确定！‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/80f99695-188b-5bab-9e2a-d4536cbf4d3c",
+     "date": "2027-01-13",
+     "title": "Pastel*Palettes ミニAlbum「Pastel Aura」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/b16bf4cf-299d-5388-89fa-78c7b8c3dc43",
+     "date": "2025-08-13",
+     "title": "Pastel*Palettes ミニAlbum「きみと Stage by Stage」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/7936bc89-817a-577a-a201-e4049d9c3776",
+     "date": "2024-05-29",
+     "title": "Pastel*Palettes ミニAlbum「いろとりどり」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/29256843-2bf9-50dc-9381-4cc353108a32",
+     "date": "2023-05-31",
+     "title": "Pastel*Palettes 2nd Album「Pastel à la mode」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/85a78c7f-2acb-5fa1-916a-eea5ef6c941e",
+     "date": "2022-08-03",
+     "title": "Pastel*Palettes Special Live 「TITLE DREAM」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/583207d8-8ba1-51ed-b8d6-bb7f537af833",
+     "date": "2021-05-19",
+     "title": "Pastel*Palettes 1st Album「TITLE IDOL」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/361ca5b8-87c8-5188-b52a-5436ef4067cb",
+     "date": "2020-09-30",
+     "title": "Pastel*Palettes 7th Single「ゆめゆめグラデーション」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/96d235f4-5284-5008-9af0-8710537599d7",
+     "date": "2020-03-04",
+     "title": "Pastel*Palettes 6th Single「ワクワクmeetsトリップ」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/9f5db33e-181c-5443-8d15-c7d8515d125b",
+     "date": "2019-09-18",
+     "title": "Pastel*Palettes 5th Single「きゅ~まい*flower」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/9906a95a-8a82-5bf8-8a27-a4da10a25309",
+     "date": "2019-02-20",
+     "title": "Pastel*Palettes 4th Single「天下トーイツA to Z☆」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [
+    {
+     "href": "/zh-Hans/setlist/a96b6379-32ab-5261-a39c-d79add82e2e1",
+     "date": "2025-02-24",
+     "title": "Pastel*Palettes Special Event「Together!!」1部‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/effb1fd9-f404-56af-82b6-1f80e42c6ff0",
+     "date": "2025-02-24",
+     "title": "Pastel*Palettes Special Event「Together!!」2部‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/3f338e0b-165b-5187-97c5-f44a213e6dc8",
+     "date": "2021-07-08",
+     "title": "Pastel*Palettes Special Live 「TITLE DREAM」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/5b01dc89-da15-59fd-adf3-434ae7c63304",
+     "date": "2020-08-23",
+     "title": "BanG Dream! 8th☆LIVE 夏の野外3DAYS DAY3:「Special Live ~Summerly Tone♪~」Pastel*Palettes PART‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  }
+ },
+ "poppin-party": {
+  "成员": {
+   "rows": [],
+   "tiles": [
+    {
+     "href": "/zh-Hans/character/character%3Atoyama-kasumi",
+     "name": "戸山 香澄‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt.&Vo. · 07.14"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ahanazono-tae",
+     "name": "花園 たえ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 12.04"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Aushigome-rimi",
+     "name": "牛込 りみ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Ba. · 03.23"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ayamabuki-saya",
+     "name": "山吹 沙綾‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Dr. · 05.19"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Aichigaya-arisa",
+     "name": "市ヶ谷 有咲‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Key. · 10.27"
+    }
+   ]
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/asutarisuku",
+     "date": "2023-09-06",
+     "title": "*~アスタリスク~‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/1000-kai-urun-da-sora",
+     "date": "2017-02-01",
+     "title": "1000回潤んだ空‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/1000-kai-urun-da-sora-instrumental",
+     "date": "2017-02-01",
+     "title": "1000回潤んだ空 -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/alc-monster",
+     "date": "2021-04-28",
+     "title": "ALC.Monster‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/alchemy",
+     "date": "",
+     "title": "Alchemy‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/amore",
+     "date": "2026-10-14",
+     "title": "Amore‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/amore-instrumental",
+     "date": "2026-10-14",
+     "title": "Amore -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/b-o-f",
+     "date": "2017-12-13",
+     "title": "B.O.F‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/b-o-f-instrumental",
+     "date": "2017-12-13",
+     "title": "B.O.F -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/b-o-f-acoustic-ver",
+     "date": "",
+     "title": "B.O.F ~Acoustic Ver.~‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/lisani-tokyo-2027",
+     "date": "2027-02-20",
+     "title": "LISANI!TOKYO 2027‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-13-th-live-day-1-poppin-party-now-roading",
+     "date": "2026-10-10",
+     "title": "BanG Dream! 13th☆LIVE DAY1 : Poppin'Party「Now Roading♪♪」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/poppin-party-roselia-godo-raibu-dreams-go-on",
+     "date": "2026-05-03",
+     "title": "Poppin'Party×Roselia 合同ライブ「DREAMS GO ON」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-special-live-in-taipei-day-2-poppin-party-roselia-dreams-go-on",
+     "date": "2026-04-12",
+     "title": "BanG Dream! Special LIVE in TAIPEI DAY2 : Poppin'Party×Roselia「DREAMS GO ON」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-10-th-anniversary-live-in-the-name-of-bang-dream",
+     "date": "2026-02-28",
+     "title": "BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/poppin-party-new-year-live-happy-bang-year",
+     "date": "2026-01-03",
+     "title": "Poppin'Party New Year LIVE「Happy BanG Year!!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/animelo-summer-live-2025-thanxx",
+     "date": "2025-08-29",
+     "title": "Animelo Summer Live 2025 \"ThanXX!\"‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/poppin-party-global-live-2025-shiny-high-five",
+     "date": "2025-08-23",
+     "title": "Poppin'Party Global LIVE 2025「Shiny High-Five!!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/poppin-party-10-th-anniversary-live-hoshinokodou",
+     "date": "2025-05-26",
+     "title": "Poppin'Party 10th Anniversary LIVE「ホシノコドウ」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/animax-musix-2024-fall",
+     "date": "2024-11-23",
+     "title": "ANIMAX MUSIX 2024 FALL‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/45906426-715d-5f28-8e5e-d442953a8f9f",
+     "date": "2026-10-10",
+     "title": "BanG Dream! 13th☆LIVE DAY1 : Poppin'Party「Now Roading♪♪」歌单播放列表已发布!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/7570303b-b1fa-5ac4-a7fa-3c826842ed90",
+     "date": "2026-10-06",
+     "title": "Poppin'Party「スキップ・スランプ・スリッパ」全球同步发布开始!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/8a14ac66-5a8e-5653-871e-13144f8487cc",
+     "date": "2026-06-19",
+     "title": "BanG Dream! in R Baker 联动企划开展确定！‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/38ed8892-6361-5a73-a045-98755d7b541a",
+     "date": "2026-05-03",
+     "title": "Poppin'Party×Roselia 联合演唱会「DREAMS GO ON」的歌单播放列表现已公开!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/dba642b5-ebcd-5ba9-bf2b-0563b3321770",
+     "date": "2026-04-23",
+     "title": "Poppin'Party第22单曲「怦然心动的约会」的Apple Music・Spotify事前预订(Pre-add / Pre-save)活动举办‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/7428cf85-3349-5832-ab87-d53c08fcdb2d",
+     "date": "2026-12-09",
+     "title": "BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」Blu-ray‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/eb8ecd16-6085-5398-bbed-8d4fae202bf2",
+     "date": "2026-11-25",
+     "title": "バンドリ! ガールズバンドパーティ! カバーコレクションVol.11‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/65231eba-fdf3-579d-a1a7-6aad0701c582",
+     "date": "2026-11-18",
+     "title": "Poppin'Party × Roselia Split Single「BRAVE JEWEL / ときめきエクスペリエンス!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/cadea147-cb2e-5428-90f8-6fbe4282597c",
+     "date": "2026-10-14",
+     "title": "Poppin'Party 23rd Single「スキップ・スランプ・スリッパ」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/875a590d-0ee6-5f1f-8565-6ab0c5ab8f32",
+     "date": "2026-04-29",
+     "title": "Poppin'Party 22nd Single「どきどきデエト」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/c42f347d-3368-53aa-b24e-2d0f2e3997dc",
+     "date": "2025-12-24",
+     "title": "Poppin'Party 10th Anniversary LIVE「ホシノコドウ」Blu-ray‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/fd0b62ee-0b91-5e0d-bf14-20a3ac9776b5",
+     "date": "2025-12-24",
+     "title": "Poppin'Party 21st Single「Drive Your Heart」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/ff86bf7c-4f74-5000-ae0e-e8eb4012870a",
+     "date": "2025-10-15",
+     "title": "バンドリ! ガールズバンドパーティ! カバーコレクションVol.10‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/92531920-8b0d-53a7-9845-380934a2773b",
+     "date": "2025-05-21",
+     "title": "Poppin'Party 10th Anniversary BOX ~星々の軌跡~‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/acca3736-f3c1-5530-b3ec-30919e6b24be",
+     "date": "2025-02-26",
+     "title": "Poppin'Party 3rd Album「POPIGENIC」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [
+    {
+     "href": "/zh-Hans/setlist/f4a62171-1d7a-552e-aefe-b16473005d89",
+     "date": "2026-05-03",
+     "title": "Poppin'Party×Roselia 合同ライブ「DREAMS GO ON」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/500bb84b-e5ad-5716-b2b2-205b6a070062",
+     "date": "2026-04-12",
+     "title": "BanG Dream! Special LIVE in TAIPEI DAY2 : Poppin'Party×Roselia「DREAMS GO ON」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/42aaf37c-5280-5065-b03a-03ededbd8e54",
+     "date": "2026-01-03",
+     "title": "Poppin'Party New Year LIVE「Happy BanG Year!!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/a4d30c0e-e133-511e-8b90-252a9f0c4c4d",
+     "date": "2025-08-23",
+     "title": "Poppin'Party Global LIVE 2025「Shiny High-Five!!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/bb88dfe9-df07-5d44-bf61-d4bc25de4f42",
+     "date": "2025-05-26",
+     "title": "Poppin'Party 10th Anniversary LIVE「ホシノコドウ」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/848f1fbb-df58-5a69-b4b6-1add92639930",
+     "date": "2024-11-23",
+     "title": "ANIMAX MUSIX 2024 FALL‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/8b0582d0-1d3d-5346-b76f-6b697a449c07",
+     "date": "2024-10-14",
+     "title": "Poppin'Party LIVE 2024「Poppin'Canvas ～芸術の秋、音楽の秋!～」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/df60023b-8d3c-54fb-b58f-1b7dd30258aa",
+     "date": "2023-11-03",
+     "title": "BanG Dream! 12th☆LIVE DAY1 : Poppin'Party 「Welcome to Poppin'Land」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/ca81fe4e-daae-571f-aaaf-4f4a9589a0bd",
+     "date": "2022-09-24",
+     "title": "BanG Dream! 10th☆LIVE DAY3 : Poppin'Party「Hoppin'☆Poppin'☆Dreamin'!!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/344b34a3-bda8-52f8-a248-874b16effdbe",
+     "date": "2021-11-17",
+     "title": "香澄とたえの放課後居残りツアー 横浜公演 昼公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  }
+ },
+ "raise-a-suilen": {
+  "成员": {
+   "rows": [],
+   "tiles": [
+    {
+     "href": "/zh-Hans/character/character%3Alayer",
+     "name": "レイヤ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Vo.&Ba. · 01.13"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Alock",
+     "name": "ロック‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 07.17"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Amasking",
+     "name": "マスキング‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Dr. · 05.12"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Apareo",
+     "name": "パレオ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Key. · 03.25"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Achu2",
+     "name": "チュチュ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "DJ · 12.07"
+    }
+   ]
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/nvade-show",
+     "date": "2020-08-19",
+     "title": "!NVADE SHOW!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/fight-addict",
+     "date": "2025-11-12",
+     "title": "'FIGHT' ADDICT‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/fight-addict-instrumental",
+     "date": "2025-11-12",
+     "title": "'FIGHT' ADDICT -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/n-e-m-e-s-i-s",
+     "date": "2023-06-28",
+     "title": "-N-E-M-E-S-I-S-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/n-e-m-e-s-i-s-instrumental",
+     "date": "2023-06-28",
+     "title": "-N-E-M-E-S-I-S- -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/1-3-no-junjou-na-kanjou",
+     "date": "",
+     "title": "1/3 no Junjou na Kanjou‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/1-3-no-junjo-na-kanjo",
+     "date": "2019-12-18",
+     "title": "1/3の純情な感情‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/a-declaration-of",
+     "date": "2019-02-20",
+     "title": "A DECLARATION OF ×××‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/a-declaration-of-instrumental",
+     "date": "2019-02-20",
+     "title": "A DECLARATION OF ××× -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/apocalypse",
+     "date": "2023-11-01",
+     "title": "Apocalypse‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/mega-vegas-2027",
+     "date": "2027-03-21",
+     "title": "MEGA VEGAS 2027‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-13-th-live-day-3-raise-a-suilen-extreme-express",
+     "date": "2026-10-12",
+     "title": "BanG Dream! 13th☆LIVE DAY3 : RAISE A SUILEN「EXTREME EXPRESS」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/naganoanierafesuta-2026",
+     "date": "2026-09-20",
+     "title": "ナガノアニエラフェスタ2026‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/fest-inazuma-2026",
+     "date": "2026-09-19",
+     "title": "FEST. INAZUMA 2026‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/raise-a-suilen-live-2026-boot-ignition-honkon-koen",
+     "date": "2026-08-14",
+     "title": "RAISE A SUILEN LIVE 2026「Boot IGNITION」香港公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/luckyfes-26",
+     "date": "2026-08-09",
+     "title": "LuckyFes'26‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/beat-ax-summer-edition-2026",
+     "date": "2026-07-12",
+     "title": "BEAT AX -SUMMER EDITION 2026-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/animelo-summer-live-2026-messenger",
+     "date": "2026-07-10",
+     "title": "Animelo Summer Live 2026 -Messenger-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/raise-a-suilen-live-2026-boot-ignition-hyogo-koen",
+     "date": "2026-06-26",
+     "title": "RAISE A SUILEN LIVE 2026「Boot IGNITION」兵庫公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/raise-a-suilen-live-2026-boot-ignition-tokyo-koen",
+     "date": "2026-06-18",
+     "title": "RAISE A SUILEN LIVE 2026「Boot IGNITION」東京公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/3436d045-2b2d-5d47-9763-e97828c6697b",
+     "date": "2026-10-26",
+     "title": "RAISE A SUILEN 16th Single「I AM WHO I AM」的Apple Music・Spotify事前预约(Pre-add / Pre-save)活动开启‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/2b342d93-ce1b-5d16-9d41-d59c3a31b9e7",
+     "date": "2026-10-12",
+     "title": "BanG Dream! 13th☆LIVE DAY3 : RAISE A SUILEN「EXTREME EXPRESS」歌单播放列表公开!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/cfca27bd-37e2-545b-99e6-ce22b2b063ac",
+     "date": "2026-06-26",
+     "title": "RAISE A SUILEN LIVE 2026「Boot IGNITION」兵库公演的歌单播放列表公开!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/c5e32852-8a1e-5c67-8839-6619a29f1dbd",
+     "date": "2026-06-18",
+     "title": "RAISE A SUILEN LIVE 2026「Boot IGNITION」东京公演的歌单播放列表已公开！‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/7f782345-7bb8-556e-bbd7-f1a41828e0c3",
+     "date": "2026-06-04",
+     "title": "RAISE A SUILEN 15th Single「WHAT AN EXPLOSION」/Ave Mujica Best Album「Ave Música」发行纪念 BanG Dream!音频·视觉展览开幕‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/b5039a85-c41d-51c2-8d75-cfc9e449eb15",
+     "date": "2026-11-04",
+     "title": "RAISE A SUILEN 16th Single「I AM WHO I AM」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/8b411662-c033-5655-b12d-d3ebc32075d4",
+     "date": "2026-06-10",
+     "title": "RAISE A SUILEN 15th Single「WHAT AN EXPLOSION」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/7159535b-6d13-5e2b-8acc-c9beae9912ff",
+     "date": "2025-11-12",
+     "title": "RAISE A SUILEN 14th Single「'FIGHT' ADDICT」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/4f31a795-5371-59a1-9113-154fca7a1b0d",
+     "date": "2025-06-11",
+     "title": "RAISE A SUILEN 13th Single「HOWLING AMBITION」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/1eb8cb82-e49a-5024-a9bf-fc3acdc5c5f1",
+     "date": "2025-01-08",
+     "title": "RAISE A SUILEN 12th Single「Bad Kids All Bet」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/9ff1f9f9-5819-54ee-8051-5135b34e3eca",
+     "date": "2024-06-12",
+     "title": "RAISE A SUILEN 2nd Album「SAVAGE」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/34ed6a2a-00f5-572d-a1a1-b3d18c3645aa",
+     "date": "2023-11-01",
+     "title": "RAISE A SUILEN ミニAlbum「REVELATION」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/d3ad8d3e-d5c3-5818-a7eb-8b7350d3e539",
+     "date": "2023-06-28",
+     "title": "RAISE A SUILEN 11th Single「-N-E-M-E-S-I-S-」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/8b2df893-be20-5fa6-ad67-4f0f7af711cd",
+     "date": "2022-11-30",
+     "title": "RAISE A SUILEN 10th Single「THE WAY OF LIFE」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/f977a5d6-9222-585d-bdfa-1f23034ce8b2",
+     "date": "2022-04-27",
+     "title": "RAISE A SUILEN 9th Single「CORUSCATE -DNA- 」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [
+    {
+     "href": "/zh-Hans/setlist/8f1e9818-2fa6-531a-9fb8-85b8064d6455",
+     "date": "2026-06-26",
+     "title": "RAISE A SUILEN LIVE 2026「Boot IGNITION」兵庫公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/a597b3b3-7724-5a85-a600-f2f2e3675e04",
+     "date": "2026-06-18",
+     "title": "RAISE A SUILEN LIVE 2026「Boot IGNITION」東京公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/906465e8-4410-537f-9e37-da11508032ea",
+     "date": "2026-02-28",
+     "title": "BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/a04fb472-df9a-516a-99c1-2f2ff2285bb0",
+     "date": "2026-01-22",
+     "title": "RAISE A SUILEN×Fear, and Loathing in Las Vegas「Drown Out the Noise」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/814088ea-cde3-5c37-a60c-239fa7801127",
+     "date": "2025-12-07",
+     "title": "RAISE A SUILEN×トゲナシトゲアリ「RAISE MY CATHARSIS」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/0b0392a1-aaa2-53de-b39a-5086ef0af120",
+     "date": "2025-11-16",
+     "title": "RAISE A SUILEN 2DAYS LIVE「RUMBLEHEADZ」DAY2‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/9a923ec6-3fed-50a3-b457-ed4ade634c74",
+     "date": "2025-11-15",
+     "title": "RAISE A SUILEN 2DAYS LIVE「RUMBLEHEADZ」DAY1‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/e34d1402-c893-52c0-8adb-3dd43232011b",
+     "date": "2025-03-23",
+     "title": "MEGA VEGAS 2025 (RAISE A SUILEN)‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/655f0035-91a7-522b-b8c7-06e613edd739",
+     "date": "2025-01-25",
+     "title": "RAISE A SUILEN ZEPP TOUR 2024-2025「PANDEMONIUM」 大阪公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/c1ed41e5-2479-577c-84e2-46ad8d9d5b4a",
+     "date": "2025-01-19",
+     "title": "RAISE A SUILEN ZEPP TOUR 2024-2025「PANDEMONIUM」 東京公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  }
+ },
+ "roselia": {
+  "成员": {
+   "rows": [],
+   "tiles": [
+    {
+     "href": "/zh-Hans/character/character%3Aminato-yukina",
+     "name": "湊 友希那‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Vo. · 10.26"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ahikawa-sayo",
+     "name": "氷川 紗夜‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 03.20"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Aimai-lisa",
+     "name": "今井 リサ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Ba. · 08.25"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Audagawa-ako",
+     "name": "宇田川 あこ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Dr. · 07.03"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Ashirokane-rinko",
+     "name": "白金 燐子‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Key. · 10.17"
+    }
+   ]
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/unions-road",
+     "date": "2020-01-15",
+     "title": "\"UNIONS\" Road‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/unions-road-instrumental",
+     "date": "2020-01-15",
+     "title": "\"UNIONS\" Road -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/heroic-advent",
+     "date": "2017-08-30",
+     "title": "-HEROIC ADVENT-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/heroic-advent-instrumental",
+     "date": "2017-08-30",
+     "title": "-HEROIC ADVENT- -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/always-recall",
+     "date": "2024-06-26",
+     "title": "Always recall.‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/avant-garde-history",
+     "date": "2020-07-15",
+     "title": "Avant-garde HISTORY‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/black-shout",
+     "date": "2017-04-19",
+     "title": "BLACK SHOUT‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/black-shout-10th-anniv-ver",
+     "date": "2026-08-26",
+     "title": "BLACK SHOUT (10th anniv. ver.)‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/black-shout-instrumental",
+     "date": "2017-04-19",
+     "title": "BLACK SHOUT -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/black-shout-short-ver",
+     "date": "2019-09-25",
+     "title": "BLACK SHOUT(Short Ver.)‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/wonderlivet-2026",
+     "date": "2026-11-21",
+     "title": "WONDERLIVET 2026‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/roselia-lehre-der-rose-roselia-10-th-anniversary-best-album-lehre-der-rose-ririsu-kinen-raibu",
+     "date": "2026-08-29",
+     "title": "Roselia「Lehre der Rose」 - Roselia 10th Anniversary Best Album「Lehre der Rose」リリース記念ライブ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/anime-expo-2026-j-pop-sound-capsule",
+     "date": "2026-07-02",
+     "title": "Anime Expo 2026「J-POP SOUND CAPSULE」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/poppin-party-roselia-godo-raibu-dreams-go-on",
+     "date": "2026-05-03",
+     "title": "Poppin'Party×Roselia 合同ライブ「DREAMS GO ON」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-special-live-in-taipei-day-2-poppin-party-roselia-dreams-go-on",
+     "date": "2026-04-12",
+     "title": "BanG Dream! Special LIVE in TAIPEI DAY2 : Poppin'Party×Roselia「DREAMS GO ON」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-10-th-anniversary-live-in-the-name-of-bang-dream",
+     "date": "2026-02-28",
+     "title": "BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/roselia-asia-tour-neuweltfahrt",
+     "date": "2025-11-22",
+     "title": "Roselia ASIA TOUR「Neuweltfahrt」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/roselia-16-th-17-th-single-konyu-sha-gentei-chusen-shiki-furi-raibu-stolz",
+     "date": "2025-09-12",
+     "title": "Roselia 16th・17th Single 購入者限定抽選式フリーライブ「Stolz」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/animelo-summer-live-2025-thanxx",
+     "date": "2025-08-29",
+     "title": "Animelo Summer Live 2025 \"ThanXX!\"‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/roselia-sei-stark",
+     "date": "2025-06-15",
+     "title": "Roselia「Sei stark」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/7a240a17-35e0-5941-a8c4-d2296cd800ec",
+     "date": "2026-11-07",
+     "title": "Roselia活动10周年纪念X账户・插画公开!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/6c5539d5-8377-519c-ab67-5df4bbfa6324",
+     "date": "2026-10-29",
+     "title": "Roselia「The Tale was Hers」的数字发行已决定!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/ebd9654f-2696-5167-afb1-ec067152c999",
+     "date": "2026-10-29",
+     "title": "Roselia「MAdEaR MAdEaR(Cover)」的数字发行已决定!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/a2b8c8e4-9f10-5f0f-8918-51853e8edc29",
+     "date": "2026-09-03",
+     "title": "Roselia「这蔚蓝的黑暗与光」全球同时配信决定！‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/cccda857-1832-5c0b-b732-314034190e03",
+     "date": "2026-08-30",
+     "title": "Roselia「Lehre der Rose」- Roselia 10周年纪念最佳专辑「Lehre der Rose」发行纪念演唱会设置列表播放列表公开！‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/b8738652-c795-5496-8fb6-af2b35cb128c",
+     "date": "2026-08-26",
+     "title": "Roselia 10th Anniversary Best Album「Lehre der Rose」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/0a35338a-f829-56ec-84a2-b901c30f8a4b",
+     "date": "2026-04-29",
+     "title": "Roselia 19th Single「Fear Nothing」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/a27d3d94-8123-58bc-97e4-389dfa730a75",
+     "date": "2025-11-27",
+     "title": "Roselia「Dazzle the Destiny/Requiem for Fate (Studio ver.)」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/3aebec57-7a86-5c6b-ac48-d823e149b431",
+     "date": "2025-11-19",
+     "title": "Roselia 18th Single「Steadfast Spirits」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/e2a7a7d7-a886-56f8-a43a-eac3c702f424",
+     "date": "2025-06-26",
+     "title": "Roselia 16th Single「Dazzle the Destiny」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/b10a32aa-47c8-5cb8-9eab-9ad71107628e",
+     "date": "2025-06-26",
+     "title": "Roselia 17th Single「Requiem for Fate」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/d33b7aa7-329e-562c-b0f4-5a106a16649d",
+     "date": "2024-12-11",
+     "title": "Roselia 15th Single「礎の花冠」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/2fe374af-d859-5a24-84a1-dda2d7f6c03a",
+     "date": "2024-11-27",
+     "title": "RoseliaのRADIO SHOUT!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/ef54e11b-cd73-5d29-8d6e-d5c42401a051",
+     "date": "2024-06-26",
+     "title": "Roselia 3rd Album「Für immer」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/86120dd9-779c-5862-8b9b-6ffbe86b12ee",
+     "date": "2023-12-13",
+     "title": "Roselia 14th Single「VIOLET LINE」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [
+    {
+     "href": "/zh-Hans/setlist/1fc9ab41-2033-5b45-bed5-3243d8ddfe82",
+     "date": "2026-07-02",
+     "title": "Anime Expo 2026「J-POP SOUND CAPSULE」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/c8a59fce-35e9-5425-9cc4-7ee49aba12e9",
+     "date": "2025-09-12",
+     "title": "Roselia 16th・17th Single 購入者限定抽選式フリーライブ「Stolz」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/b29f91b1-1026-5489-98a7-3bfa20bacbd7",
+     "date": "2025-08-29",
+     "title": "Animelo Summer Live 2025 \"ThanXX!\" (Roselia / MyGO!!!!!)‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/86e95fb9-7197-5fdb-baf0-88a0140094ca",
+     "date": "2025-02-15",
+     "title": "Roselia「Stille Nacht, Rosen Nacht」上海追加公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/c889d36e-5eaa-5fb0-9ca4-8e62b34cbcd9",
+     "date": "2024-12-15",
+     "title": "Ave Mujica 4th LIVE「Adventus」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/156b5c0a-9e8a-5313-97f3-8cb33391f418",
+     "date": "2024-12-14",
+     "title": "Roselia「Stille Nacht, Rosen Nacht」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/6abcf994-92f4-5f94-9878-ed3169f5c243",
+     "date": "2024-08-03",
+     "title": "Roselia LIVE TOUR「Rosenchor」 上海公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/9c3dbea8-2968-5197-bbf9-6910dfa86a41",
+     "date": "2024-06-30",
+     "title": "Roselia LIVE TOUR「Rosenchor」 東京公演 DAY2‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/203aa991-3d64-52dd-ac7d-6bdb0fc60c15",
+     "date": "2024-06-29",
+     "title": "Roselia LIVE TOUR「Rosenchor」 東京公演 DAY1‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/b1a13085-9237-51bd-99de-b903b459279e",
+     "date": "2024-05-26",
+     "title": "Roselia LIVE TOUR「Rosenchor」 福岡公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  }
+ },
+ "yumemita": {
+  "成员": {
+   "rows": [],
+   "tiles": [
+    {
+     "href": "/zh-Hans/character/character%3Anakamachi-arale",
+     "name": "仲町 あられ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Vo. · 08.16"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Amiyanaga-nonoka",
+     "name": "宮永 ののか‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 04.17"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Aminetsuki-ritsu",
+     "name": "峰月 律‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Gt. · 02.07"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Afuji-miyako",
+     "name": "藤 都子‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "Key. · 09.19"
+    },
+    {
+     "href": "/zh-Hans/character/character%3Asengoku-yuno",
+     "name": "千石 ユノ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎",
+     "meta": "DJ&Mp. · 11.04"
+    }
+   ]
+  },
+  "歌曲": {
+   "rows": [
+    {
+     "href": "/zh-Hans/songs/calling",
+     "date": "2025-12-24",
+     "title": "Calling‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/daylight",
+     "date": "",
+     "title": "Daylight‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/dream-voyage",
+     "date": "2025-12-24",
+     "title": "Dream Voyage‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/face-the-next-alternate-ver",
+     "date": "2027-01-27",
+     "title": "Face The Next(Alternate Ver.)‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/hi-vision",
+     "date": "2025-04-30",
+     "title": "Hi-Vision‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/hi-vision-instrumental",
+     "date": "2025-04-30",
+     "title": "Hi-Vision -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/keep-on",
+     "date": "2027-01-27",
+     "title": "KEEP ON‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/kizuna-music-yume-gen-dai-mi-yu-tai-pu",
+     "date": "",
+     "title": "KIZUNA MUSIC♪‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/let-s-a-chi-a-chi-toreningu",
+     "date": "2025-09-03",
+     "title": "LET'Sあちあちトレーニング!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/songs/let-s-a-chi-a-chi-toreningu-instrumental",
+     "date": "2025-09-03",
+     "title": "LET'Sあちあちトレーニング! -instrumental-‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出": {
+   "rows": [
+    {
+     "href": "/zh-Hans/events/yume-gen-dai-mi-yu-tai-pu-live-tour-2027-ymmtric-counter-point-fukuoka-koen",
+     "date": "2027-01-31",
+     "title": "夢限大みゅーたいぷ LIVE TOUR 2027「YMMTric COUNTER POINT」福岡公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/nakamachi-arale-live-2026-resonext",
+     "date": "2026-12-24",
+     "title": "NAKAMACHI ARALE LIVE 2026「RESONEXT」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bushiroad-fashion-journey",
+     "date": "2026-10-25",
+     "title": "Bushiroad Fashion Journey‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bang-dream-13-th-live-day-2-yume-gen-dai-mi-yu-tai-pu-dimensional-overlap",
+     "date": "2026-10-11",
+     "title": "BanG Dream! 13th☆LIVE DAY2 : 夢限大みゅーたいぷ「DIMENSIONAL OVERLAP」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/tv-anime-bandori-yume-mi-ta-hoso-kinen-furi-raibu-shinjuku-chakuriku-keikaku-day-2",
+     "date": "2026-09-25",
+     "title": "TVアニメ「バンドリ! ゆめ∞みた」放送記念フリーライブ「新宿着陸計画」DAY2‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/bm-echoes-festival-2026",
+     "date": "2026-09-05",
+     "title": "BM-ECHOES FESTIVAL 2026‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/tv-anime-bandori-yume-mi-ta-hoso-kinen-furi-raibu-shinjuku-chakuriku-keikaku-day-1",
+     "date": "2026-08-22",
+     "title": "TVアニメ「バンドリ! ゆめ∞みた」放送記念フリーライブ「新宿着陸計画」DAY1‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/kimchikura-fes-26",
+     "date": "2026-08-08",
+     "title": "KIMCHIKURA Fes '26‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/yume-gen-dai-mi-yu-tai-pu-47-todofuken-seiha-no-tabi-supa-pojishon-yu-men-so-re-okinawa-okinawa",
+     "date": "2026-07-04",
+     "title": "夢限大みゅーたいぷ 47都道府県制覇の旅「スーパーポジション ~ゆめんそーれ沖縄~」 沖縄‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/events/yume-gen-dai-mi-yu-tai-pu-47-todofuken-seiha-no-tabi-supa-pojishon-supin-appu-hen-tokyo-koen",
+     "date": "2026-06-21",
+     "title": "夢限大みゅーたいぷ 47都道府県制覇の旅「スーパーポジション ~スピンアップ編~」東京公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "新闻": {
+   "rows": [
+    {
+     "href": "/zh-Hans/news/88159bd6-bc56-5cbe-ba1a-41776c46b1d4",
+     "date": "2026-11-20",
+     "title": "「バンドリ! ゆめ∞みた」新作动画制作决定!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/2a3fa281-2aa9-583c-a055-e8a955afadc9",
+     "date": "2026-11-17",
+     "title": "梦限大MyType「KEEP ON」数字发行!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/9e50c1c2-8475-52d9-827e-f56a77f76421",
+     "date": "2026-10-11",
+     "title": "电视动画「バンドリ! ゆめ∞みた」OP/ED/插入曲合集播放列表公开!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/c245f75a-176b-55d3-b60c-34ced6936832",
+     "date": "2026-10-11",
+     "title": "BanG Dream! 13th☆LIVE DAY2 : 夢限大みゅーたいぷ「DIMENSIONAL OVERLAP」合集播放列表公开!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/news/65f00b72-bf37-5152-941e-d3cb07038e18",
+     "date": "2026-09-28",
+     "title": "夢限大みゅーたいぷ「夢我夢中」数字版发行!‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "CD 作品": {
+   "rows": [
+    {
+     "href": "/zh-Hans/releases/f66d4cbb-5d5e-5b5d-8b74-e9bc0ba134fc",
+     "date": "2027-01-27",
+     "title": "夢限大みゅーたいぷ 2nd Album「It's our choice」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/821dc3bf-4011-5c7b-acde-d36027f56f91",
+     "date": "2026-12-16",
+     "title": "TVアニメ「バンドリ! ゆめ∞みた」Blu-ray 上巻‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/aede79c4-c02d-5eee-bc0e-f633374a86fa",
+     "date": "2026-12-16",
+     "title": "TVアニメ「バンドリ! ゆめ∞みた」Blu-ray 下巻‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/fbc01df2-ca6f-59b4-9cd0-70d86169f699",
+     "date": "2026-09-30",
+     "title": "夢限大みゅーたいぷ 5th Single「これはぼくたちの生存のあらすじ」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/235f22d4-88ed-5c00-970c-0bdf933b0237",
+     "date": "2026-05-13",
+     "title": "夢限大みゅーたいぷ 4th Single「超惑星Xへの旅」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/4fca2532-6a0d-5e87-bc23-7e364fb388c6",
+     "date": "2025-12-24",
+     "title": "夢限大みゅーたいぷ 1st Album「プログレス サイン」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/31588be0-f2e9-590d-b1b9-ed27fbfbb71d",
+     "date": "2025-11-19",
+     "title": "夢限大みゅーたいぷ「ゆめみたのあゆみ」Blu-ray‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/1ef2b32d-fd10-5411-bda4-ff99e8bed28f",
+     "date": "2025-09-03",
+     "title": "夢限大みゅーたいぷ 3rd Single「真夜中遊園地」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/6c27f03a-4b47-5091-90f3-481c32d00bea",
+     "date": "2025-04-30",
+     "title": "夢限大みゅーたいぷ 2nd Single「Hi-Vision」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/releases/0f40f29a-8d33-5df6-8a3c-bbefad9d7d7a",
+     "date": "2024-12-25",
+     "title": "夢限大みゅーたいぷ 1st Single「コミュ着火Fire!」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  },
+  "演出曲单": {
+   "rows": [
+    {
+     "href": "/zh-Hans/setlist/dce7616e-c5bb-5516-bb47-490aee83c3aa",
+     "date": "2025-09-07",
+     "title": "夢限大みゅーたいぷ 4th LIVE「アンロック・ザ・フューチャー」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/c30af1e9-0afc-5d68-bd8d-e46bc7866cae",
+     "date": "2025-06-15",
+     "title": "Roselia「Sei stark」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/95abe209-d5d7-500c-800f-9b33842a2424",
+     "date": "2025-06-14",
+     "title": "RAISE A SUILEN LIVE 2025「REBEL SOUNDWAVE」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/14e4f7ab-090a-527f-bd52-d48bfcb93049",
+     "date": "2025-05-07",
+     "title": "夢限大みゅーたいぷ 3rd LIVE「ふりーてぃんぐ もーめんと」 東京公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/8d0350a0-ec90-5890-876f-935a8951fd09",
+     "date": "2025-05-04",
+     "title": "夢限大みゅーたいぷ 3rd LIVE「ふりーてぃんぐ もーめんと」 愛知公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/c641a6d2-3378-56ce-a2e5-cf35c2830d3f",
+     "date": "2025-05-03",
+     "title": "夢限大みゅーたいぷ 3rd LIVE「ふりーてぃんぐ もーめんと」 大阪公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/e98f3206-0094-5fef-be5b-881b57ea74a1",
+     "date": "2025-02-16",
+     "title": "夢限大みゅーたいぷ 2nd LIVE「でぃすかばりー☆じゃーにー」夜公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/a022f2a1-258b-5708-88ea-0f6ca731615c",
+     "date": "2025-02-16",
+     "title": "夢限大みゅーたいぷ 2nd LIVE「でぃすかばりー☆じゃーにー」昼公演‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/1909e73b-11bc-5120-af1f-cc4132d96f8e",
+     "date": "2024-12-22",
+     "title": "MyGO!!!!! 7th LIVE「こたえなんてなくても」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    },
+    {
+     "href": "/zh-Hans/setlist/d304c7ce-277a-5a95-a55e-7055aa8c603f",
+     "date": "2024-08-24",
+     "title": "夢限大みゅーたいぷ 1st LIVE「めたもるふぉーぜ」‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎"
+    }
+   ],
+   "tiles": []
+  }
+ }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 72" width="420" height="72" role="img" aria-label="Hello, Happy World!">
+<title>Hello, Happy World!</title>
+<circle cx="210" cy="36" r="31" fill="none" stroke="#E0A800" stroke-width="1" opacity=".25" stroke-dasharray="2 5"/>
+<text x="210.0" y="47" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-weight="bold" font-size="29" letter-spacing="0" fill="#E0A800" stroke="#f7f3e9" stroke-width="3.4" paint-order="stroke" stroke-linejoin="round">Hello, Happy World!</text>
+</svg>

@@ -1,0 +1,260 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "八潮 瑠唯",
+    "Rui Yashio",
+    "八潮 瑠唯",
+    "八潮 瑠唯",
+    "야시오 루이"
+  ],
+  "firstName": [
+    "瑠唯",
+    "Rui",
+    "瑠唯",
+    "瑠唯",
+    "루이"
+  ],
+  "lastName": [
+    "八潮",
+    "Yashio",
+    "八潮",
+    "八潮",
+    "야시오"
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 21,
+  "colorCode": "#669988",
+  "sdAssetBundleName": "00030",
+  "defaultCostumeId": 1637,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 30,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00030_2023",
+            "live2dAssetBundleName": "030_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00130",
+            "live2dAssetBundleName": "030_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00030_casual_summer_2023",
+            "live2dAssetBundleName": "030_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00130_summer",
+            "live2dAssetBundleName": "030_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00030_casual_winter_2023",
+            "live2dAssetBundleName": "030_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00130",
+            "live2dAssetBundleName": "030_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00030_casual_winter_2023",
+            "live2dAssetBundleName": "030_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00130",
+            "live2dAssetBundleName": "030_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 30,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00030",
+            "live2dAssetBundleName": "030_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00130",
+            "live2dAssetBundleName": "030_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00030_casual_summer",
+            "live2dAssetBundleName": "030_casual_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00130_summer",
+            "live2dAssetBundleName": "030_school_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00030_casual_winter",
+            "live2dAssetBundleName": "030_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00130",
+            "live2dAssetBundleName": "030_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00030_casual_winter",
+            "live2dAssetBundleName": "030_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 30,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00130",
+            "live2dAssetBundleName": "030_school_winter",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "やしお るい",
+    "　",
+    "Yashio Rui",
+    "Yashio Rui",
+    "야시오 루이"
+  ],
+  "profile": {
+    "characterVoice": [
+      "Ayasa",
+      "Ayasa",
+      "Ayasa",
+      "Ayasa",
+      "Ayasa"
+    ],
+    "favoriteFood": [
+      "白玉ぜんざい",
+      "Zenzai soup with mochi",
+      "紅豆湯圓",
+      "红豆糯米团子汤",
+      "경단 단팥죽"
+    ],
+    "hatedFood": [
+      "味の濃いもの、主張の強いもの",
+      "Rich foods, foods with strong flavors",
+      "重口味的、主張強烈的",
+      "味道浓郁、特色过于强烈的东西",
+      "맛이 진한 것, 주장이 강한 것"
+    ],
+    "hobby": [
+      "なし",
+      "None",
+      "無",
+      "无",
+      "없음"
+    ],
+    "selfIntroduction": [
+      "クールな性格で、常に１位に立つことを目標にしている。感情より現実を優先することを主義としているが、バンドを通して、感情で選んだ道の先も見てみたいと思うようになった。Morfonicaではバイオリンの他に、作曲も担当している。",
+      "Composed and always wants to become first place. Although she prioritizes reality over feelings, the band has made her want to see what happens when feelings are prioritized instead. Aside from being Morfonica's violinist, she is also their composer.",
+      "個性冷淡，常把目標擺在成為第一。秉持「應該把現實擺在感情之前」的主張，但受到樂團影響，開始對「用感情做主會帶來怎樣的結果」產生興趣。在Morfonica內除了擔任小提琴手，也負責作曲。",
+      "性格冷漠，目标是永远站在顶端。主张比起感情应更优先现实，但加入乐队后，开始想要看看凭借感情选择的道路前方会有什么。在Morfonica中不仅担任小提琴手，还负责作曲。",
+      "학년 최고의 성적을 유지하는 수재. \n냉정한 성격으로 항상 최고가 되는 것을 목표로 한다. \n무의미한 것이라며 한번 음악을 내버렸지만, 마시로랑 친구들과 만난 후 다시 한번 음악의 세계로 돌아왔다. \n밴드에서는 작곡을 담당."
+    ],
+    "school": [
+      "月ノ森女子学園",
+      "Tsukinomori Girls' Academy",
+      "月森女子學園",
+      "月之森女子学园",
+      "tsukinomori_high"
+    ],
+    "schoolCls": [
+      "A組",
+      "A",
+      "A組",
+      "A班",
+      "C반"
+    ],
+    "schoolYear": [
+      "高校2年生",
+      "High School 2nd-Year",
+      "高中2年級",
+      "高中2年级",
+      1
+    ],
+    "part": "violin",
+    "birthday": "974559600000",
+    "constellation": "scorpio",
+    "height": 169
+  }
+}

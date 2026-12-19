@@ -1,0 +1,260 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "広町 七深",
+    "Nanami Hiromachi",
+    "廣町 七深",
+    "广町 七深",
+    "히로마치 나나미"
+  ],
+  "firstName": [
+    "七深",
+    "Nanami",
+    "七深",
+    "七深",
+    "나나미"
+  ],
+  "lastName": [
+    "広町",
+    "Hiromachi",
+    "廣町",
+    "广町",
+    "히로마치"
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 21,
+  "colorCode": "#EE7744",
+  "sdAssetBundleName": "00028",
+  "defaultCostumeId": 1635,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 28,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00028_2023",
+            "live2dAssetBundleName": "028_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00128",
+            "live2dAssetBundleName": "028_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00028_casual_summer_2023",
+            "live2dAssetBundleName": "028_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00128_summer",
+            "live2dAssetBundleName": "028_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00028_casual_winter_2023",
+            "live2dAssetBundleName": "028_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00128",
+            "live2dAssetBundleName": "028_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00028_casual_winter_2023",
+            "live2dAssetBundleName": "028_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00128",
+            "live2dAssetBundleName": "028_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 28,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00028",
+            "live2dAssetBundleName": "028_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00128",
+            "live2dAssetBundleName": "028_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00028_casual_summer",
+            "live2dAssetBundleName": "028_casual_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00128_summer",
+            "live2dAssetBundleName": "028_school_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00028_casual_winter",
+            "live2dAssetBundleName": "028_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00128",
+            "live2dAssetBundleName": "028_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00028_casual_winter",
+            "live2dAssetBundleName": "028_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 28,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00128",
+            "live2dAssetBundleName": "028_school_winter",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "ひろまち ななみ",
+    "　",
+    "Hiromachi Nanami",
+    "Hiromachi Nanami",
+    "히로마치 나나미"
+  ],
+  "profile": {
+    "characterVoice": [
+      "西尾夕香",
+      "Yuka Nishio",
+      "西尾夕香",
+      "西尾夕香",
+      "니시오 유카"
+    ],
+    "favoriteFood": [
+      "辛いもの、癖のあるもの",
+      "Spicy foods, unique foods",
+      "辣的、怪口味",
+      "辣的东西、口味有点怪的东西",
+      "매운 것, 중독성 있는 음식"
+    ],
+    "hatedFood": [
+      "なし",
+      "None",
+      "無",
+      "无",
+      "없음"
+    ],
+    "hobby": [
+      "おまけ集め",
+      "Collecting toys and prizes that come with products",
+      "蒐集贈品",
+      "赠品收集",
+      "경품 모으기"
+    ],
+    "selfIntroduction": [
+      "あらゆる分野に秀でた才能を持ち、特に芸術分野においては天才的な才能を持つ女の子。過去の出来事により、その才能を隠してきたが、バンドと出会い、少しずつ本当の自分を見せられるようになってきた。憧れていた楽しい青春を満喫中。",
+      "An extremely gifted girl who is talented at many things, especially the arts. Her past experiences have caused her to conceal her gift, but since joining Morfonica, she finds herself becoming more willing to show who she really is. She is currently living the fun high school life she has always dreamed of.",
+      "在各個領域上都有優秀的才能，特別是在藝術上，擁有堪稱「天才」的才華。過去不愉快的經驗讓他選擇隱藏自己的才華，但和樂團相遇後，開始願意在人前展現真實的自己。正在享受自己所嚮往的快樂青春。",
+      "在各领域都才能出众的女孩，尤其是在艺术方面有着天才一般的才能。虽然因为一些过往而隐藏着自己的才能，但加入乐队后，逐渐能够开始展示真正的自我。正在尽情享受一直憧憬着的快乐青春。",
+      "평범함을 동경하는 특이한 여자아이. \n자신이 어딘가 어긋나 있다는 것을 신경 써서 주변과 자연히 어울리도록 진짜 모습을 감추고 있다. \n밴드에 들어간 것은 걸즈 밴드가 유행하기 때문에. 밴드 활동으로 즐거운 청춘을 보내고 싶어 한다."
+    ],
+    "school": [
+      "月ノ森女子学園",
+      "Tsukinomori Girls' Academy",
+      "月森女子學園",
+      "月之森女子学园",
+      "tsukinomori_high"
+    ],
+    "schoolCls": [
+      "B組",
+      "B",
+      "B組",
+      "B班",
+      "B반"
+    ],
+    "schoolYear": [
+      "高校2年生",
+      "High School 2nd-Year",
+      "高中2年級",
+      "高中2年级",
+      1
+    ],
+    "part": "base",
+    "birthday": "961081200000",
+    "constellation": "gemini",
+    "height": 157
+  }
+}

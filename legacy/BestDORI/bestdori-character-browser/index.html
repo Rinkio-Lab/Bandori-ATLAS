@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bestdori Character Browser v2.0</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+</head>
+<body>
+<div class="container">
+  <!-- Topbar: Logo + Language + Theme -->
+  <div class="topbar">
+    <div class="logo">BanG Dream! <span class="small-caps">Character Browser</span></div>
+    <div class="topbar-right">
+      <div class="lang-select">
+        <button class="lang-btn active" data-lang="zh-CN" onclick="setLang('zh-CN')">简中</button>
+        <button class="lang-btn" data-lang="zh-TW" onclick="setLang('zh-TW')">繁中</button>
+        <button class="lang-btn" data-lang="ja" onclick="setLang('ja')">日本語</button>
+        <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" data-lang="ko" onclick="setLang('ko')">한국어</button>
+      </div>
+      <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">浅色</button>
+    </div>
+  </div>
+
+  <!-- Date & Birthdays Bar -->
+  <div class="date-bar">
+    <div class="today-date" id="todayDate"></div>
+    <div class="upcoming-birthdays" id="upcomingBirthdays"></div>
+  </div>
+
+  <!-- Toolbar: Search + Sort + Position Filter + Constellation + Reset -->
+  <div class="toolbar">
+    <div class="toolbar-group">
+      <span class="toolbar-label" data-i18n="search">搜索:</span>
+      <input type="text" id="searchInput" placeholder="Search..." oninput="onSearch(event)">
+    </div>
+
+    <div class="toolbar-group">
+      <span class="toolbar-label" data-i18n="sort">排序:</span>
+      <button class="sort-btn" data-sort="id" onclick="setSort('id')">按ID</button>
+      <button class="sort-btn" data-sort="name" onclick="setSort('name')">按名</button>
+      <button class="sort-btn" data-sort="surname" onclick="setSort('surname')">按姓氏</button>
+      <button class="sort-btn" data-sort="birthday" onclick="setSort('birthday')">按生日</button>
+      <button class="sort-btn" data-sort="height" onclick="setSort('height')">按身高</button>
+    </div>
+
+    <div class="toolbar-group">
+      <span class="toolbar-label" data-i18n="position">位置:</span>
+      <div class="position-filters" id="positionFilters"></div>
+      <div class="filter-mode">
+        <label><input type="radio" name="filterMode" value="or" checked onchange="onFilterModeChange(event)"><span class="filter-mode-text"> OR</span></label>
+        <label><input type="radio" name="filterMode" value="and" onchange="onFilterModeChange(event)"><span class="filter-mode-text"> AND</span></label>
+      </div>
+    </div>
+
+    <div class="toolbar-group">
+      <span class="toolbar-label" data-i18n="constellation">星座:</span>
+      <select id="filterConstellation" onchange="onFilterConstellation(event)">
+        <option value="all">全部</option>
+      </select>
+      <button id="resetBtn" onclick="resetFilters()">Reset</button>
+    </div>
+  </div>
+
+  <!-- Stats Bar -->
+  <div class="stats" id="stats"></div>
+
+  <!-- Band Tabs -->
+  <div class="band-tabs" id="bandTabs"></div>
+
+  <!-- Character Grid -->
+  <div class="char-grid" id="charGrid"></div>
+
+  <!-- Main Footer -->
+  <div class="main-footer">
+    <p>Bestdori Character Browser v2.0</p>
+    <p>Data source: Bestdori (bestdori.com) · Images copyright © Bushiroad Inc.</p>
+  </div>
+</div>
+
+<!-- Detail Modal -->
+<div class="modal" id="modal">
+  <div class="modal-inner" id="modalInner"></div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

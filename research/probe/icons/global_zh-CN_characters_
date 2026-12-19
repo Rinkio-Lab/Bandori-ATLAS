@@ -1,0 +1,1824 @@
+<!DOCTYPE html><html lang="zh-CN" data-tone="paper" data-shell="sidebar" data-motion="on" data-page-transition="stage" data-prerendered="true"><head><link rel="stylesheet" href="/app/releases/bee83c09548d2587dc372a54/chunks/shared-shell-B7E5F3B3.css"><link rel="stylesheet" href="/app/releases/bee83c09548d2587dc372a54/chunks/workspaces-259FC768.css"><link rel="stylesheet" href="/app/releases/bee83c09548d2587dc372a54/pages/characters_index-UUTMKM4I.css"><script>globalThis[Symbol.for('ournotes.prerender.v1')]={"schemaVersion":1,"pointer":{"contentReleaseId":"global-prod-remote-1-3-0-102-2f6b8331-46c64316-942eb22fedbb47397a5153774cdbfe3e-c9a655407c6ce","manifest":"/content/releases/9a023903fc7a74888cc611db/manifest.json","schemaVersion":1,"sha256":"4cceccbc54d68edb23d4cbc24bc95f36330395c0b2deb5214f92c157b4a262ad","libraryPointers":{"jp":{"contentReleaseId":"jp-prod-1-2-0-10070-1457acf13b4a","manifest":"/content/releases/07c86639b9d0ae97a4a3fde1/manifest.json","schemaVersion":1,"sha256":"f495a726346ee428b240c686a6fc7ce328b1bcab4feb9b147648e23af5dc35f0"}}},"codeRoot":"/app/releases/bee83c09548d2587dc372a54/","loadingArt":{"stamps-1000000008.webp":"/content/releases/9a023903fc7a74888cc611db/public/gallery/stamps-1000000008.webp","stamps-1000000004.webp":"/content/releases/9a023903fc7a74888cc611db/public/gallery/stamps-1000000004.webp"},"app":{"schemaVersion":1,"workspacePreloads":["chunks/shared-team-workspace-RPMPDBAR.js","chunks/chunk-FZPCS4MI.js","chunks/chunk-GDYXL7HZ.js","chunks/chunk-YM5LTHPN.js","chunks/chunk-CBVDESBY.js","chunks/chunk-OD3NE7QW.js","chunks/chunk-2OVR4QGZ.js","chunks/chunk-IQ5PA2BW.js","chunks/chunk-YW5CRNAI.js","chunks/chunk-BXLD2DAL.js","chunks/chunk-25YXMXOQ.js","chunks/chunk-DTAVJPPG.js","chunks/chunk-WATJYRWX.js","chunks/chunk-HOO55WPW.js","chunks/chunk-PFYOY5MN.js","chunks/chunk-YS7UZMIF.js","chunks/chunk-47UEA2VG.js","chunks/chunk-VEXHYWGW.js","chunks/chunk-LVYLM54F.js","chunks/chunk-63I5VOWZ.js"]}};</script><script defer="" src="/app/releases/bee83c09548d2587dc372a54/prerender/bootstrap.js"></script><script defer="" src="/app/releases/bee83c09548d2587dc372a54/prerender/navigation.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="generator" content="OtoNote">
+    <meta name="description" content="OtoNote 是 BanG Dream! Our Notes 的非官方资料站，提供角色、音乐与配队工具。">
+    <meta name="theme-color">
+    <script>// Runs inline in the head so even a cold page registers before its first reveal.
+(() => {
+  const root = document.documentElement;
+  let revealGeneration = 0;
+  const domReady = document.readyState === 'loading'
+    ? new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, { once: true }))
+    : Promise.resolve();
+
+  const waitWithin = async (promise, milliseconds) => {
+    let timer;
+    try {
+      return await Promise.race([
+        Promise.resolve(promise).then(() => true, () => true),
+        new Promise(resolve => { timer = window.setTimeout(() => resolve(false), milliseconds); })
+      ]);
+    } finally {
+      window.clearTimeout(timer);
+    }
+  };
+
+  window.addEventListener('pagereveal', async event => {
+    if (!event.viewTransition || root.dataset.motion === 'off' ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    // The incoming snapshot is live. Hold the old frame at animation time zero
+    // while deferred components finish their first layout, then lift the curtain.
+    root.dataset.navigationPending = 'true';
+    const generation = ++revealGeneration;
+    let finished = false;
+    const release = () => {
+      if (generation === revealGeneration) delete root.dataset.navigationPending;
+    };
+    const onFinished = () => { finished = true; release(); };
+    event.viewTransition.finished.then(onFinished, onFinished);
+    try {
+      if (!await waitWithin(domReady, 400)) return;
+      if (finished || generation !== revealGeneration) return;
+      const images = [...document.querySelectorAll('main img')].filter(image => {
+        const rect = image.getBoundingClientRect();
+        return rect.width > 0 && rect.height > 0 && rect.top < window.innerHeight && rect.bottom > 0 &&
+          rect.left < window.innerWidth && rect.right > 0 && !!(image.currentSrc || image.getAttribute('src'));
+      }).slice(0, 6);
+      await waitWithin(Promise.allSettled(images.map(image => {
+        image.loading = 'eager';
+        return image.decode();
+      })), 150);
+    } catch {
+      // Readiness is an enhancement; retain native navigation if it cannot be measured.
+    } finally {
+      // A failed/slow component or image must never leave the transition paused.
+      release();
+    }
+  });
+})();
+</script><script>// Inline in both shells: restore before paint, then use one delegated listener.
+(() => {
+  const root = document.documentElement;
+  const key = 'otonote-sidebar-collapsed';
+  try { root.dataset.sidebarCollapsed = String(localStorage.getItem(key) === 'true'); } catch { /* Storage is optional. */ }
+  const sync = () => {
+    const collapsed = root.dataset.sidebarCollapsed === 'true';
+    const button = document.querySelector('[data-sidebar-collapse]');
+    button?.setAttribute('aria-expanded', String(!collapsed));
+    const label = root.lang === 'en'
+      ? (collapsed ? 'Expand sidebar' : 'Collapse sidebar') : (collapsed ? '展开侧栏' : '收起侧栏');
+    button?.setAttribute('aria-label', label);
+    button?.setAttribute('title', label);
+    // Cold HTML is localized before readiness; the tooltip follows the rendered name.
+    for (const link of document.querySelectorAll('[data-site-nav] .nav-primary, [data-site-nav] .nav-home')) {
+      link.setAttribute('title', link.textContent.trim());
+    }
+  };
+  if (!window.__otonoteSidebarBound) {
+    window.__otonoteSidebarBound = true;
+    document.addEventListener('click', event => {
+      if (!event.target.closest?.('[data-sidebar-collapse]')) return;
+      root.dataset.sidebarInteracted = '';
+      root.dataset.sidebarCollapsed = String(root.dataset.sidebarCollapsed !== 'true');
+      try { localStorage.setItem(key, root.dataset.sidebarCollapsed); } catch { /* Keep working without persistence. */ }
+      sync();
+    });
+    document.addEventListener('astro:page-load', sync);
+    document.addEventListener('DOMContentLoaded', sync);
+  }
+  sync();
+})();
+</script><script>(function ya(e,i,n=window){let a=n.document,r=a.documentElement,t=n.__otonoteThemePreferences,p=t?.getState();t?.destroy();let u=new n.AbortController,d=p?.preference??e.defaultTheme,c,s,m=!1,g=p?.pendingSave??!1,f=!g,v=(k=!1)=>{if(!(g&&!k))try{d=n.localStorage.getItem(e.key)??e.defaultTheme,f=!0,g=!1}catch{f=!1}},T=()=>/\/(?:global|jp)\/en(?:\/|$)/.test(n.location.pathname)||r.lang==="en"?"en":"zh-CN",M=k=>a.querySelector(k),_=()=>{let k=T(),A=e.copy[k],D=c.theme.name[k];for(let I of a.querySelectorAll("[data-theme-current]"))I.textContent=D;for(let I of a.querySelectorAll("[data-theme-choice]"))I.setAttribute("aria-pressed",String(I.dataset.themeChoice===c.preference));let j=M("[data-theme-picker-open]");j?.setAttribute("aria-label",`${A.open} \xB7 ${D}`),j?.setAttribute("title",`${A.open} \xB7 ${D}`),j?.setAttribute("aria-expanded",String(!!M("[data-theme-picker-panel]")?.open)),M("[data-theme-picker-close]")?.setAttribute("aria-label",A.close),M("[data-theme-filters]")?.setAttribute("aria-label",A.filterLabel);let re=M("[data-theme-status]");re&&(re.textContent=(c.preference==="auto"?A.following:A.manual).replace("{name}",D)+(c.campaign?` \xB7 ${c.campaign.name[k]}`:""));let he=M("[data-theme-storage-status]");he&&(he.textContent=f?m?A.saved:"":A.saveUnavailable)},F=()=>{c=i(d,e.themes,e.campaigns,e.defaultTheme),d=c.preference;for(let[k,A]of Object.entries(c.theme.tokens))r.style.getPropertyValue(`--theme-${k}`)!==A&&r.style.setProperty(`--theme-${k}`,A);r.dataset.theme=c.theme.id,r.dataset.themePreference=c.preference,c.campaign?r.dataset.themeCampaign=c.campaign.id:delete r.dataset.themeCampaign,_(),n.clearTimeout(s),c.nextChangeAt!==null&&(s=n.setTimeout(F,Math.min(2147483647,Math.max(1,c.nextChangeAt-Date.now()+1))))},V=k=>{d=k,m=!0,d=i(d,e.themes,e.campaigns,e.defaultTheme).preference;try{n.localStorage.setItem(e.key,d),f=!0,g=!1}catch{f=!1,g=!0}F()},L=()=>{M("[data-theme-picker-panel]")?.close(),M("[data-theme-picker-open]")?.focus({preventScroll:!0}),_()};a.addEventListener("click",k=>{let A=k.target;if(A.closest?.("[data-theme-picker-open]")){let D=M("[data-theme-picker-panel]");D.showModal(),_(),D.querySelector("[data-theme-picker-close]")?.focus({preventScroll:!0}),D.querySelector(".theme-picker-body").scrollTop=0}else if(A.closest?.("[data-theme-picker-close]"))L();else if(A.closest?.("[data-theme-filter]")){let D=A.closest("[data-theme-filter]").dataset.themeFilter;for(let j of a.querySelectorAll("[data-theme-filter]"))j.setAttribute("aria-pressed",String(j.dataset.themeFilter===D));for(let j of a.querySelectorAll("[data-theme-group]"))j.hidden=D!=="all"&&j.dataset.themeGroup!==D;M(".theme-picker-body").scrollTop=0}else if(A.closest?.("[data-theme-choice]"))V(A.closest("[data-theme-choice]").dataset.themeChoice);else if(A.matches?.("[data-theme-picker-panel]")){let D=A.getBoundingClientRect();(k.clientX<D.left||k.clientX>D.right||k.clientY<D.top||k.clientY>D.bottom)&&L()}},{signal:u.signal}),a.addEventListener("close",k=>{k.target.matches?.("[data-theme-picker-panel]")&&_()},{capture:!0,signal:u.signal}),a.addEventListener("DOMContentLoaded",_,{once:!0,signal:u.signal}),a.addEventListener("astro:page-load",_,{signal:u.signal}),a.addEventListener("visibilitychange",()=>{a.hidden||F()},{signal:u.signal}),n.addEventListener("pageshow",()=>{v(),F()},{signal:u.signal}),n.addEventListener("storage",k=>{(k.key===e.key||k.key===null)&&(v(!0),m=!1,F())},{signal:u.signal});let S=()=>{u.abort(),n.clearTimeout(s)};a.addEventListener("ournotes:shell-dispose",S,{once:!0,signal:u.signal}),v(),F();let R={getState:()=>({...c,pendingSave:g}),choose:V,destroy:S};return n.__otonoteThemePreferences=R,R})({"key":"otonote-theme-v1","defaultTheme":"classic","themes":[{"id":"classic","group":"everyday","name":{"zh-CN":"原版","en":"Classic"},"description":{"zh-CN":"温润纸白 · 莓红与雾蓝","en":"Warm ivory · Berry and mist blue"},"tokens":{"color-scheme":"light","text":"#141720","text-soft":"#252a36","canvas":"#f4f2ed","surface":"#fffefb","surface-deep":"#e5e1d8","accent":"#842c57","accent-bright":"#a34271","secondary":"#79aec2","secondary-ink":"#2c5d72","on-secondary":"#11131b","border":"#cbc6bd","muted":"#5f5a60","on-accent":"#fff","warning":"#8f6024","warning-ink":"#6e4716","success":"#2f6b51","success-ink":"#1f563e","danger":"#a83952","danger-ink":"#87263d","inverse-surface":"#1a1e28","inverse-text":"#fffefb","inverse-muted":"#c6c3bc","media-shade":"#080a10","media-text":"#fff","shadow-color":"#141720","chart-5":"#6f5b9e"}},{"id":"paper","group":"everyday","name":{"zh-CN":"晴空纸韵","en":"Studio Cobalt"},"description":{"zh-CN":"钴蓝 · 柔桃","en":"Cobalt · Soft peach"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#f3f5f8","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#2e5a9e","accent-bright":"#426fb4","secondary":"#f2b59b","secondary-ink":"#873a20","on-secondary":"#3b180c","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"apricot","group":"everyday","name":{"zh-CN":"海盐薄荷","en":"Sea Salt Mint"},"description":{"zh-CN":"松青 · 暖杏","en":"Sea teal · Warm apricot"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#f2f7f6","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#0f6b64","accent-bright":"#1b7a72","secondary":"#f0be7a","secondary-ink":"#734712","on-secondary":"#3d2408","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"silver","group":"everyday","name":{"zh-CN":"星夜紫罗兰","en":"Starlit Violet"},"description":{"zh-CN":"靛紫 · 冰青","en":"Indigo violet · Ice cyan"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#f4f4f9","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#4a4c9e","accent-bright":"#5b5db0","secondary":"#8dd0db","secondary-ink":"#1f5c68","on-secondary":"#103138","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"band-mygo","group":"band","bandId":1,"name":{"zh-CN":"MyGO!!!!!","en":"MyGO!!!!!"},"description":{"zh-CN":"迷星碧青 · 珊瑚粉","en":"Starlit teal · Coral rose"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#edf6f7","surface":"#fcffff","surface-deep":"#dcebed","accent":"#006d7d","accent-bright":"#0b8191","secondary":"#f29da8","secondary-ink":"#962c41","on-secondary":"#47101c","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"band-avemujica","group":"band","bandId":2,"name":{"zh-CN":"Ave Mujica","en":"Ave Mujica"},"description":{"zh-CN":"月蚀暮紫 · 绯红丝绒","en":"Gothic plum · Velvet crimson"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#f2eff6","surface":"#fdfcff","surface-deep":"#e4dfec","accent":"#4c245e","accent-bright":"#633378","secondary":"#e38fa0","secondary-ink":"#8f223b","on-secondary":"#420d19","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"band-mewtype","group":"band","bandId":3,"name":{"zh-CN":"梦限大MewType","en":"Yumemita"},"description":{"zh-CN":"星梦洋红 · 幻彩薄荷","en":"Cyber magenta · Electric mint"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#fcf1f6","surface":"#fffcfe","surface-deep":"#f2dfe9","accent":"#b51d68","accent-bright":"#cc2c7b","secondary":"#7ce0cc","secondary-ink":"#116355","on-secondary":"#07332b","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"band-millsage","group":"band","bandId":4,"name":{"zh-CN":"millsage","en":"millsage"},"description":{"zh-CN":"鼠尾草绿 · 暮霭薰衣草","en":"Botanical sage · Soft lavender"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#eff7f3","surface":"#fcfffd","surface-deep":"#dfece5","accent":"#286954","accent-bright":"#367d66","secondary":"#bab6eb","secondary-ink":"#46418c","on-secondary":"#1f1c47","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"band-dumbrock","group":"band","bandId":5,"name":{"zh-CN":"一家Dumb Rock!","en":"Ikka Dumb Rock!"},"description":{"zh-CN":"赤焰橙红 · 朝阳金","en":"Blaze vermilion · Sunburst gold"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#fcf3ec","surface":"#fffdfb","surface-deep":"#f0e3d8","accent":"#b33812","accent-bright":"#c74820","secondary":"#f7cd63","secondary-ink":"#754e0b","on-secondary":"#402904","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"night","group":"dark","name":{"zh-CN":"夜间","en":"Night"},"description":{"zh-CN":"曜石蓝灰 · 月光银与暖琥珀","en":"Slate obsidian · Moonlight silver & amber"},"tokens":{"color-scheme":"dark","text":"#eff2f7","text-soft":"#cfd5e0","canvas":"#14171d","surface":"#1c2029","surface-deep":"#262c38","accent":"#aec1eb","accent-bright":"#cad8f7","secondary":"#dfbe92","secondary-ink":"#e8cda8","on-secondary":"#292014","border":"#49505e","muted":"#a5adbc","on-accent":"#161b26","warning":"#d9b578","warning-ink":"#e8cca0","success":"#8ec4a8","success-ink":"#b4dcc7","danger":"#e39ea6","danger-ink":"#f2bfc5","inverse-surface":"#101318","inverse-text":"#f2f4f8","inverse-muted":"#b2b9c7","media-shade":"#090b0f","media-text":"#fff","shadow-color":"#06070a","chart-5":"#b5a8e0"}},{"id":"new-year","group":"occasion","name":{"zh-CN":"新年","en":"New Year"},"description":{"zh-CN":"宣纸朱红 · 鎏金","en":"Rice paper vermilion · Gold"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#faf3ea","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#9e3226","accent-bright":"#b04032","secondary":"#f2ca68","secondary-ink":"#734f16","on-secondary":"#452c08","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"christmas","group":"occasion","name":{"zh-CN":"圣诞","en":"Christmas"},"description":{"zh-CN":"霜松绿 · 冬青红","en":"Frost pine · Holly red"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#eff6f4","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#215c41","accent-bright":"#2f7052","secondary":"#b83b37","secondary-ink":"#962d2a","on-secondary":"#ffffff","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"anniversary","group":"occasion","name":{"zh-CN":"周年","en":"Anniversary"},"description":{"zh-CN":"星夜深蓝 · 香槟金","en":"Starlight navy · Champagne gold"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#f1f4fa","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#244770","accent-bright":"#355b87","secondary":"#f0c762","secondary-ink":"#735318","on-secondary":"#422e0a","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"attribute-red","group":"attribute","attribute":1,"name":{"zh-CN":"红赤","en":"Red"},"description":{"zh-CN":"红赤 · 雾青","en":"Crimson · Mist aqua"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#faf3f5","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#a82c4e","accent-bright":"#bd3e60","secondary":"#80ccd1","secondary-ink":"#225e64","on-secondary":"#10363a","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"attribute-azure","group":"attribute","attribute":2,"name":{"zh-CN":"绀碧","en":"Azure"},"description":{"zh-CN":"绀碧 · 暖杏","en":"Azure · Soft amber"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#f2f6fa","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#245f9c","accent-bright":"#3672b0","secondary":"#f5c47c","secondary-ink":"#754b14","on-secondary":"#422908","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"attribute-jade","group":"attribute","attribute":3,"name":{"zh-CN":"翡翠","en":"Jade"},"description":{"zh-CN":"翡翠 · 樱粉","en":"Jade · Cherry pink"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#f2f8f5","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#1f6e4b","accent-bright":"#2f7f5b","secondary":"#efb0c3","secondary-ink":"#8c3658","on-secondary":"#4c1a2e","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"attribute-gold","group":"attribute","attribute":4,"name":{"zh-CN":"山吹","en":"Golden Yellow"},"description":{"zh-CN":"山吹 · 晴空蓝","en":"Golden ochre · Sky blue"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#faf7ef","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#7d5712","accent-bright":"#91671b","secondary":"#8cbce6","secondary-ink":"#2b5a82","on-secondary":"#153450","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}},{"id":"attribute-violet","group":"attribute","attribute":5,"name":{"zh-CN":"紫苑","en":"Purple"},"description":{"zh-CN":"紫苑 · 嫩绿","en":"Violet · Spring sage"},"tokens":{"color-scheme":"light","text":"#1b1f29","text-soft":"#383e4c","canvas":"#f6f3fa","surface":"#ffffff","surface-deep":"#e6e8ed","accent":"#6d489c","accent-bright":"#7f5ab0","secondary":"#b8d984","secondary-ink":"#4a6121","on-secondary":"#27360f","border":"#cfd3dc","muted":"#5d6370","on-accent":"#fff","warning":"#8a5d22","warning-ink":"#6b4514","success":"#2c694d","success-ink":"#1e543b","danger":"#a63848","danger-ink":"#822533","inverse-surface":"#1e222b","inverse-text":"#f8f9fb","inverse-muted":"#c0c5cf","media-shade":"#0d1016","media-text":"#fff","shadow-color":"#141720","chart-5":"#665b9e"}}],"campaigns":[{"id":"christmas-2026","theme":"christmas","name":{"zh-CN":"圣诞季","en":"Christmas season"},"startsAt":"2026-12-24T00:00:00+08:00","endsAt":"2026-12-27T00:00:00+08:00"},{"id":"new-year-2027","theme":"new-year","name":{"zh-CN":"新年开场","en":"New year opening"},"startsAt":"2027-01-01T00:00:00+08:00","endsAt":"2027-01-04T00:00:00+08:00"}],"copy":{"zh-CN":{"open":"外观","title":"网站外观","close":"关闭外观设置","current":"当前配色","automatic":"跟随活动","automaticDescription":"按活动日程切换，也可在下方固定配色。","following":"跟随活动 · {name}","manual":"已固定配色 · {name}","saved":"已保存到此浏览器。","saveUnavailable":"本次已切换，但此浏览器无法保存配色。","filterLabel":"筛选配色","all":"全部","groups":{"everyday":"日常配色","band":"乐队代表色","attribute":"活动属性","occasion":"节日纪念","dark":"深色模式"}},"en":{"open":"Appearance","title":"Site appearance","close":"Close appearance settings","current":"Current palette","automatic":"Follow events","automaticDescription":"Use the event schedule, or keep a palette below.","following":"Following events · {name}","manual":"Fixed palette · {name}","saved":"Saved in this browser.","saveUnavailable":"Applied for now. This browser could not save your palette.","filterLabel":"Filter palettes","all":"All","groups":{"everyday":"Everyday","band":"Band colors","attribute":"Event attributes","occasion":"Celebrations","dark":"Dark"}}}}, function va(e,i,n,a,r=Date.now()){let t=i.find(s=>s.id===e),p=n.map(s=>({...s,theme:s.theme??(s.attribute==null?void 0:i.find(m=>m.attribute===s.attribute)?.id)})).filter(s=>i.some(m=>m.id===s.theme)),u=t?null:p.filter(s=>Date.parse(s.startsAt)<=r&&r<Date.parse(s.endsAt)).sort((s,m)=>Date.parse(m.startsAt)-Date.parse(s.startsAt))[0]??null,d=t??i.find(s=>s.id===(u?.theme??a)),c=t?[]:p.flatMap(s=>[Date.parse(s.startsAt),Date.parse(s.endsAt)]).filter(s=>s>r);return{preference:t?t.id:"auto",theme:d,campaign:u,nextChangeAt:c.length?Math.min(...c):null}});</script><script>// Inline in both entry shells so browser chrome follows the same canvas palette.
+(() => {
+  const root = document.documentElement;
+  const sync = () => {
+    const meta = document.querySelector('meta[name="theme-color"]');
+    meta?.setAttribute('content', getComputedStyle(root).backgroundColor);
+  };
+  const observer = new MutationObserver(sync);
+  observer.observe(root, {attributes:true, attributeFilter:['style', 'class', 'data-theme', 'data-site-theme']});
+  document.addEventListener('ournotes:shell-dispose', () => observer.disconnect(), {once:true});
+  sync();
+  document.addEventListener('DOMContentLoaded', sync, {once:true});
+  document.addEventListener('astro:page-load', sync);
+})();
+</script><link rel="icon" href="/app/releases/bee83c09548d2587dc372a54/favicon.svg" type="image/svg+xml">
+    <meta property="og:title" content="角色档案 — OtoNote">
+    <meta property="og:description" content="OtoNote 是 BanG Dream! Our Notes 的非官方资料站，提供角色、音乐与配队工具。">
+    
+    <title>角色档案 — OtoNote</title>
+    <style>
+      /* Match the page canvas even before the shared stylesheet arrives. */
+      html { background: var(--theme-canvas); }
+      :is(team-draft-workbench, scoring-research-workbench, event-efficiency-tool):not(.task-workbench) { visibility: hidden; }
+    </style>
+    <script>
+      // Keep a direct comparison available without changing the visible interface.
+      if (new URLSearchParams(window.location.search).get("motion") === "off") {
+        document.documentElement.dataset.motion = "off";
+      }
+      const unavailablePath = new URLSearchParams(window.location.search).get(
+        "unavailable"
+      );
+      if (unavailablePath) {
+        document.documentElement.dataset.unavailablePath = unavailablePath;
+      }
+    </script><script data-page-transition-init="">
+      // Register before first render; keep normal document navigation and script lifecycles.
+      const preparePageTransition = (event) => {
+        if (!event.viewTransition) return;
+        if (document.documentElement.dataset.motion === "off" ||
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          event.viewTransition.skipTransition();
+          return;
+        }
+        if (event.type === "pagereveal") {
+          // Keep this marker for this document: removing it would restart entry animations.
+          document.documentElement.dataset.navigationEntry = "true";
+        }
+      };
+      window.addEventListener("pageswap", preparePageTransition);
+      window.addEventListener("pagereveal", preparePageTransition);
+    </script><script data-transition-preview-init="">
+      (() => {
+        const params = new URLSearchParams(window.location.search);
+        const mode = params.get("transition");
+        if (!["fade", "stage", "book", "beat"].includes(mode)) return;
+        document.documentElement.dataset.transitionPreview = "true";
+        document.documentElement.dataset.pageTransition = mode;
+        document.documentElement.dataset.transitionSpeed = params.get("transition-speed") === "slow" ? "slow" : "normal";
+      })();
+    </script><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-61-4A5L6A6K.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-DTAVJPPG.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-57-5GB7CEFO.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-DP6X74CB.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-56-2HLHRZ5X.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-63-VA6RP72J.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-FZPCS4MI.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-GDYXL7HZ.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-YM5LTHPN.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-CBVDESBY.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-WATJYRWX.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-HOO55WPW.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-YW5CRNAI.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-BXLD2DAL.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-25YXMXOQ.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-PFYOY5MN.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-YS7UZMIF.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-47UEA2VG.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-VEXHYWGW.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-LVYLM54F.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-ZMANMWLP.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-EYMWXECV.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-65-CQ6EDQBB.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-64-EUAPASHQ.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-59-XGUHA2MJ.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-68-RD72S537.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-23-TNCUVXJ7.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-32-7LBCTKQL.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-SMCOC6F7.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-WXXIF2PO.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-62-QPQXWJKQ.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-60-3C6CMD4A.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-58-S3RECXFX.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-70-IGPAYC3T.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/chunks/chunk-JHXDFWEX.js"><link rel="modulepreload" href="/app/releases/bee83c09548d2587dc372a54/scripts/script-21-MPBQ46SP.js"></head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <header class="site-header" data-site-header="">
+      <a class="site-brand" href="/global/zh-CN/" aria-label="OtoNote 首页">
+        <img class="site-brand__mark" src="/app/releases/bee83c09548d2587dc372a54/brand/ournotes-mark.svg" alt="" width="34" height="34">
+        <span class="site-brand__full">OtoNote</span>
+        <span class="site-brand__compact" aria-hidden="true">OtoNote</span>
+
+      </a>
+
+      <nav id="site-navigation" class="site-nav" aria-label="主导航" data-site-nav="">
+        <div class="nav-section nav-my-tools" aria-label="我的工具">
+    <p class="nav-caption"><span data-loading-en="MY TOOLS">我的工具</span></p>
+    <a class="nav-primary nav-tool" href="/global/zh-CN/tools/deck-builder/" data-loading-route="/tools/deck-builder/" title="配队推荐"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7v7H3z M14 4h7v7h-7z M3 15h7v6H3z M14 15h7v6h-7z"></path></svg><span data-loading-en="Team builder">配队推荐</span></a><a class="nav-primary nav-tool" href="/global/zh-CN/tools/song-calculator/" data-loading-route="/tools/song-calculator/" title="估分与选曲"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13 M9 8l11-2 M9 18a3 3 0 1 1-3-3h3 M20 16a3 3 0 1 1-3-3h3"></path></svg><span data-loading-en="Score &amp; songs">估分与选曲</span></a><a class="nav-primary nav-tool" href="/global/zh-CN/tools/event-efficiency/" data-loading-route="/tools/event-efficiency/" title="活动配队"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11h4v9 M10 20V7h4v13 M16 20V3h4v17"></path></svg><span data-loading-en="Event teams">活动配队</span></a><a class="nav-primary nav-tool" href="/global/zh-CN/tools/arena/" data-loading-route="/tools/arena/" title="激奏舞台"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8-4.3-4.1 5.9-.9z"></path></svg><span data-loading-en="Gekisou Arena">激奏舞台</span></a><a class="nav-primary nav-tool" href="/global/zh-CN/tools/song-ranking/" data-loading-route="/tools/song-ranking/" title="歌曲排行榜"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v5a4 4 0 0 1-8 0V3 M8 5H4v2a4 4 0 0 0 4 4 M16 5h4v2a4 4 0 0 1-4 4 M12 12v6 M9 18h6v3H9z"></path></svg><span data-loading-en="Song rankings">歌曲排行榜</span></a>
+  </div>
+  <div class="nav-section nav-browse" aria-label="浏览">
+    <p class="nav-caption"><span data-loading-en="BROWSE">浏览</span></p>
+    <a class="nav-home" href="/global/zh-CN/" data-loading-route="/" title="首页概览"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-7 9 7 M5 9v12h5v-7h4v7h5V9"></path></svg><span data-loading-en="Overview">首页概览</span></a>
+    <div class="nav-group" data-loading-group="events">
+        <a class="nav-primary" href="/global/zh-CN/events/" data-loading-route="/events/" title="活动信息"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4z M8 3v6 M16 3v6 M4 11h16"></path></svg><span data-loading-en="Events">活动信息</span></a>
+        <button class="nav-submenu-toggle" type="button" aria-expanded="false" aria-controls="nav-submenu-events" aria-label="展开导航分组：活动信息" data-nav-submenu-toggle="" data-nav-group-id="events" data-loading-toggle="events"><span aria-hidden="true">+</span></button>
+        <div class="nav-submenu" id="nav-submenu-events" data-nav-submenu="" hidden="" inert=""><a class="" href="/global/zh-CN/arena/" data-loading-route="/arena/"><span data-loading-en="Gekisou Arena">激奏舞台</span></a><a class="" href="/global/zh-CN/recruitment/" data-loading-route="/recruitment/"><span data-loading-en="Recruitment">招募</span></a><a class="" href="/global/zh-CN/missions/" data-loading-route="/missions/"><span data-loading-en="Missions">任务</span></a><a class="" href="/global/zh-CN/rankings/" data-loading-route="/rankings/"><span data-loading-en="Player rankings">玩家排行榜</span></a><a class="" href="/global/zh-CN/rankings/stats/" data-loading-route="/rankings/stats/"><span data-loading-en="Data stats">数据统计</span></a></div>
+      </div><div class="nav-group" data-loading-group="library" data-active="">
+        <a class="nav-primary" href="/global/zh-CN/catalog/" data-loading-route="/catalog/" title="资料浏览"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v15 M12 5C8 2 4 3 3 4v15c3-2 6-1 9 1 3-2 6-3 9-1V4c-3-2-6-1-9 1"></path></svg><span data-loading-en="Browse library">资料浏览</span></a>
+        <button class="nav-submenu-toggle" type="button" aria-expanded="true" aria-controls="nav-submenu-library" aria-label="收起导航分组：资料浏览" data-nav-submenu-toggle="" data-nav-group-id="library" data-loading-toggle="library"><span aria-hidden="true">−</span></button>
+        <div class="nav-submenu" id="nav-submenu-library" data-nav-submenu=""><a class="" href="/global/zh-CN/characters/" data-loading-route="/characters/" aria-current="page"><span data-loading-en="Characters">角色档案</span></a><a class="" href="/global/zh-CN/costumes/" data-loading-route="/costumes/"><span data-loading-en="Costumes">服装图鉴</span></a><a class="" href="/global/zh-CN/cards/members/" data-loading-route="/cards/members/"><span data-loading-en="Member Cards">成员卡</span></a><a class="" href="/global/zh-CN/cards/supports/" data-loading-route="/cards/supports/"><span data-loading-en="Snaps">留影</span></a><a class="" href="/global/zh-CN/database/skills/" data-loading-route="/database/skills/"><span data-loading-en="Skills">技能档案</span></a><a class="" href="/global/zh-CN/database/items/" data-loading-route="/database/items/"><span data-loading-en="Items">道具资料</span></a><a class="" href="/global/zh-CN/database/band-items/" data-loading-route="/database/band-items/"><span data-loading-en="Band Items">乐队道具</span></a><a class="" href="/global/zh-CN/database/global-systems/" data-loading-route="/database/global-systems/"><span data-loading-en="TGW · Studio practice">TGW · 录音室练习</span></a><a class="" href="/global/zh-CN/music/" data-loading-route="/music/"><span data-loading-en="Songs · Scores">歌曲·乐谱</span></a><a class="" href="/global/zh-CN/music/bgm/" data-loading-route="/music/bgm/"><span data-loading-en="BGM Library">BGM 音乐库</span></a><a class="" href="/global/zh-CN/immersive/" data-loading-route="/immersive/"><span data-loading-en="Immersive scenes">沉浸式主页</span></a><a class="" href="/global/zh-CN/comics/" data-loading-route="/comics/"><span data-loading-en="Comics">漫画</span></a><a class="" href="/global/zh-CN/stamps/" data-loading-route="/stamps/"><span data-loading-en="Stamps">表情</span></a><a class="" href="/global/zh-CN/profile-decorations/" data-loading-route="/profile-decorations/"><span data-loading-en="Profile decorations">名片装饰</span></a><a class="" href="/global/zh-CN/stories/main/" data-loading-route="/stories/main/"><span data-loading-en="Band main stories">乐队主线</span></a><a class="" href="/global/zh-CN/stories/extra/" data-loading-route="/stories/extra/"><span data-loading-en="Band extra stories">乐队额外故事</span></a><a class="" href="/global/zh-CN/stories/viewpoint/" data-loading-route="/stories/viewpoint/"><span data-loading-en="Viewpoint stories">视角故事</span></a><a class="" href="/global/zh-CN/stories/friendship/" data-loading-route="/stories/friendship/"><span data-loading-en="Character bond stories">角色羁绊故事</span></a><a class="" href="/global/zh-CN/stories/events/" data-loading-route="/stories/events/"><span data-loading-en="Event stories">活动故事</span></a></div>
+      </div><div class="nav-group" data-loading-group="more-tools">
+        <a class="nav-primary" href="/global/zh-CN/tools/" data-loading-route="/tools/" title="更多工具"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16 M12 4v16 M19 4v16 M2 9h6 M9 15h6 M16 7h6"></path></svg><span data-loading-en="More tools">更多工具</span></a>
+        <button class="nav-submenu-toggle" type="button" aria-expanded="false" aria-controls="nav-submenu-more-tools" aria-label="展开导航分组：更多工具" data-nav-submenu-toggle="" data-nav-group-id="more-tools" data-loading-toggle="more-tools"><span aria-hidden="true">+</span></button>
+        <div class="nav-submenu" id="nav-submenu-more-tools" data-nav-submenu="" hidden="" inert=""><a class="" href="/global/zh-CN/tools/live2d/" data-loading-route="/tools/live2d/"><span data-loading-en="Live2D preview &amp; debugger">Live2D 预览与调试</span></a><a class="" href="/global/zh-CN/tools/ap-grade/" data-loading-route="/tools/ap-grade/"><span data-loading-en="Team AP Forecast">队伍 AP 估分</span></a><a class="" href="/global/zh-CN/tools/gacha-history/" data-loading-route="/tools/gacha-history/"><span data-loading-en="Gacha History">抽卡记录</span></a><a class="" href="/global/zh-CN/my-growth/" data-loading-route="/my-growth/"><span data-loading-en="My progress">我的养成</span></a></div>
+      </div>
+  </div>
+        <script data-nav-state-init="">
+          // Restore saved groups while the navigation is parsed, before first paint.
+          document.querySelectorAll("[data-nav-submenu-toggle]").forEach((button) => {
+            let stored = null;
+            try {
+              stored = window.sessionStorage.getItem(`otonote-sidebar-v2:${button.getAttribute("data-nav-group-id")}`);
+            } catch {
+              // Keep the server-rendered navigation usable without storage.
+            }
+            const expanded = button.closest("[data-active]") !== null || stored === "true";
+            const submenu = document.getElementById(button.getAttribute("aria-controls"));
+            const label = button.closest(".nav-group")?.querySelector(".nav-primary")?.textContent?.trim() ?? "";
+            const english = document.documentElement.lang === "en";
+            button.setAttribute("aria-expanded", String(expanded));
+            button.setAttribute("aria-label", `${expanded ? (english ? "Collapse navigation group: " : "收起导航分组：") : (english ? "Expand navigation group: " : "展开导航分组：")}${label}`);
+            const icon = button.querySelector("span");
+            if (icon) icon.textContent = expanded ? "−" : "+";
+            if (submenu) {
+              submenu.hidden = !expanded;
+              submenu.inert = !expanded;
+            }
+          });
+        </script><div class="nav-bottom">
+          <a href="/global/zh-CN/about/">关于本站</a>
+          <a href="/global/zh-CN/updates/">版本记录</a>
+          <small>OtoNote · GLOBAL</small>
+        </div>
+      </nav>
+
+      <button class="sidebar-collapse" data-sidebar-collapse="" type="button" aria-controls="site-navigation" aria-expanded="true" aria-label="收起侧栏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"></rect><path d="M9 4v16m6-12-3 4 3 4"></path></svg></button>
+      <div class="site-header-lead">
+        <nav class="site-breadcrumb" aria-label="当前位置">
+          <a href="/global/zh-CN/">首页概览</a><span aria-hidden="true">/</span><a href="/global/zh-CN/catalog/">角色·养成资料</a><span aria-hidden="true">/</span><strong aria-current="page">角色档案</strong>
+        </nav>
+        
+      </div>
+
+      <div class="site-header-hub">
+          <nav class="global-hub-bar" data-global-workspace-dock="" aria-label="账号同步、卡库与歌单">
+  <div class="global-hub-bar__desktop">
+    <button type="button" class="global-hub-bar__btn" data-workspace-quick-open="team" aria-haspopup="dialog" aria-expanded="false" aria-label="打开养成与队伍" title="养成与队伍">
+      <svg viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+        <rect x="2.2" y="3.2" width="10" height="12.2" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.5"></rect>
+        <path d="M5.8 2h7.8a1.8 1.8 0 0 1 1.8 1.8v10.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+      </svg>
+      <span>卡库</span>
+      <span class="global-hub-bar__count" data-workspace-dock-cards="" hidden="">0</span>
+    </button>
+    <button type="button" class="global-hub-bar__btn" data-workspace-quick-open="playlist" aria-haspopup="dialog" aria-expanded="false" aria-label="打开我的歌单" title="我的歌单">
+      <svg viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+        <path d="M3.2 4.5h6.5M3.2 8.5h6.5M3.2 12.5h4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+        <circle cx="13.2" cy="12.2" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+        <path d="M15.2 12.2V4.8l-2.8.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+      <span>歌单</span>
+      <span class="global-hub-bar__count" data-workspace-dock-playlists="" hidden="">0</span>
+    </button>
+    <button type="button" class="global-hub-bar__btn global-hub-bar__btn--account" data-workspace-quick-open="account" data-account-hub-open="" aria-haspopup="dialog" aria-expanded="false" aria-label="打开账号同步中心" title="账号同步中心">
+      <svg viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+        <circle cx="9" cy="6.1" r="2.7" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+        <path d="M4.2 14.8a4.8 4.8 0 0 1 9.6 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+      </svg>
+      <span>账号同步</span>
+    </button>
+  </div>
+
+  <button type="button" class="global-hub-mobile-btn" data-workspace-quick-open="mobile-hub" aria-haspopup="menu" aria-expanded="false" aria-label="账号同步、卡库与歌单" title="账号 / 卡库 / 歌单">
+    <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+      <circle cx="10" cy="6.6" r="3" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+      <path d="M4.6 16.2a5.4 5.4 0 0 1 10.8 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+    </svg>
+    <span class="global-hub-mobile-dot" data-workspace-dock-dot="" hidden="" aria-hidden="true"></span>
+  </button>
+
+  <div class="global-hub-popover" data-workspace-mobile-menu="" role="menu" hidden="">
+    <button type="button" class="global-hub-popover__item" role="menuitem" data-workspace-quick-open="account">
+      <svg viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+        <circle cx="9" cy="6.1" r="2.7" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+        <path d="M4.2 14.8a4.8 4.8 0 0 1 9.6 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+      </svg>
+      <span>账号同步中心</span>
+    </button>
+    <button type="button" class="global-hub-popover__item" role="menuitem" data-workspace-quick-open="team">
+      <svg viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+        <rect x="2.2" y="3.2" width="10" height="12.2" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.5"></rect>
+        <path d="M5.8 2h7.8a1.8 1.8 0 0 1 1.8 1.8v10.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+      </svg>
+      <span>养成与队伍</span>
+      <span class="global-hub-bar__count" data-workspace-dock-cards="" hidden="">0</span>
+    </button>
+    <button type="button" class="global-hub-popover__item" role="menuitem" data-workspace-quick-open="playlist">
+      <svg viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+        <path d="M3.2 4.5h6.5M3.2 8.5h6.5M3.2 12.5h4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+        <circle cx="13.2" cy="12.2" r="2" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+        <path d="M15.2 12.2V4.8l-2.8.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+      <span>我的歌单</span>
+      <span class="global-hub-bar__count" data-workspace-dock-playlists="" hidden="">0</span>
+    </button>
+  </div>
+</nav>
+
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-61-4A5L6A6K.js"></script>
+        </div>
+
+      <global-search data-index-url="/global/zh-CN/search-index.json" data-release-id="global-prod-remote-1-3-0-102-2f6b8331-46c64316-942eb22fedbb47397a5153774cdbfe3e-c9a655407c6ce" data-route-prefix="/global/zh-CN" class="global-search">
+  <script type="application/json" data-search-labels="">{"title":"全局搜索","description":"从一个名字，找到相关的歌曲、卡牌与故事。","placeholder":"搜索名称、角色、乐队或编号…","close":"关闭搜索","clear":"清空关键词","all":"全部","filter":"搜索分类","results":"搜索结果","loading":"正在准备搜索…","error":"暂时无法加载搜索内容","errorHint":"请检查网络连接，再试一次。","retry":"重新加载","empty":"想找些什么？","emptyHint":"支持名称、别名和编号，也可以用空格组合多个关键词。","suggestions":"试试搜索","noResults":"没有找到匹配内容","noResultsHint":"试试缩短关键词，或换一个名称、别名。","otherTypes":"其他分类还有 {count} 条结果。","showAll":"查看全部分类","summary":"找到 {total} 条结果","partial":"已显示 {shown} / {total} 条结果","ready":"搜索歌曲、角色、卡牌、剧情、道具与技能","more":"加载更多结果","choose":"选择","open":"打开","dismiss":"关闭","composing":"正在输入…","types":{"music":"歌曲","character":"角色","member_card":"成员卡","support_card":"留影","story":"剧情","item":"道具","skill":"技能"}}</script><button type="button" class="global-search-trigger" aria-label="全局搜索" aria-haspopup="dialog" data-search-open="">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg>
+    <strong>全局搜索</strong><kbd data-search-shortcut="" aria-hidden="true">⌘ K</kbd>
+  </button>
+  <dialog class="global-search-dialog" data-search-dialog="" aria-labelledby="global-search-title">
+    <div class="global-search-frame">
+      <header class="global-search-heading">
+        <div><span class="global-search-eyebrow">OTONOTE / SEARCH</span><h2 id="global-search-title">全局搜索</h2><p>从一个名字，找到相关的歌曲、卡牌与故事。</p></div>
+        <button type="button" class="global-search-close" data-search-close="" aria-label="关闭搜索"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
+      </header>
+      <div class="global-search-input">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        <input type="search" placeholder="搜索名称、角色、乐队或编号…" aria-label="搜索名称、角色、乐队或编号…" aria-controls="global-search-results" autocomplete="off" spellcheck="false" maxlength="160" data-search-input="">
+        <button type="button" data-search-clear="" aria-label="清空关键词" hidden="">×</button>
+      </div>
+      <div class="global-search-types" role="group" aria-label="搜索分类">
+        <button type="button" data-search-type="all" aria-pressed="true"><span>全部</span><small data-type-count="" aria-hidden="true"></small></button><button type="button" data-search-type="music" aria-pressed="false"><span>歌曲</span><small data-type-count="" aria-hidden="true"></small></button><button type="button" data-search-type="character" aria-pressed="false"><span>角色</span><small data-type-count="" aria-hidden="true"></small></button><button type="button" data-search-type="member_card" aria-pressed="false"><span>成员卡</span><small data-type-count="" aria-hidden="true"></small></button><button type="button" data-search-type="support_card" aria-pressed="false"><span>留影</span><small data-type-count="" aria-hidden="true"></small></button><button type="button" data-search-type="story" aria-pressed="false"><span>剧情</span><small data-type-count="" aria-hidden="true"></small></button><button type="button" data-search-type="item" aria-pressed="false"><span>道具</span><small data-type-count="" aria-hidden="true"></small></button><button type="button" data-search-type="skill" aria-pressed="false"><span>技能</span><small data-type-count="" aria-hidden="true"></small></button>
+      </div>
+      <div class="global-search-summary" role="status" data-search-summary="">搜索歌曲、角色、卡牌、剧情、道具与技能</div>
+      <div class="global-search-content" data-search-content="">
+        <div class="global-search-state" data-search-state="">
+          <span class="global-search-state-icon" aria-hidden="true"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg></span>
+          <h3 data-search-state-title="">想找些什么？</h3><p data-search-state-hint="">支持名称、别名和编号，也可以用空格组合多个关键词。</p>
+          <button type="button" data-search-retry="" hidden="">重新加载</button>
+          <button type="button" data-search-all="" hidden="">查看全部分类</button>
+          <div class="global-search-suggestions" data-search-suggestions="" hidden=""><span>试试搜索</span><div data-search-suggestion-buttons=""></div></div>
+        </div>
+        <nav id="global-search-results" class="global-search-results" aria-label="搜索结果" data-search-results="" hidden=""></nav>
+        <button type="button" class="global-search-more" data-search-more="" hidden="">加载更多结果<span aria-hidden="true">↓</span></button>
+      </div>
+      <footer class="global-search-footer"><span><kbd>↑</kbd><kbd>↓</kbd> 选择<kbd>↵</kbd> 打开</span><span><kbd>Esc</kbd> 关闭</span></footer>
+    </div>
+  </dialog>
+</global-search>
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-57-5GB7CEFO.js"></script>
+      <button class="theme-picker-trigger" type="button" data-theme-picker-open="" aria-haspopup="dialog" aria-controls="theme-picker-dialog" aria-label="网站外观" title="网站外观"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.2a2.3 2.3 0 0 0 1.7-3.8 1.3 1.3 0 0 1 1-2.2H18a3 3 0 0 0 3-3 9 9 0 0 0-9-9Z"></path><circle cx="7.5" cy="10" r=".9"></circle><circle cx="11" cy="6.8" r=".9"></circle><circle cx="16" cy="8" r=".9"></circle><circle cx="6.8" cy="14.5" r=".9"></circle></svg><span class="theme-picker-trigger__label">外观</span></button>
+    <dialog class="theme-picker-dialog" id="theme-picker-dialog" data-theme-picker-panel="" aria-labelledby="theme-picker-title">
+      <header class="theme-picker-heading">
+        <div><h2 id="theme-picker-title"><span>网站外观</span></h2><p><span>当前配色</span><span aria-hidden="true"> · </span><span data-theme-current="">原版</span></p></div>
+        <button class="theme-picker-close" type="button" data-theme-picker-close="" aria-label="关闭外观设置" title="关闭外观设置"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
+      </header>
+      <div class="theme-picker-filters" role="group" aria-label="筛选配色" data-theme-filters="">
+        <button type="button" data-theme-filter="all" aria-pressed="true"><span>全部</span></button>
+        <button type="button" data-theme-filter="everyday" aria-pressed="false"><span>日常配色</span></button><button type="button" data-theme-filter="band" aria-pressed="false"><span>乐队代表色</span></button><button type="button" data-theme-filter="attribute" aria-pressed="false"><span>活动属性</span></button><button type="button" data-theme-filter="occasion" aria-pressed="false"><span>节日纪念</span></button><button type="button" data-theme-filter="dark" aria-pressed="false"><span>深色模式</span></button>
+      </div>
+      <div class="theme-picker-body">
+        <button class="theme-picker-auto" type="button" data-theme-choice="auto" aria-pressed="false">
+          <span class="theme-picker-auto__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M8 3v4m8-4v4M4 10h16m-11 4h2m2 0h2m-6 3h2"></path></svg></span>
+          <span class="theme-picker-auto__copy"><span class="theme-picker-auto__name">跟随活动</span><span class="theme-picker-auto__description">按活动日程切换，也可在下方固定配色。</span></span>
+          <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+        </button>
+        <section class="theme-picker-group" data-theme-group="everyday" aria-labelledby="theme-picker-everyday"><h3 id="theme-picker-everyday"><span>日常配色</span></h3><div class="theme-picker-grid"><button class="theme-picker-card" type="button" data-theme-choice="classic" aria-pressed="true">
+      <span class="theme-picker-preview" data-preview-theme="classic" style="--preview-canvas:#f4f2ed;--preview-surface:#fffefb;--preview-accent:#842c57;--preview-secondary:#79aec2;--preview-text:#141720" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>原版</span></span><span class="theme-picker-card__description">温润纸白 · 莓红与雾蓝</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="paper" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="paper" style="--preview-canvas:#f3f5f8;--preview-surface:#ffffff;--preview-accent:#2e5a9e;--preview-secondary:#f2b59b;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>晴空纸韵</span></span><span class="theme-picker-card__description">钴蓝 · 柔桃</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="apricot" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="apricot" style="--preview-canvas:#f2f7f6;--preview-surface:#ffffff;--preview-accent:#0f6b64;--preview-secondary:#f0be7a;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>海盐薄荷</span></span><span class="theme-picker-card__description">松青 · 暖杏</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="silver" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="silver" style="--preview-canvas:#f4f4f9;--preview-surface:#ffffff;--preview-accent:#4a4c9e;--preview-secondary:#8dd0db;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>星夜紫罗兰</span></span><span class="theme-picker-card__description">靛紫 · 冰青</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button></div></section><section class="theme-picker-group" data-theme-group="band" aria-labelledby="theme-picker-band"><h3 id="theme-picker-band"><span>乐队代表色</span></h3><div class="theme-picker-grid"><button class="theme-picker-card" type="button" data-theme-choice="band-mygo" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="band-mygo" style="--preview-canvas:#edf6f7;--preview-surface:#fcffff;--preview-accent:#006d7d;--preview-secondary:#f29da8;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>MyGO!!!!!</span></span><span class="theme-picker-card__description">迷星碧青 · 珊瑚粉</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="band-avemujica" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="band-avemujica" style="--preview-canvas:#f2eff6;--preview-surface:#fdfcff;--preview-accent:#4c245e;--preview-secondary:#e38fa0;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>Ave Mujica</span></span><span class="theme-picker-card__description">月蚀暮紫 · 绯红丝绒</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="band-mewtype" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="band-mewtype" style="--preview-canvas:#fcf1f6;--preview-surface:#fffcfe;--preview-accent:#b51d68;--preview-secondary:#7ce0cc;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>梦限大MewType</span></span><span class="theme-picker-card__description">星梦洋红 · 幻彩薄荷</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="band-millsage" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="band-millsage" style="--preview-canvas:#eff7f3;--preview-surface:#fcfffd;--preview-accent:#286954;--preview-secondary:#bab6eb;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>millsage</span></span><span class="theme-picker-card__description">鼠尾草绿 · 暮霭薰衣草</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="band-dumbrock" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="band-dumbrock" style="--preview-canvas:#fcf3ec;--preview-surface:#fffdfb;--preview-accent:#b33812;--preview-secondary:#f7cd63;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>一家Dumb Rock!</span></span><span class="theme-picker-card__description">赤焰橙红 · 朝阳金</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button></div></section><section class="theme-picker-group" data-theme-group="attribute" aria-labelledby="theme-picker-attribute"><h3 id="theme-picker-attribute"><span>活动属性</span></h3><div class="theme-picker-grid"><button class="theme-picker-card" type="button" data-theme-choice="attribute-red" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="attribute-red" style="--preview-canvas:#faf3f5;--preview-surface:#ffffff;--preview-accent:#a82c4e;--preview-secondary:#80ccd1;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>红赤</span></span><span class="theme-picker-card__description">红赤 · 雾青</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="attribute-azure" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="attribute-azure" style="--preview-canvas:#f2f6fa;--preview-surface:#ffffff;--preview-accent:#245f9c;--preview-secondary:#f5c47c;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>绀碧</span></span><span class="theme-picker-card__description">绀碧 · 暖杏</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="attribute-jade" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="attribute-jade" style="--preview-canvas:#f2f8f5;--preview-surface:#ffffff;--preview-accent:#1f6e4b;--preview-secondary:#efb0c3;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>翡翠</span></span><span class="theme-picker-card__description">翡翠 · 樱粉</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="attribute-gold" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="attribute-gold" style="--preview-canvas:#faf7ef;--preview-surface:#ffffff;--preview-accent:#7d5712;--preview-secondary:#8cbce6;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>山吹</span></span><span class="theme-picker-card__description">山吹 · 晴空蓝</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="attribute-violet" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="attribute-violet" style="--preview-canvas:#f6f3fa;--preview-surface:#ffffff;--preview-accent:#6d489c;--preview-secondary:#b8d984;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>紫苑</span></span><span class="theme-picker-card__description">紫苑 · 嫩绿</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button></div></section><section class="theme-picker-group" data-theme-group="occasion" aria-labelledby="theme-picker-occasion"><h3 id="theme-picker-occasion"><span>节日纪念</span></h3><div class="theme-picker-grid"><button class="theme-picker-card" type="button" data-theme-choice="new-year" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="new-year" style="--preview-canvas:#faf3ea;--preview-surface:#ffffff;--preview-accent:#9e3226;--preview-secondary:#f2ca68;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>新年</span></span><span class="theme-picker-card__description">宣纸朱红 · 鎏金</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="christmas" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="christmas" style="--preview-canvas:#eff6f4;--preview-surface:#ffffff;--preview-accent:#215c41;--preview-secondary:#b83b37;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>圣诞</span></span><span class="theme-picker-card__description">霜松绿 · 冬青红</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button><button class="theme-picker-card" type="button" data-theme-choice="anniversary" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="anniversary" style="--preview-canvas:#f1f4fa;--preview-surface:#ffffff;--preview-accent:#244770;--preview-secondary:#f0c762;--preview-text:#1b1f29" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>周年</span></span><span class="theme-picker-card__description">星夜深蓝 · 香槟金</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button></div></section><section class="theme-picker-group" data-theme-group="dark" aria-labelledby="theme-picker-dark"><h3 id="theme-picker-dark"><span>深色模式</span></h3><div class="theme-picker-grid"><button class="theme-picker-card" type="button" data-theme-choice="night" aria-pressed="false">
+      <span class="theme-picker-preview" data-preview-theme="night" style="--preview-canvas:#14171d;--preview-surface:#1c2029;--preview-accent:#aec1eb;--preview-secondary:#dfbe92;--preview-text:#eff2f7" aria-hidden="true">
+        <span class="theme-picker-preview__nav"><b>O</b><i></i><i></i><i></i></span>
+        <span class="theme-picker-preview__content"><span class="theme-picker-preview__header">OtoNote</span><span class="theme-picker-preview__panels"><i></i><i></i></span></span>
+      </span>
+      <span class="theme-picker-card__copy"><span class="theme-picker-card__name"><span>夜间</span></span><span class="theme-picker-card__description">曜石蓝灰 · 月光银与暖琥珀</span></span>
+      <span class="theme-picker-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 4 8-8"></path></svg></span>
+    </button></div></section>
+      </div>
+      <footer class="theme-picker-footer"><p data-theme-status="" role="status"><span>已固定配色 · 原版</span></p><p data-theme-storage-status="" aria-live="polite" aria-atomic="true"></p></footer>
+    </dialog>
+
+      <details class="context-switcher">
+  <summary aria-label="切换服务器与语言">
+    <span>国际服 · 未选区服</span>
+    <strong>简体中文</strong>
+  </summary>
+  <div class="context-switcher__panel">
+    <section aria-labelledby="region-switcher-label">
+      <small id="region-switcher-label">游戏区服</small>
+      <div class="context-switcher__options">
+        <a href="/jp/zh-CN/characters/?server=jp" data-game-server="jp">
+              日服
+            </a><a href="/global/zh-CN/characters/?server=global-hmt" data-game-server="global-hmt">
+              港澳台
+            </a><a href="/global/zh-CN/characters/?server=global-kr" data-game-server="global-kr">
+              韩服
+            </a><a href="/global/zh-CN/characters/?server=global-en" data-game-server="global-en">
+              EN
+            </a>
+      </div>
+    </section>
+    <section aria-labelledby="locale-switcher-label">
+      <small id="locale-switcher-label">语言 / LOCALE</small>
+      <div class="context-switcher__options">
+        <a href="/global/en/characters/" lang="en">
+              English
+            </a><a href="/global/zh-CN/characters/" lang="zh-CN" aria-current="true">
+              简体中文
+            </a>
+      </div>
+    </section>
+  </div>
+</details>
+
+<script data-server-label-init="">(function g(a,B){let r=location.pathname.match(/^\/(jp|global)\//)?.[1]??"global",l=new URLSearchParams(location.search),t=l.get("server");if(!l.has("server")){try{t=localStorage.getItem(`ournotes:server:${r}`)}catch{}r==="jp"&&(t="jp")}let u=B.find(e=>e.id===t&&e.region===r),c=a.documentElement.lang==="en";for(let e of a.querySelectorAll(".context-switcher")){let E=e.querySelector("summary > span");E&&(E.textContent=u?c?u.englishLabel:u.label:c?"Global \xB7 Select server":"\u56FD\u9645\u670D \xB7 \u672A\u9009\u533A\u670D");for(let i of e.querySelectorAll("[data-game-server]"))u&&i.dataset.gameServer===u.id?i.setAttribute("aria-current","true"):i.removeAttribute("aria-current")}})(document,[{"id":"jp","region":"jp","label":"日服","englishLabel":"Japan"},{"id":"global-hmt","region":"global","label":"港澳台","englishLabel":"Hong Kong / Macao / Taiwan"},{"id":"global-kr","region":"global","label":"韩服","englishLabel":"Korea"},{"id":"global-en","region":"global","label":"EN","englishLabel":"EN"}]);</script><script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-56-2HLHRZ5X.js"></script>
+
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="site-navigation" data-nav-toggle="">
+        <span></span><span></span>
+      </button>
+
+    </header>
+    <button class="nav-backdrop" data-nav-backdrop="" tabindex="-1" aria-label="关闭导航" hidden=""></button>
+
+    <aside class="availability-notice" data-availability-notice="" hidden="">
+      <strong>该条目在目标服务器中不可用</strong>
+      <small>已转到目标语言目录，原条目路径如下：</small>
+      <span data-unavailable-path=""></span>
+    </aside>
+
+    <dialog class="account-hub-dialog" data-account-hub-dialog="" aria-labelledby="account-hub-title">
+  <header class="account-hub-heading">
+    <div class="ws-heading-main">
+      <h2 id="account-hub-title">账号同步中心</h2>
+      <div class="ws-sheet-switch" role="tablist" aria-label="切换个人面板">
+        <button type="button" role="tab" aria-selected="true">账号同步</button>
+        <button type="button" role="tab" aria-selected="false" data-hub-switch="team">养成与队伍</button>
+        <button type="button" role="tab" aria-selected="false" data-hub-switch="playlist">我的歌单</button>
+      </div>
+    </div>
+    <button type="button" class="ui-icon-btn" data-account-hub-close="" aria-label="关闭" title="关闭">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+        <path d="M4 4 12 12M12 4 4 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+      </svg>
+    </button>
+  </header>
+
+  <div class="account-hub-body">
+    <div class="account-hub-col">
+      <section class="account-hub-card account-hub-card--surface" aria-label="游戏账号同步">
+        <div class="account-hub-server-row">
+          <span class="account-hub-server-pill" data-hub-server-pill="" data-state="checking">
+            <i class="account-hub-server-dot" aria-hidden="true"></i>
+            <span data-hub-server-label="">正在识别区服…</span>
+          </span>
+          <button type="button" class="ui-btn-soft" data-hub-recheck="">重新检查</button>
+        </div>
+        <p class="account-hub-service-status" data-hub-service-status="" role="status" aria-live="polite">
+          正在检查网页同步服务…
+        </p>
+
+        <form data-hub-form="">
+          <div class="account-hub-services" role="group" aria-label="选择本次同步功能">
+            <label class="account-hub-service-option" data-hub-service-row="growth">
+                <input type="checkbox" value="growth" data-hub-service="growth" checked="">
+                <strong>卡库与养成档案</strong>
+                <small data-hub-service-hint="growth">成员卡、留影、乐器、角色评级与 TGW（预览确认后保存，全站共用）</small>
+              </label><label class="account-hub-service-option" data-hub-service-row="gacha">
+                <input type="checkbox" value="gacha" data-hub-service="gacha" checked="">
+                <strong>抽卡记录查询</strong>
+                <small data-hub-service-hint="gacha">本次官方返回记录（仅存页面会话内存，刷新或离开后清空）</small>
+              </label><label class="account-hub-service-option" data-hub-service-row="arena">
+                <input type="checkbox" value="arena" data-hub-service="arena">
+                <strong>激奏舞台本人排名</strong>
+                <small data-hub-service-hint="arena">仅查询当前选定的激奏舞台赛季与乐队排名</small>
+              </label>
+          </div>
+
+          <fieldset class="account-hub-fields" data-hub-fields="" disabled="">
+            <div class="account-hub-form-grid">
+              <label>
+                BHK 账号邮箱
+                <input type="email" name="account" autocomplete="off" required="" maxlength="320" data-hub-account="" placeholder="输入 BHK 邮箱">
+              </label>
+              <label>
+                <span>密码</span>
+                <input type="password" name="credential" autocomplete="off" required="" maxlength="4096" data-hub-password="" placeholder="输入账号密码">
+              </label>
+            </div>
+            <div class="account-hub-form-actions">
+              <button type="submit" class="ui-btn-primary" data-hub-submit="">登录并同步已选功能</button>
+              <details class="ui-tip-disclosure" data-tip-align="left">
+                <summary aria-label="安全与登录说明">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <circle cx="8" cy="8" r="6.2"></circle><path d="M8 7.2v4M8 4.8v.6" stroke-linecap="round"></path>
+                  </svg>
+                  <span>隐私说明</span>
+                </summary>
+                <div class="ui-tip-body">
+                  <p>支持港澳台、EN 与韩服 BHK 邮箱账号，不支持未接入的 Google 直接授权。</p>
+                  <p>账号密码仅在本次同步瞬间直连认证，不保存密码、令牌或会话状态；登录可能使当前游戏在线会话下线。</p>
+                  <div class="account-hub-privacy-foot">
+                    <a href="#" role="button" class="ui-btn-soft account-hub-privacy-close" data-hub-privacy-close="">关闭说明</a>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </fieldset>
+        </form>
+
+        <p class="account-hub-status-bar" data-hub-status="" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+
+    <div class="account-hub-col">
+      <section class="account-hub-card" aria-label="同步结果与导入选项">
+        <h3>同步结果预览</h3>
+        <p data-hub-results-empty="">
+          在左侧勾选需要同步的功能并一次登录，读取到的养成、抽卡记录或舞台排名会显示在这里。
+        </p>
+
+        <article class="account-hub-result-item" data-hub-result-growth="" hidden="">
+          <header>
+            <h4>卡库与养成预览</h4>
+            <span class="ui-pill">待确认写入</span>
+          </header>
+          <p data-hub-growth-summary=""></p>
+          <div class="account-hub-result-actions">
+            <button type="button" class="ui-btn-primary" data-hub-growth-save="">保存为当前养成</button>
+            <button type="button" class="ui-btn-soft" data-hub-growth-download="">下载备份 JSON</button>
+            <button type="button" class="ui-btn-soft" data-hub-growth-undo="" hidden="">撤销上次保存</button>
+          </div>
+        </article>
+
+        <article class="account-hub-result-item" data-hub-result-gacha="" hidden="">
+          <header>
+            <h4>抽卡记录已读取</h4>
+            <span class="ui-pill">仅内存暂存</span>
+          </header>
+          <p data-hub-gacha-summary=""></p>
+          <div class="account-hub-result-actions">
+            <a class="ui-btn-primary" href="/global/zh-CN/tools/gacha-history/" data-hub-gacha-open="">
+              立即查看抽卡报告
+            </a>
+          </div>
+        </article>
+
+        <article class="account-hub-result-item" data-hub-result-arena="" hidden="">
+          <header>
+            <h4>激奏舞台个人排名</h4>
+            <span class="ui-pill">即时结果</span>
+          </header>
+          <p data-hub-arena-summary=""></p>
+        </article>
+
+        <h3>本地备份与截图导入</h3>
+        <div class="account-hub-alt-grid">
+          <div class="account-hub-alt-row">
+            <div>
+              <strong>导入养成 JSON 备份</strong>
+              <small>选择已导出的养成 JSON，仅在浏览器本地预览写入。</small>
+            </div>
+            <label class="ui-btn-soft account-hub-file-btn">
+              <span>选择文件</span>
+              <input type="file" accept=".json,application/json" data-hub-json-file="">
+            </label>
+          </div>
+          <div class="account-hub-alt-row">
+            <div>
+              <strong>开源本地导出工具</strong>
+              <small>本地读取并导出 JSON 后回到此处导入，密码不经过网站。</small>
+            </div>
+            <a class="ui-btn-soft" href="/global/zh-CN/tools/account-export/">下载与说明</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</dialog>
+
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-63-VA6RP72J.js"></script><div data-team-workspace-shell="">
+  <template data-team-inventory-import-template="">
+    <section class="tw-inventory-import-workbench">
+      <section class="tw-inventory-login-panel" hidden=""><header><h3>账号登录</h3><button type="button" data-inventory-login-close="" aria-label="关闭账号登录">×</button></header><details class="inventory-import-panel account-growth account-growth--standalone" data-account-growth="" open="">
+  <summary>登录与导入 <span>统一账号同步或读取 JSON 备份</span></summary>
+  <p class="inventory-help">从游戏读取成员卡、留影、乐器、角色评级和 TGW，预览确认后保存，各工具共用。</p>
+  <div class="growth-import-methods">
+  <section class="growth-import-method">
+  <h3>账号在线同步</h3>
+  <p class="inventory-help">前往统一「账号同步中心」登录 BHK 邮箱账号（港澳台、EN、韩服），一次登录即可选择同步卡库养成、抽卡记录与舞台排名。</p>
+  <div class="inventory-toolbar">
+    <button type="button" class="growth-primary" data-account-hub-open="" data-account-hub-services="growth" aria-haspopup="dialog">打开账号同步中心</button>
+  </div>
+  </section>
+  <section class="growth-import-method" hidden="">
+  <h3>导入 JSON 备份</h3>
+  <p class="inventory-help">使用已保存的养成文件恢复档案。文件仅在当前浏览器解析，不上传服务器。</p>
+  <div class="inventory-toolbar">
+    <label>导入养成 JSON<input type="file" accept=".json,application/json" data-growth-file=""></label>
+    <a href="/global/zh-CN/tools/account-export/" data-growth-tool-link="">开源／本地工具</a>
+  </div>
+  <p class="inventory-help">也可使用本地工具读取游戏养成，再导入这里。</p>
+  </section>
+  </div>
+  <p role="status" aria-live="polite" data-growth-status="">同步并保存后将自动更新当前卡库与养成。</p>
+  <div data-growth-preview="" class="inventory-preview" hidden=""></div>
+  <div class="inventory-toolbar" data-growth-actions="" hidden="">
+    <button type="button" class="growth-primary" data-growth-apply="" disabled="">保存为当前养成</button>
+    <button type="button" data-growth-download="" disabled="">下载预览 JSON</button>
+    <button type="button" data-growth-undo="" disabled="">撤销此次养成导入</button>
+  </div>
+</details></section>
+      <dialog class="screenshot-import" data-screenshot-dialog="" aria-labelledby="tw-screenshot-import-heading">
+  <header><div><p class="screenshot-eyebrow">我的卡库</p><h2 id="tw-screenshot-import-heading" tabindex="-1">从游戏截图导入</h2></div><button type="button" data-shot-close="" aria-label="关闭截图导入">×</button></header>
+  <p data-shot-context=""></p>
+  <p class="screenshot-help">图片只在此浏览器内处理。自动定位横屏列表中不同列数的卡牌，请保留至少两列完整卡牌；不完整的卡牌会跳过。请先核对结果，再保存到卡库。</p>
+  <div class="screenshot-preparation" data-shot-preparation="" aria-live="polite">
+    <strong data-shot-preparation-title="">正在准备识别工具</strong>
+    <div class="screenshot-preparation-steps"><span data-shot-stage="cards">卡面引擎<small>等待准备</small></span><span data-shot-stage="index">卡库索引<small>等待准备</small></span><span data-shot-stage="numbers">数字识别<small>等待准备</small></span></div>
+    <progress data-shot-progress="" max="1" aria-label="当前准备阶段进度"></progress>
+    <small data-shot-preparation-label="">准备期间可以选择截图</small>
+    <button type="button" data-shot-retry="" hidden="">重新准备</button>
+  </div>
+  <label class="screenshot-upload">选择游戏截图<span>可多选 · 自动判断角色等级、角色特训或留影</span><input data-shot-files="" type="file" accept="image/png,image/jpeg,image/webp" multiple=""></label>
+  <p class="screenshot-help">角色卡的等级页与特训页可一起选择，同卡信息会合并。新角色卡两种技能默认 1 级；已有卡技能保留原值。</p>
+  <div data-shot-queue="" class="screenshot-queue"></div>
+  <div class="screenshot-controls"><button type="button" data-shot-run="" class="growth-primary" disabled="">开始识别</button><button type="button" data-shot-stop="" hidden="">取消识别</button><button type="button" data-shot-clear="">清空</button></div>
+  <p data-shot-status="" role="status" aria-live="polite"></p>
+  <section data-shot-review="" hidden="">
+    <details data-shot-matches=""><summary>核对截图与卡牌匹配</summary><div data-shot-observations="" class="screenshot-observations"></div></details>
+    <div class="screenshot-review-heading"><h3>合并后养成</h3><button type="button" data-shot-max="">勾选角色卡技能一键满级</button><button type="button" data-shot-reset-skills="">恢复技能默认值</button></div>
+    <p class="screenshot-help">勾选想导入的卡。未读出的字段会保留已有值；新卡缺少等级或阶数时，请手动补齐。数值冲突需要确认。</p>
+    <div data-shot-merged="" class="screenshot-merged"></div>
+    <p data-shot-errors="" role="status"></p>
+  </section>
+  <footer><button type="button" data-shot-apply="" class="growth-primary" disabled="">确认合并到卡库</button><button type="button" data-shot-close="">取消</button></footer>
+</dialog>
+    </section>
+  </template>
+  <button type="button" class="tw-launcher" data-team-workspace-open="" hidden="" aria-haspopup="dialog" aria-expanded="false">养成与队伍</button>
+  <dialog class="tw-panel" data-team-workspace-panel="" aria-labelledby="tw-title">
+    <header class="tw-heading">
+      <div class="ws-heading-main">
+        <h2 id="tw-title">养成与队伍</h2>
+        <div class="ws-sheet-switch" role="tablist" aria-label="切换个人面板">
+          <button type="button" role="tab" aria-selected="false" data-switch-to-account="">账号同步</button>
+          <button type="button" role="tab" aria-selected="true">养成与队伍</button>
+          <button type="button" role="tab" aria-selected="false" data-switch-to-playlist="">我的歌单</button>
+        </div>
+      </div>
+      <button type="button" class="ui-icon-btn" data-team-workspace-close="" aria-label="关闭">
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 4 12 12M12 4 4 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+      </button>
+    </header>
+    <div class="tw-body" data-team-workspace-body=""><div class="tw-loading" role="status"><p>正在读取养成与队伍…</p><small>优先复用本页已加载的卡片资料，等待时也可以关闭。</small><div class="tw-loading-track" aria-hidden="true"></div><div class="tw-loading-cards" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div></div>
+  </dialog>
+</div>
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-65-CQ6EDQBB.js"></script><div data-playlist-workspace-host=""></div>
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-64-EUAPASHQ.js"></script>
+    <main id="main-content" data-page-kind="module" tabindex="-1">
+      
+      <aside class="game-service-notice content-shell" data-game-service-notice="" data-locale="zh-CN" role="status" aria-live="polite" hidden="">
+  <div class="game-service-notice__surface">
+    <svg class="game-service-notice__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>
+    <div class="game-service-notice__rows" data-game-service-rows=""></div>
+  </div>
+</aside>
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-59-XGUHA2MJ.js"></script>
+      <h1 class="sr-only">角色档案</h1>
+      
+
+  <section class="catalog-section character-directory">
+    <div class="content-shell">
+      <script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-68-RD72S537.js"></script><script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-23-TNCUVXJ7.js"></script><catalog-browser data-noun="个角色档案" data-filter-scope="true">
+  <form class="catalog-controls" data-filter-form="">
+    <label class="search-control">
+      <span class="visually-hidden">搜索 角色档案</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="6.5"></circle>
+        <path d="m16 16 4 4"></path>
+      </svg>
+      <input type="search" name="q" placeholder="搜索角色名称、别名或档案编号…" autocomplete="off" data-search-input="">
+    </label>
+    <filter-drawer class="filter-panel filter-panel--drawer" data-result-noun="个角色档案">
+  <button class="filter-drawer-trigger" type="button" data-drawer-open="" aria-haspopup="dialog" aria-expanded="false" aria-controls="filter-drawer-41141748-4f4d-4cd6-bb78-d1da8f531a6c">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h7m4 0h5M4 17h3m4 0h9"></path><circle cx="13" cy="7" r="2"></circle><circle cx="9" cy="17" r="2"></circle></svg>
+    <span>筛选</span><b data-panel-count="" hidden="">0</b>
+  </button>
+  <dialog id="filter-drawer-41141748-4f4d-4cd6-bb78-d1da8f531a6c" class="filter-drawer-dialog" aria-labelledby="filter-drawer-41141748-4f4d-4cd6-bb78-d1da8f531a6c-title" aria-describedby="filter-drawer-41141748-4f4d-4cd6-bb78-d1da8f531a6c-hint">
+    <header class="filter-drawer-header">
+      <div><h2 id="filter-drawer-41141748-4f4d-4cd6-bb78-d1da8f531a6c-title">筛选角色档案</h2><p id="filter-drawer-41141748-4f4d-4cd6-bb78-d1da8f531a6c-hint">按条件查找，结果即时更新</p></div>
+      <button class="filter-drawer-close" type="button" data-drawer-close="" aria-label="关闭筛选" autofocus="">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+      </button>
+    </header>
+    <div class="filter-panel-body filter-drawer-body">
+      <div class="facet-controls">
+        <fieldset class="facet-group" data-facet-menu="band">
+  <legend>乐队<strong data-facet-selected-count="">全部</strong></legend>
+  <div class="facet-group-body">
+    
+    <div class="facet-option-list">
+      <label class="facet-check filter-icon-only" data-facet-option="" data-option-label="mygo!!!!!" title="MyGO!!!!!">
+          <input type="checkbox" name="band" value="band-1" aria-label="MyGO!!!!!" data-facet="band">
+          <span class="filter-option-content">
+            <img class="filter-option-icon filter-option-icon--round" src="/content/static/1221c48d0b3d88f5a17f092e/public/images/filter-bands/band-1.png" data-fallback-icon="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-a58f313e4b.webp" alt="" loading="lazy">
+            <span class="visually-hidden">MyGO!!!!!</span>
+          </span>
+          <b data-facet-count="">0</b>
+        </label><label class="facet-check filter-icon-only" data-facet-option="" data-option-label="ave mujica" title="Ave Mujica">
+          <input type="checkbox" name="band" value="band-2" aria-label="Ave Mujica" data-facet="band">
+          <span class="filter-option-content">
+            <img class="filter-option-icon filter-option-icon--round" src="/content/static/1221c48d0b3d88f5a17f092e/public/images/filter-bands/band-2.png" data-fallback-icon="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-343d3b3e7d.webp" alt="" loading="lazy">
+            <span class="visually-hidden">Ave Mujica</span>
+          </span>
+          <b data-facet-count="">0</b>
+        </label><label class="facet-check filter-icon-only" data-facet-option="" data-option-label="梦限大mewtype" title="梦限大MewType">
+          <input type="checkbox" name="band" value="band-3" aria-label="梦限大MewType" data-facet="band">
+          <span class="filter-option-content">
+            <img class="filter-option-icon filter-option-icon--round" src="/content/static/1221c48d0b3d88f5a17f092e/public/images/filter-bands/band-3.png" data-fallback-icon="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-e36e12fd2f.webp" alt="" loading="lazy">
+            <span class="visually-hidden">梦限大MewType</span>
+          </span>
+          <b data-facet-count="">0</b>
+        </label><label class="facet-check filter-icon-only" data-facet-option="" data-option-label="millsage" title="millsage">
+          <input type="checkbox" name="band" value="band-4" aria-label="millsage" data-facet="band">
+          <span class="filter-option-content">
+            <img class="filter-option-icon filter-option-icon--round" src="/content/static/1221c48d0b3d88f5a17f092e/public/images/filter-bands/band-4.png" data-fallback-icon="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-84480d25b3.webp" alt="" loading="lazy">
+            <span class="visually-hidden">millsage</span>
+          </span>
+          <b data-facet-count="">0</b>
+        </label><label class="facet-check filter-icon-only" data-facet-option="" data-option-label="一家dumb rock!" title="一家Dumb Rock!">
+          <input type="checkbox" name="band" value="band-5" aria-label="一家Dumb Rock!" data-facet="band">
+          <span class="filter-option-content">
+            <img class="filter-option-icon filter-option-icon--round" src="/content/static/1221c48d0b3d88f5a17f092e/public/images/filter-bands/band-5.png" data-fallback-icon="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-4d57690660.webp" alt="" loading="lazy">
+            <span class="visually-hidden">一家Dumb Rock!</span>
+          </span>
+          <b data-facet-count="">0</b>
+        </label>
+    </div>
+    <button type="button" class="facet-clear-group" data-clear-facet="band">重置</button>
+  </div>
+</fieldset>
+        <label>
+        <span>排序</span>
+        <select name="sort" data-sort="">
+          <option value="asc">编号升序</option>
+          <option value="desc">编号降序</option>
+        </select>
+      </label>
+      </div>
+    </div>
+    <footer class="filter-drawer-footer">
+      <button type="button" class="filter-drawer-reset" data-drawer-reset="">清除筛选</button>
+      <button type="button" class="filter-drawer-results" data-drawer-close="">
+        <span>查看</span>
+        <span data-drawer-result="" aria-live="polite" aria-atomic="true">27 个角色档案</span>
+        <span aria-hidden="true">→</span>
+      </button>
+    </footer>
+  </dialog>
+</filter-drawer>
+
+
+  </form>
+
+  <div class="active-filter-chips" data-active-filter-chips="" hidden=""></div>
+
+  <div class="result-bar" aria-live="polite">
+    <span><b data-result-count="" data-filter-count="">27</b> 个角色档案</span>
+    <button type="button" data-clear-filters="" data-filter-reset="">清除筛选</button>
+  </div>
+
+  <section class="character-band-group" data-catalog-group="" style="--band-color: #3388BB" aria-labelledby="band-1-heading">
+            <header class="character-band-heading">
+              <h2 id="band-1-heading"><span class="band-mark band-mark--compact" style="--band-color:#3388BB">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-a58f313e4b.webp" alt="">
+    <span>MyGO!!!!!</span>
+  </span></h2>
+              <span>5 MEMBERS</span>
+            </header>
+            <div class="catalog-grid character-grid">
+              <article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="高松灯 高松 燈 Tomori Takamatsu 高松燈 灯 燈 Tomori character-1 MyGO!!!!!" data-status="identified" data-band="band-1" data-label="000001">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-1/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6c393c5abd-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6c393c5abd-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="eager" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6c393c5abd-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6c393c5abd-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6c393c5abd-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6c393c5abd-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="高松灯 查看档案" width="270" height="740" loading="eager" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6c393c5abd-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6c393c5abd-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">TER-1</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-1" style="--band-color:#3388BB" aria-label="MyGO!!!!!" title="MyGO!!!!!">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-a58f313e4b.webp" alt="">
+    <span class="visually-hidden">MyGO!!!!!</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-1/">高松灯</a></h2>
+    <p>
+      <span title="Vo.">Vo.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-1/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="千早爱音 千早 愛音 Anon Chihaya 千早愛音 爱音 愛音 Anon character-2 MyGO!!!!!" data-status="identified" data-band="band-1" data-label="000002">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-2/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-53d59235f8-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-53d59235f8-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="eager" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-53d59235f8-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-53d59235f8-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-53d59235f8-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-53d59235f8-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="千早爱音 查看档案" width="270" height="740" loading="eager" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-53d59235f8-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-53d59235f8-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">TER-2</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-1" style="--band-color:#3388BB" aria-label="MyGO!!!!!" title="MyGO!!!!!">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-a58f313e4b.webp" alt="">
+    <span class="visually-hidden">MyGO!!!!!</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-2/">千早爱音</a></h2>
+    <p>
+      <span title="Gt.">Gt.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-2/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="要乐奈 要 楽奈 Rāna Kaname 要樂奈 乐奈 楽奈 Rāna 樂奈 character-3 MyGO!!!!!" data-status="identified" data-band="band-1" data-label="000003">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-3/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6d764a256e-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6d764a256e-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="eager" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6d764a256e-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6d764a256e-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6d764a256e-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6d764a256e-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="要乐奈 查看档案" width="270" height="740" loading="eager" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6d764a256e-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6d764a256e-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">TER-3</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-1" style="--band-color:#3388BB" aria-label="MyGO!!!!!" title="MyGO!!!!!">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-a58f313e4b.webp" alt="">
+    <span class="visually-hidden">MyGO!!!!!</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-3/">要乐奈</a></h2>
+    <p>
+      <span title="Gt.">Gt.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-3/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="长崎爽世 長崎 そよ Soyo Nagasaki 長崎爽世 爽世 そよ Soyo character-4 MyGO!!!!!" data-status="identified" data-band="band-1" data-label="000004">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-4/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-341602671e-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-341602671e-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="eager" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-341602671e-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-341602671e-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-341602671e-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-341602671e-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="长崎爽世 查看档案" width="270" height="740" loading="eager" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-341602671e-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-341602671e-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">TER-4</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-1" style="--band-color:#3388BB" aria-label="MyGO!!!!!" title="MyGO!!!!!">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-a58f313e4b.webp" alt="">
+    <span class="visually-hidden">MyGO!!!!!</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-4/">长崎爽世</a></h2>
+    <p>
+      <span title="Ba.">Ba.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-4/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="椎名立希 椎名 立希 Taki Shiina 立希 Taki character-5 MyGO!!!!!" data-status="identified" data-band="band-1" data-label="000005">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-5/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3bac9b2f5a-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3bac9b2f5a-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3bac9b2f5a-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3bac9b2f5a-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3bac9b2f5a-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3bac9b2f5a-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="椎名立希 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3bac9b2f5a-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3bac9b2f5a-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">TER-5</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-1" style="--band-color:#3388BB" aria-label="MyGO!!!!!" title="MyGO!!!!!">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-a58f313e4b.webp" alt="">
+    <span class="visually-hidden">MyGO!!!!!</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-5/">椎名立希</a></h2>
+    <p>
+      <span title="Dr.">Dr.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-5/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article>
+            </div>
+          </section><section class="character-band-group" data-catalog-group="" style="--band-color: #881144" aria-labelledby="band-2-heading">
+            <header class="character-band-heading">
+              <h2 id="band-2-heading"><span class="band-mark band-mark--compact" style="--band-color:#881144">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-343d3b3e7d.webp" alt="">
+    <span>Ave Mujica</span>
+  </span></h2>
+              <span>5 MEMBERS</span>
+            </header>
+            <div class="catalog-grid character-grid">
+              <article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-long" data-search="Doloris / 三角初华 ドロリス / 三角 初華 Doloris / Uika Misumi Doloris / 三角初華 初华 初華 Uika character-6 Ave Mujica" data-status="identified" data-band="band-2" data-label="000006">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-6/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-94e37d7267-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-94e37d7267-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-94e37d7267-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-94e37d7267-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-94e37d7267-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-94e37d7267-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="Doloris / 三角初华 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-94e37d7267-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-94e37d7267-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">TER-6</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-2" style="--band-color:#881144" aria-label="Ave Mujica" title="Ave Mujica">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-343d3b3e7d.webp" alt="">
+    <span class="visually-hidden">Ave Mujica</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-6/">Doloris / 三角初华</a></h2>
+    <p>
+      <span title="Gt.&amp;Vo.">Gt.&amp;Vo.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-6/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="Mortis / 若叶睦 モーティス / 若葉 睦 Mortis / Mutsumi Wakaba Mortis / 若葉睦 睦 Mutsumi character-7 Ave Mujica" data-status="identified" data-band="band-2" data-label="000007">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-7/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-846b4c412b-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-846b4c412b-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-846b4c412b-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-846b4c412b-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-846b4c412b-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-846b4c412b-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="Mortis / 若叶睦 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-846b4c412b-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-846b4c412b-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">TER-7</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-2" style="--band-color:#881144" aria-label="Ave Mujica" title="Ave Mujica">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-343d3b3e7d.webp" alt="">
+    <span class="visually-hidden">Ave Mujica</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-7/">Mortis / 若叶睦</a></h2>
+    <p>
+      <span title="Gt.">Gt.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-7/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-long" data-search="Timoris / 八幡海铃 ティモリス / 八幡 海鈴 Timoris / Umiri Yahata Timoris / 八幡海鈴 海铃 海鈴 Umiri character-8 Ave Mujica" data-status="identified" data-band="band-2" data-label="000008">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-8/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-0f94383fe3-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-0f94383fe3-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-0f94383fe3-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-0f94383fe3-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-0f94383fe3-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-0f94383fe3-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="Timoris / 八幡海铃 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-0f94383fe3-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-0f94383fe3-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">TER-8</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-2" style="--band-color:#881144" aria-label="Ave Mujica" title="Ave Mujica">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-343d3b3e7d.webp" alt="">
+    <span class="visually-hidden">Ave Mujica</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-8/">Timoris / 八幡海铃</a></h2>
+    <p>
+      <span title="Ba.">Ba.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-8/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-long" data-search="Amoris / 祐天寺若麦 アモーリス / 祐天寺 にゃむ Amoris / Nyamu Yūtenji Amoris / 祐天寺若麥 若麦 にゃむ Nyamu 若麥 character-9 Ave Mujica" data-status="identified" data-band="band-2" data-label="000009">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-9/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-8b152987a5-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-8b152987a5-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-8b152987a5-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-8b152987a5-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-8b152987a5-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-8b152987a5-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="Amoris / 祐天寺若麦 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-8b152987a5-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-8b152987a5-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">TER-9</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-2" style="--band-color:#881144" aria-label="Ave Mujica" title="Ave Mujica">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-343d3b3e7d.webp" alt="">
+    <span class="visually-hidden">Ave Mujica</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-9/">Amoris / 祐天寺若麦</a></h2>
+    <p>
+      <span title="Dr.">Dr.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-9/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-long" data-search="Oblivionis / 丰川祥子 オブリビオニス / 豊川 祥子 Oblivionis / Sakiko Togawa Oblivionis / 豐川祥子 祥子 Sakiko character-10 Ave Mujica" data-status="identified" data-band="band-2" data-label="000010">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-10/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-441e559df1-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-441e559df1-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-441e559df1-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-441e559df1-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-441e559df1-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-441e559df1-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="Oblivionis / 丰川祥子 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-441e559df1-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-441e559df1-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-10</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-2" style="--band-color:#881144" aria-label="Ave Mujica" title="Ave Mujica">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-343d3b3e7d.webp" alt="">
+    <span class="visually-hidden">Ave Mujica</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-10/">Oblivionis / 丰川祥子</a></h2>
+    <p>
+      <span title="Key.">Key.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-10/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article>
+            </div>
+          </section><section class="character-band-group" data-catalog-group="" style="--band-color: #FF7788" aria-labelledby="band-3-heading">
+            <header class="character-band-heading">
+              <h2 id="band-3-heading"><span class="band-mark band-mark--compact" style="--band-color:#FF7788">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-e36e12fd2f.webp" alt="">
+    <span>梦限大MewType</span>
+  </span></h2>
+              <span>5 MEMBERS</span>
+            </header>
+            <div class="catalog-grid character-grid">
+              <article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="仲町阿拉蕾 仲町 あられ Arale Nakamachi 阿拉蕾 あられ Arale character-11 梦限大MewType" data-status="identified" data-band="band-3" data-label="000011">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-11/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74c13cd3c3-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74c13cd3c3-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74c13cd3c3-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74c13cd3c3-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74c13cd3c3-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74c13cd3c3-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="仲町阿拉蕾 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74c13cd3c3-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74c13cd3c3-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-11</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-3" style="--band-color:#FF7788" aria-label="梦限大MewType" title="梦限大MewType">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-e36e12fd2f.webp" alt="">
+    <span class="visually-hidden">梦限大MewType</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-11/">仲町阿拉蕾</a></h2>
+    <p>
+      <span title="Vo.">Vo.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-11/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="宫永野乃花 宮永 ののか Nonoka Miyanaga 宮永野乃花 野乃花 ののか Nonoka character-12 梦限大MewType" data-status="identified" data-band="band-3" data-label="000012">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-12/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-049a60fa4f-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-049a60fa4f-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-049a60fa4f-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-049a60fa4f-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-049a60fa4f-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-049a60fa4f-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="宫永野乃花 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-049a60fa4f-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-049a60fa4f-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-12</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-3" style="--band-color:#FF7788" aria-label="梦限大MewType" title="梦限大MewType">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-e36e12fd2f.webp" alt="">
+    <span class="visually-hidden">梦限大MewType</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-12/">宫永野乃花</a></h2>
+    <p>
+      <span title="Gt.">Gt.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-12/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="峰月律 峰月 律 Ritsu Minetsuki 律 Ritsu character-13 梦限大MewType" data-status="identified" data-band="band-3" data-label="000013">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-13/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d8f883d8f0-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d8f883d8f0-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d8f883d8f0-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d8f883d8f0-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d8f883d8f0-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d8f883d8f0-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="峰月律 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d8f883d8f0-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d8f883d8f0-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-13</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-3" style="--band-color:#FF7788" aria-label="梦限大MewType" title="梦限大MewType">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-e36e12fd2f.webp" alt="">
+    <span class="visually-hidden">梦限大MewType</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-13/">峰月律</a></h2>
+    <p>
+      <span title="Gt.">Gt.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-13/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="藤都子 藤 都子 Miyako Fuji 都子 Miyako character-14 梦限大MewType" data-status="identified" data-band="band-3" data-label="000014">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-14/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-f0b55355fe-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-f0b55355fe-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-f0b55355fe-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-f0b55355fe-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-f0b55355fe-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-f0b55355fe-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="藤都子 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-f0b55355fe-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-f0b55355fe-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-14</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-3" style="--band-color:#FF7788" aria-label="梦限大MewType" title="梦限大MewType">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-e36e12fd2f.webp" alt="">
+    <span class="visually-hidden">梦限大MewType</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-14/">藤都子</a></h2>
+    <p>
+      <span title="Key.">Key.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-14/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="千石由乃 千石 ユノ Yuno Sengoku 由乃 ユノ Yuno character-15 梦限大MewType" data-status="identified" data-band="band-3" data-label="000015">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-15/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74296dbe7f-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74296dbe7f-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74296dbe7f-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74296dbe7f-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74296dbe7f-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74296dbe7f-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="千石由乃 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74296dbe7f-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-74296dbe7f-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-15</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-3" style="--band-color:#FF7788" aria-label="梦限大MewType" title="梦限大MewType">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-e36e12fd2f.webp" alt="">
+    <span class="visually-hidden">梦限大MewType</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-15/">千石由乃</a></h2>
+    <p>
+      <span title="DJ&amp;Mp.">DJ&amp;Mp.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-15/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article>
+            </div>
+          </section><section class="character-band-group" data-catalog-group="" style="--band-color: #AA22EE" aria-labelledby="band-4-heading">
+            <header class="character-band-heading">
+              <h2 id="band-4-heading"><span class="band-mark band-mark--compact" style="--band-color:#AA22EE">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-84480d25b3.webp" alt="">
+    <span>millsage</span>
+  </span></h2>
+              <span>7 MEMBERS</span>
+            </header>
+            <div class="catalog-grid character-grid">
+              <article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="汐见萤 汐見 蛍 Hotaru Shiomi 汐見螢 萤 蛍 Hotaru 螢 character-16 millsage" data-status="identified" data-band="band-4" data-label="000016">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-16/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3cfe1aacfc-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3cfe1aacfc-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3cfe1aacfc-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3cfe1aacfc-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3cfe1aacfc-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3cfe1aacfc-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="汐见萤 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3cfe1aacfc-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-3cfe1aacfc-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-16</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-4" style="--band-color:#AA22EE" aria-label="millsage" title="millsage">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-84480d25b3.webp" alt="">
+    <span class="visually-hidden">millsage</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-16/">汐见萤</a></h2>
+    <p>
+      <span title="Key.&amp;Vo.">Key.&amp;Vo.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-16/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="伊泽枣 伊沢 なつめ Natsume Izawa 伊澤棗 枣 なつめ Natsume 棗 character-17 millsage" data-status="identified" data-band="band-4" data-label="000017">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-17/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-587ad68285-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-587ad68285-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-587ad68285-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-587ad68285-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-587ad68285-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-587ad68285-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="伊泽枣 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-587ad68285-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-587ad68285-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-17</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-4" style="--band-color:#AA22EE" aria-label="millsage" title="millsage">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-84480d25b3.webp" alt="">
+    <span class="visually-hidden">millsage</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-17/">伊泽枣</a></h2>
+    <p>
+      <span title="Gt.">Gt.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-17/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="琴平凪 琴平 凪 Nagi Kotohira 凪 Nagi character-18 millsage" data-status="identified" data-band="band-4" data-label="000018">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-18/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d7bda3fee3-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d7bda3fee3-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d7bda3fee3-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d7bda3fee3-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d7bda3fee3-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d7bda3fee3-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="琴平凪 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d7bda3fee3-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-d7bda3fee3-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-18</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-4" style="--band-color:#AA22EE" aria-label="millsage" title="millsage">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-84480d25b3.webp" alt="">
+    <span class="visually-hidden">millsage</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-18/">琴平凪</a></h2>
+    <p>
+      <span title="Gt.">Gt.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-18/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="滨崎茉幌 浜崎 まほろ Mahoro Hamasaki 濱崎茉幌 茉幌 まほろ Mahoro character-19 millsage" data-status="identified" data-band="band-4" data-label="000019">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-19/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-1ccc8d105a-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-1ccc8d105a-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-1ccc8d105a-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-1ccc8d105a-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-1ccc8d105a-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-1ccc8d105a-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="滨崎茉幌 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-1ccc8d105a-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-1ccc8d105a-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-19</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-4" style="--band-color:#AA22EE" aria-label="millsage" title="millsage">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-84480d25b3.webp" alt="">
+    <span class="visually-hidden">millsage</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-19/">滨崎茉幌</a></h2>
+    <p>
+      <span title="Ba.">Ba.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-19/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="和泉朋花 和泉 朋花 Houka Izumi 朋花 Houka character-20 millsage" data-status="identified" data-band="band-4" data-label="000020">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-20/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4da2d71ec0-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4da2d71ec0-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4da2d71ec0-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4da2d71ec0-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4da2d71ec0-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4da2d71ec0-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="和泉朋花 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4da2d71ec0-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4da2d71ec0-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-20</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-4" style="--band-color:#AA22EE" aria-label="millsage" title="millsage">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-84480d25b3.webp" alt="">
+    <span class="visually-hidden">millsage</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-20/">和泉朋花</a></h2>
+    <p>
+      <span title="Dr.">Dr.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-20/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="泽海奏多 沢海 奏多 Kanata Sawami 澤海奏多 奏多 Kanata character-1001 millsage" data-status="missing_asset" data-band="band-4" data-label="001001">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-1001/">
+    <span class="media-missing">预览待生成</span>
+    <span class="archive-index">-1001</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-missing_asset status-tag--dot-only" title="资源缺失">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">资源缺失</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-4" style="--band-color:#AA22EE" aria-label="millsage" title="millsage">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-84480d25b3.webp" alt="">
+    <span class="visually-hidden">millsage</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-1001/">泽海奏多</a></h2>
+    <p>
+      <span title="Key.">Key.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-1001/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="沢海 奏多 奏多 Kanata Sawami jp--character-1001 millsage" data-status="missing_asset" data-band="band-4" data-label="001001">
+  <a class="tile-media portrait-media" href="/jp/zh-CN/characters/character-1001/">
+    <span class="media-missing">预览待生成</span>
+    <span class="archive-index">-1001</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-missing_asset status-tag--dot-only" title="资源缺失">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">资源缺失</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-4" style="--band-color:#AA22EE" aria-label="millsage" title="millsage">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-84480d25b3.webp" alt="">
+    <span class="visually-hidden">millsage</span>
+  </a>
+    </div>
+    <h2><a href="/jp/zh-CN/characters/character-1001/">沢海 奏多</a></h2>
+    <p>
+      <span title="Key.">Key.</span>
+      <a class="tile-arrow" href="/jp/zh-CN/characters/character-1001/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article>
+            </div>
+          </section><section class="character-band-group" data-catalog-group="" style="--band-color: #FFAA33" aria-labelledby="band-5-heading">
+            <header class="character-band-heading">
+              <h2 id="band-5-heading"><span class="band-mark band-mark--compact" style="--band-color:#FFAA33">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-4d57690660.webp" alt="">
+    <span>一家Dumb Rock!</span>
+  </span></h2>
+              <span>5 MEMBERS</span>
+            </header>
+            <div class="catalog-grid character-grid">
+              <article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="须贺蕾叶 須賀 蕾叶 Raika Suga 須賀蕾葉 蕾叶 Raika 蕾葉 character-21 一家Dumb Rock!" data-status="identified" data-band="band-5" data-label="000021">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-21/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-64ca8e02ad-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-64ca8e02ad-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-64ca8e02ad-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-64ca8e02ad-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-64ca8e02ad-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-64ca8e02ad-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="须贺蕾叶 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-64ca8e02ad-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-64ca8e02ad-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-21</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-5" style="--band-color:#FFAA33" aria-label="一家Dumb Rock!" title="一家Dumb Rock!">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-4d57690660.webp" alt="">
+    <span class="visually-hidden">一家Dumb Rock!</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-21/">须贺蕾叶</a></h2>
+    <p>
+      <span title="Gt.&amp;Vo.">Gt.&amp;Vo.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-21/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="马桥心玖 馬橋 心玖 Miku Mahashi 馬橋心玖 心玖 Miku character-22 一家Dumb Rock!" data-status="identified" data-band="band-5" data-label="000022">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-22/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-36aecd45d8-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-36aecd45d8-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-36aecd45d8-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-36aecd45d8-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-36aecd45d8-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-36aecd45d8-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="马桥心玖 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-36aecd45d8-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-36aecd45d8-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-22</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-5" style="--band-color:#FFAA33" aria-label="一家Dumb Rock!" title="一家Dumb Rock!">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-4d57690660.webp" alt="">
+    <span class="visually-hidden">一家Dumb Rock!</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-22/">马桥心玖</a></h2>
+    <p>
+      <span title="Gt.&amp;Vo.">Gt.&amp;Vo.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-22/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="矢仓蓬咲 矢倉 蓬咲 Yomogi Yakura 矢倉蓬咲 蓬咲 Yomogi character-23 一家Dumb Rock!" data-status="identified" data-band="band-5" data-label="000023">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-23/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4fd8cd63a1-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4fd8cd63a1-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4fd8cd63a1-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4fd8cd63a1-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4fd8cd63a1-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4fd8cd63a1-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="矢仓蓬咲 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4fd8cd63a1-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-4fd8cd63a1-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-23</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-5" style="--band-color:#FFAA33" aria-label="一家Dumb Rock!" title="一家Dumb Rock!">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-4d57690660.webp" alt="">
+    <span class="visually-hidden">一家Dumb Rock!</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-23/">矢仓蓬咲</a></h2>
+    <p>
+      <span title="Ba.">Ba.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-23/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="梅里千樱梨 梅里 ちえり Chieri Umezato 梅里千櫻梨 千樱梨 ちえり Chieri 千櫻梨 character-24 一家Dumb Rock!" data-status="identified" data-band="band-5" data-label="000024">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-24/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-de0ae8a310-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-de0ae8a310-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-de0ae8a310-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-de0ae8a310-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-de0ae8a310-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-de0ae8a310-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="梅里千樱梨 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-de0ae8a310-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-de0ae8a310-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-24</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-5" style="--band-color:#FFAA33" aria-label="一家Dumb Rock!" title="一家Dumb Rock!">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-4d57690660.webp" alt="">
+    <span class="visually-hidden">一家Dumb Rock!</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-24/">梅里千樱梨</a></h2>
+    <p>
+      <span title="Dr.">Dr.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-24/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article><article class="catalog-tile character-tile compact-catalog-tile catalog-item tile-title-regular" data-search="四宫宁月 四宮 寧月 Shizuku Shinomiya 四宮寧月 宁月 寧月 Shizuku character-25 一家Dumb Rock!" data-status="identified" data-band="band-5" data-label="000025">
+  <a class="tile-media portrait-media" href="/global/zh-CN/characters/character-25/">
+    <div class="image-stage image-stage--portrait tile-image-stage">
+  <div class="image-stage__ambient" aria-hidden="true">
+    <img data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6da81c5cde-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6da81c5cde-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6da81c5cde-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6da81c5cde-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+  </div>
+  <img class="image-stage__subject image-fit--portrait" data-src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6da81c5cde-270w.webp" data-srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6da81c5cde-270w.webp 270w" data-sizes="(max-width: 620px) 50vw, 320px" alt="四宫宁月 查看档案" width="270" height="740" loading="lazy" decoding="async" fetchpriority="auto" src="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6da81c5cde-270w.webp" srcset="/content/releases/9a023903fc7a74888cc611db/public/media/responsive/asset-6da81c5cde-270w.webp 270w" sizes="(max-width: 620px) 50vw, 320px">
+
+
+</div>
+    <span class="archive-index">ER-25</span>
+  </a>
+  <div class="tile-body">
+    <span class="status-tag status-identified status-tag--dot-only" title="已识别">
+  <i aria-hidden="true"></i>
+  <span class="visually-hidden">已识别</span>
+</span>
+    <div class="tile-icon-row">
+      <a class="band-mark band-mark--compact band-mark--icon-only" href="/global/zh-CN/characters/?band=band-5" style="--band-color:#FFAA33" aria-label="一家Dumb Rock!" title="一家Dumb Rock!">
+    <img src="/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-4d57690660.webp" alt="">
+    <span class="visually-hidden">一家Dumb Rock!</span>
+  </a>
+    </div>
+    <h2><a href="/global/zh-CN/characters/character-25/">四宫宁月</a></h2>
+    <p>
+      <span title="Key.">Key.</span>
+      <a class="tile-arrow" href="/global/zh-CN/characters/character-25/" aria-label="查看档案">→</a>
+    </p>
+  </div>
+</article>
+            </div>
+          </section>
+
+  
+
+  <div class="empty-state" data-empty-state="" hidden="">
+    <span>NO MATCH</span>
+    <h2>当前条件没有匹配结果。</h2>
+    <p>尝试清除一个筛选条件，或使用档案编号搜索。</p>
+    <button type="button" data-clear-filters="">显示全部角色档案</button>
+  </div>
+</catalog-browser>
+
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-32-7LBCTKQL.js"></script>
+    </div>
+  </section>
+
+    </main>
+    <site-calendar data-language="zh" data-region="global" data-base="/global/zh-CN/">
+  <button type="button" class="site-calendar-tab" data-calendar-open="" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-calendar-panel" aria-label="打开日历" title="日历">
+    <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12.5" rx="2.2"></rect><path d="M3 8.5h14M7 2.8v3.2M13 2.8v3.2"></path></svg>
+    <span class="site-calendar-tab__label">日历</span>
+  </button>
+  <section class="site-calendar-panel ui-sheet" id="site-calendar-panel" role="dialog" aria-modal="false" aria-label="日历" data-calendar-panel="" hidden=""></section>
+</site-calendar>
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-62-QPQXWJKQ.js"></script>
+    <aside class="site-notifications" data-site-notifications="" aria-label="网站通知" hidden="">
+  <div class="site-notice-dock" data-site-notice-dock="" hidden="">
+    <div class="site-notifications-collapsed" data-site-notifications-collapsed="" hidden="">
+    <button type="button" class="site-notifications-launcher" data-site-notifications-open="" aria-controls="site-notifications-panel" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9 M10 21h4"></path></svg>
+      <span data-site-notifications-summary="">网站公告</span><span class="site-notifications-count" data-site-notifications-count=""></span>
+    </button>
+    <button type="button" class="site-notifications-dismiss-collapsed" data-site-notifications-dismiss-collapsed="" aria-label="关闭普通公告" title="关闭普通公告" hidden="">×</button>
+    </div>
+    <section class="site-notifications-panel" id="site-notifications-panel" data-site-notifications-panel="" aria-label="网站公告">
+      <button type="button" class="site-notifications-minimize" data-site-notifications-minimize="" aria-label="收起公告" title="收起公告">−</button>
+      <div class="site-notifications-content" data-site-notice-list="" aria-live="polite"></div>
+    </section>
+  </div>
+  <div class="site-update" data-site-update="" role="status" hidden="">
+    <span class="site-update-label">更新</span>
+    <button type="button" class="site-update-copy notification-ticker" data-site-update-details="" data-notification-ticker="" aria-haspopup="dialog" title="查看完整更新提示"><span class="notification-track" data-notification-track=""><span data-site-update-message=""></span></span></button>
+    <div class="site-update-actions">
+      <button type="button" data-site-refresh="" aria-label="刷新页面" title="刷新页面"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8a8 8 0 1 0 .5 6M20 3v5h-5"></path></svg></button>
+      <button type="button" data-site-update-later="" aria-label="稍后提醒" title="稍后提醒"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"></path></svg></button>
+    </div>
+  </div>
+  <dialog class="site-notification-dialog" data-site-notification-dialog="" aria-labelledby="site-notification-title">
+    <div class="site-notification-dialog-heading"><span data-site-notification-kind=""></span><button type="button" data-site-notification-close="" aria-label="关闭详情">×</button></div>
+    <h2 id="site-notification-title" data-site-notification-title=""></h2>
+    <p data-site-notification-body=""></p>
+    <a data-site-notification-link="" hidden="">查看详情 →</a>
+  </dialog>
+</aside>
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-60-3C6CMD4A.js"></script>
+    <span id="page-content-ready" hidden="" aria-hidden="true"></span>
+
+    <aside class="transition-preview" aria-label="模块过渡效果对比">
+  <div class="transition-preview__heading">
+    <strong>切换之间</strong><span>过渡效果对比</span>
+    <button type="button" data-transition-exit="" aria-label="退出过渡效果对比">退出对比 ×</button>
+  </div>
+  <div class="transition-preview__modes" role="group" aria-label="选择过渡效果">
+    <button type="button" data-transition-mode="fade" aria-pressed="false">原版淡入</button><button type="button" data-transition-mode="stage" aria-pressed="false">舞台换幕</button><button type="button" data-transition-mode="book" aria-pressed="false">资料册翻页</button><button type="button" data-transition-mode="beat" aria-pressed="false">节拍切片</button>
+  </div>
+  <div class="transition-preview__footer">
+    <p data-transition-description="" aria-live="polite">选择效果，再点击侧栏或右侧入口</p>
+    <label><input type="checkbox" data-transition-slow="">慢速观察</label>
+    <a href="/global/zh-CN/music/" data-transition-next="">切换到音乐<span aria-hidden="true"> →</span></a>
+  </div>
+  <p class="transition-preview__notice" data-transition-notice="" hidden=""></p>
+</aside>
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-58-S3RECXFX.js"></script>
+
+    <script type="application/json" data-filter-visuals="">{"band":[{"value":"1","id":"band-1","label":"MyGO!!!!!","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-a58f313e4b.webp","iconOnly":true,"round":false,"circleIcon":"/content/static/1221c48d0b3d88f5a17f092e/public/images/filter-bands/band-1.png"},{"value":"2","id":"band-2","label":"Ave Mujica","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-343d3b3e7d.webp","iconOnly":true,"round":false,"circleIcon":"/content/static/1221c48d0b3d88f5a17f092e/public/images/filter-bands/band-2.png"},{"value":"3","id":"band-3","label":"梦限大MewType","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-e36e12fd2f.webp","iconOnly":true,"round":false,"circleIcon":"/content/static/1221c48d0b3d88f5a17f092e/public/images/filter-bands/band-3.png"},{"value":"4","id":"band-4","label":"millsage","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-84480d25b3.webp","iconOnly":true,"round":false,"circleIcon":"/content/static/1221c48d0b3d88f5a17f092e/public/images/filter-bands/band-4.png"},{"value":"5","id":"band-5","label":"一家Dumb Rock!","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-4d57690660.webp","iconOnly":true,"round":false,"circleIcon":"/content/static/1221c48d0b3d88f5a17f092e/public/images/filter-bands/band-5.png"}],"character":[{"value":"1","id":"character-1","label":"高松灯","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-29df0a2800.webp","iconOnly":true,"round":true},{"value":"2","id":"character-2","label":"千早爱音","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-33a9884589.webp","iconOnly":true,"round":true},{"value":"3","id":"character-3","label":"要乐奈","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-57f93de410.webp","iconOnly":true,"round":true},{"value":"4","id":"character-4","label":"长崎爽世","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-83d1d17dc4.webp","iconOnly":true,"round":true},{"value":"5","id":"character-5","label":"椎名立希","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-ffdb51f6d1.webp","iconOnly":true,"round":true},{"value":"6","id":"character-6","label":"Doloris / 三角初华","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-967b87350a.webp","iconOnly":true,"round":true},{"value":"7","id":"character-7","label":"Mortis / 若叶睦","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-39d3307a72.webp","iconOnly":true,"round":true},{"value":"8","id":"character-8","label":"Timoris / 八幡海铃","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-980913212e.webp","iconOnly":true,"round":true},{"value":"9","id":"character-9","label":"Amoris / 祐天寺若麦","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-a6c6cbf312.webp","iconOnly":true,"round":true},{"value":"10","id":"character-10","label":"Oblivionis / 丰川祥子","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-795f878f5e.webp","iconOnly":true,"round":true},{"value":"11","id":"character-11","label":"仲町阿拉蕾","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-f5492c8d7d.webp","iconOnly":true,"round":true},{"value":"12","id":"character-12","label":"宫永野乃花","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-41c93babaf.webp","iconOnly":true,"round":true},{"value":"13","id":"character-13","label":"峰月律","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-24f123314b.webp","iconOnly":true,"round":true},{"value":"14","id":"character-14","label":"藤都子","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-6761121955.webp","iconOnly":true,"round":true},{"value":"15","id":"character-15","label":"千石由乃","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-2aa4ee7bff.webp","iconOnly":true,"round":true},{"value":"16","id":"character-16","label":"汐见萤","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-220c753485.webp","iconOnly":true,"round":true},{"value":"17","id":"character-17","label":"伊泽枣","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-5558a6e978.webp","iconOnly":true,"round":true},{"value":"18","id":"character-18","label":"琴平凪","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-f085d17ab5.webp","iconOnly":true,"round":true},{"value":"19","id":"character-19","label":"滨崎茉幌","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-c49a90efa4.webp","iconOnly":true,"round":true},{"value":"20","id":"character-20","label":"和泉朋花","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-12b264afcb.webp","iconOnly":true,"round":true},{"value":"21","id":"character-21","label":"须贺蕾叶","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-43e35e5a7d.webp","iconOnly":true,"round":true},{"value":"22","id":"character-22","label":"马桥心玖","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-22a0e11ddb.webp","iconOnly":true,"round":true},{"value":"23","id":"character-23","label":"矢仓蓬咲","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-99da6b29c3.webp","iconOnly":true,"round":true},{"value":"24","id":"character-24","label":"梅里千樱梨","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-8b630a71cd.webp","iconOnly":true,"round":true},{"value":"25","id":"character-25","label":"四宫宁月","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/thumbnails/asset-641617b1b0.webp","iconOnly":true,"round":true},{"value":"1001","id":"character-1001","iconOnly":false,"round":false}],"attribute":[{"value":"1","color":"#E85B78","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-167b5bc3d6.webp","iconOnly":true,"round":false,"label":"红赤"},{"value":"2","color":"#5C91DC","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-372340f5bc.webp","iconOnly":true,"round":false,"label":"绀碧"},{"value":"3","color":"#4DAF83","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-45b1d4ba43.webp","iconOnly":true,"round":false,"label":"翡翠"},{"value":"4","color":"#D7A83E","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-9d2afe3a7d.webp","iconOnly":true,"round":false,"label":"山吹"},{"value":"5","color":"#8F68C8","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-9c8d07a27d.webp","iconOnly":true,"round":false,"label":"紫苑"},{"value":"99","color":"#747C91","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-a2245335e2.webp","iconOnly":true,"round":false,"label":"ALL"}],"rarity":[{"value":"2","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-a3519d305e.webp","iconOnly":true,"round":false,"label":"R"},{"value":"3","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-2faee75d2c.webp","iconOnly":true,"round":false,"label":"SR"},{"value":"4","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-c64b94ba17.webp","iconOnly":true,"round":false,"label":"SSR"},{"value":"10","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-57808e24ce.webp","iconOnly":true,"round":false,"label":"EX"},{"value":"20","icon":"/content/releases/9a023903fc7a74888cc611db/public/media/previews/asset-15e22882d4.webp","iconOnly":true,"round":false,"label":"BD"}]}</script><footer class="site-footer archive-footer" id="site-footer">
+  <div class="archive-footer__description"><p>OtoNote 是 BanG Dream! Our Notes 的非官方资料站，提供角色、音乐与配队工具。</p><small>© 2026 OtoNote · 游戏名称、角色、图片及音乐等内容的权利归各自权利方所有。</small></div>
+  <address class="archive-footer__contact" aria-label="联系与反馈">
+    <a href="/global/zh-CN/about/">网站说明</a>
+    <a href="mailto:lhystone@qq.com">联系</a>
+    <a href="https://github.com/stonesver/otonote" target="_blank" rel="noopener noreferrer">问题反馈</a>
+  </address>
+  
+<script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-70-IGPAYC3T.js"></script>
+</footer>
+
+    <script type="module" src="/app/releases/bee83c09548d2587dc372a54/scripts/script-21-MPBQ46SP.js"></script>
+</body></html>

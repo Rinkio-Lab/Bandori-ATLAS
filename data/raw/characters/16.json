@@ -1,0 +1,318 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "丸山 彩",
+    "Aya Maruyama",
+    "丸山 彩",
+    "丸山 彩",
+    "마루야마 아야"
+  ],
+  "firstName": [
+    "彩",
+    "Aya",
+    "彩",
+    "彩",
+    "아야"
+  ],
+  "lastName": [
+    "丸山",
+    "Maruyama",
+    "丸山",
+    "丸山",
+    "마루야마"
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 4,
+  "colorCode": "#FF88BB",
+  "sdAssetBundleName": "00016",
+  "defaultCostumeId": 1623,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 16,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00016_2023",
+            "live2dAssetBundleName": "016_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00016_casual_summer_2023",
+            "live2dAssetBundleName": "016_casual_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00016_casual_winter_2023",
+            "live2dAssetBundleName": "016_casual_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00016_casual_winter_2023",
+            "live2dAssetBundleName": "016_casual_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      },
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 16,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00016",
+            "live2dAssetBundleName": "016_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00116",
+            "live2dAssetBundleName": "016_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00016_casual_summer",
+            "live2dAssetBundleName": "016_casual_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00116_summer",
+            "live2dAssetBundleName": "016_school_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00016_casual_winter",
+            "live2dAssetBundleName": "016_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00116",
+            "live2dAssetBundleName": "016_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00016_casual_winter",
+            "live2dAssetBundleName": "016_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00116",
+            "live2dAssetBundleName": "016_school_winter",
+            "seasonType": "season_2"
+          }
+        ]
+      },
+      "season_1": {
+        "entries": [
+          {
+            "characterId": 16,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00016",
+            "live2dAssetBundleName": "016_casual",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00116",
+            "live2dAssetBundleName": "016_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00016_casual_summer",
+            "live2dAssetBundleName": "016_casual_summer",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00116_summer",
+            "live2dAssetBundleName": "016_school_summer",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00016_casual_winter",
+            "live2dAssetBundleName": "016_casual_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00116",
+            "live2dAssetBundleName": "016_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00016_casual_winter",
+            "live2dAssetBundleName": "016_casual_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00116",
+            "live2dAssetBundleName": "016_school_winter",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 99,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_APRILFOOL",
+            "sdAssetBundleName": "00016_casual_2018_aprilfool",
+            "live2dAssetBundleName": "016_2018af_casual",
+            "seasonType": "season_1"
+          },
+          {
+            "characterId": 16,
+            "basicSeasonId": 99,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_APRILFOOL",
+            "sdAssetBundleName": "00016_uniform_2018_aprilfool",
+            "live2dAssetBundleName": "016_2018af_school_winter",
+            "seasonType": "season_1"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "まるやま あや",
+    "　",
+    "Maruyama Aya",
+    "Maruyama Aya",
+    "마루야마 아야"
+  ],
+  "profile": {
+    "characterVoice": [
+      "前島亜美",
+      "Ami Maeshima",
+      "前島亞美",
+      "前岛亚美",
+      "마에시마 아미"
+    ],
+    "favoriteFood": [
+      "オムライス、ハンバーグなどの洋食",
+      "Hamburg steak, rice omelets",
+      "蛋包飯、漢堡排之類的西餐",
+      "蛋包饭、汉堡肉排等西餐",
+      "오므라이스, 햄버그 같은 양식"
+    ],
+    "hatedFood": [
+      "たこ",
+      "Octopus",
+      "章魚",
+      "章鱼",
+      "문어"
+    ],
+    "hobby": [
+      "SNS、自撮りの研究",
+      "Social media, trying to get that perfect selfie",
+      "SNS、研究自拍",
+      "浏览社交网站、研究自拍",
+      "SNS, 셀카 연구"
+    ],
+    "selfIntroduction": [
+      "誰よりもアイドルが大好きなアイドルで、Pastel＊Palettesのボーカル。どんな時でもめげない、諦めない前向きな姿が、周りのメンバーに影響を与え続けている。後輩のアイドルにも優しく、とても頼られているがMCで噛む癖は健在。",
+      "Pastel＊Palettes's vocalist is an idol who loves idols more than anyone. Her ability to remain positive and never give up continues to influence the other members. The kindness she shows the agency's newer idols makes her someone they come to, but her tendency to stumble over words remains.",
+      "比任何人都愛著偶像的偶像，Pastel＊Palettes的主唱。不論何時都絕不氣餒，她不放棄積極前進的姿態，時時給予身旁的團員正面的影響。對偶像後輩也非常溫柔，頗受眾人依賴，但MC時還是常常會吃螺絲。",
+      "作为一名偶像，比任何人都喜欢“偶像”，是Pastel＊Palettes的主唱。无论何时都不会放弃，这种积极的态度也影响了周围的成员。对后辈偶像也非常温柔，备受信赖，但在MC的时候经常吃螺丝的毛病依然没有改善。",
+      "아이돌을 동경해서 연예계에 들어온 전직 아이돌 연습생.\n어떤 때라도 포기하지 않는 적극적인 자세는 주변 멤버들한테도 영향을 준다.\n1년간 아이돌로서 크게 성장했지만 애드리브나 생방송에 약한 건 변함 없다."
+    ],
+    "school": [
+      "四ツ葉女子大学",
+      "Yotsuba Women's University",
+      "四葉女子大學",
+      "四叶女子大学",
+      "hanasakigawa_high"
+    ],
+    "schoolCls": [
+      "B組",
+      "B",
+      "B組",
+      "B班",
+      "B반"
+    ],
+    "schoolYear": [
+      "大学1年生",
+      "College 1st-Year",
+      "大學1年級",
+      "大一",
+      3
+    ],
+    "part": "vocal",
+    "birthday": "977842800000",
+    "constellation": "capricorn",
+    "height": 156
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "characterType": "unique",
+  "characterName": [
+    "椎名 立希",
+    "Taki Shina",
+    "椎名 立希",
+    "椎名 立希",
+    null
+  ],
+  "firstName": [
+    "立希",
+    "Taki",
+    "立希",
+    "立希",
+    null
+  ],
+  "lastName": [
+    "椎名",
+    "Shina",
+    "椎名",
+    "椎名",
+    null
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 45,
+  "colorCode": "#7777AA",
+  "sdAssetBundleName": "00040",
+  "defaultCostumeId": 1790,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_3": {
+        "entries": [
+          {
+            "characterId": 40,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00040_2023",
+            "live2dAssetBundleName": "040_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 40,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00140",
+            "live2dAssetBundleName": "040_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 40,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00040_2023",
+            "live2dAssetBundleName": "040_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 40,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00140_summer",
+            "live2dAssetBundleName": "040_school_summer-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 40,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00040_2023",
+            "live2dAssetBundleName": "040_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 40,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00140",
+            "live2dAssetBundleName": "040_school_winter-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 40,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00040_2023",
+            "live2dAssetBundleName": "040_casual-2023",
+            "seasonType": "season_3"
+          },
+          {
+            "characterId": 40,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00140",
+            "live2dAssetBundleName": "040_school_winter-2023",
+            "seasonType": "season_3"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "しいな たき",
+    "　",
+    "Taki Shiina",
+    "Shiina Taki",
+    null
+  ],
+  "profile": {
+    "characterVoice": [
+      "林鼓子",
+      "Coco Hayashi",
+      "林鼓子",
+      "林鼓子",
+      null
+    ],
+    "favoriteFood": [
+      "杏仁豆腐",
+      "Almond tofu",
+      "杏仁豆腐",
+      "杏仁豆腐",
+      null
+    ],
+    "hatedFood": [
+      "しいたけ、しらたき",
+      "Shiitake, shirataki noodles",
+      "香菇、蒟蒻麵",
+      "香菇、魔芋丝",
+      null
+    ],
+    "hobby": [
+      "パンダグッズ集め、ひとりカラオケ",
+      "Collecting panda merchandise, solo karaoke",
+      "收集熊貓周邊、一人唱卡拉OK",
+      "收集熊猫周边、一个人唱卡拉OK",
+      null
+    ],
+    "selfIntroduction": [
+      "ひとりでいることが好きな一匹狼。気の強さと愛想のなさから、まわりとぶつかることが多いが、一度認めた相手にはとことんついていく一面も。ライブハウス『RiNG』のスタッフとしてアルバイトをしているが、やっぱり接客は苦手な模様。",
+      "A lone wolf who prefers to be alone. Her strong attitude and lack of friendliness often get her in trouble with those around her, but she is steadfastly loyal to the people she accepts in her life. She works part-time at the livehouse RiNG, but is bad at serving customers.",
+      "喜歡自己獨處的獨行俠。因為強勢又性格冷淡，常和周遭的人產生碰撞，但只要是他認可過的對手他就會跟隨到底。雖然在LIVE HOUSE『RiNG』打工擔任服務生，但似乎還是很不擅長於應對客人。",
+      "性格非常自立，喜欢独来独往。由于个性强烈且态度冷漠，经常和周围的人发生冲突，但也有着一旦认可对手，便会坚定地追随对方的一面。虽然目前在LIVEHOUSE『RiNG』打工，但似乎还是不太擅长接待客人。",
+      null
+    ],
+    "school": [
+      "花咲川女子学園",
+      "Hanasakigawa Girls' Academy",
+      "花咲川女子學園",
+      "花咲川女子学园",
+      null
+    ],
+    "schoolCls": [
+      "B組",
+      "B",
+      "B組",
+      "B班",
+      null
+    ],
+    "schoolYear": [
+      "高校1年生",
+      "High School 1st-Year",
+      "高中1年級",
+      "高中1年级",
+      null
+    ],
+    "part": "drum",
+    "birthday": "965750400000",
+    "constellation": "leo",
+    "height": 156
+  }
+}

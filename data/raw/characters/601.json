@@ -1,0 +1,121 @@
+{
+  "characterType": "another",
+  "characterName": [
+    "奥沢 美咲",
+    "Misaki Okusawa",
+    "奥澤 美咲",
+    "奥泽 美咲",
+    null
+  ],
+  "firstName": [
+    "美咲",
+    "Misaki",
+    "美咲",
+    "美咲",
+    null
+  ],
+  "lastName": [
+    "奥沢",
+    "Okusawa",
+    "奥澤",
+    "奥泽",
+    null
+  ],
+  "nickname": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "bandId": 3,
+  "sdAssetBundleName": "00015",
+  "defaultCostumeId": 1643,
+  "seasonCostumeListMap": {
+    "entries": {
+      "season_2": {
+        "entries": [
+          {
+            "characterId": 601,
+            "basicSeasonId": 1,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SPRING",
+            "sdAssetBundleName": "00015",
+            "live2dAssetBundleName": "015_casual",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 601,
+            "basicSeasonId": 1,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00115",
+            "live2dAssetBundleName": "015_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 601,
+            "basicSeasonId": 2,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_SUMMER",
+            "sdAssetBundleName": "00015_casual_summer",
+            "live2dAssetBundleName": "015_casual_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 601,
+            "basicSeasonId": 2,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_SUMMER",
+            "sdAssetBundleName": "00115_summer",
+            "live2dAssetBundleName": "015_school_summer",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 601,
+            "basicSeasonId": 3,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00015_casual_winter",
+            "live2dAssetBundleName": "015_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 601,
+            "basicSeasonId": 3,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00115",
+            "live2dAssetBundleName": "015_school_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 601,
+            "basicSeasonId": 4,
+            "costumeType": "CASUAL",
+            "seasonCostumeType": "CASUAL_WINTER",
+            "sdAssetBundleName": "00015_casual_winter",
+            "live2dAssetBundleName": "015_casual_winter",
+            "seasonType": "season_2"
+          },
+          {
+            "characterId": 601,
+            "basicSeasonId": 4,
+            "costumeType": "UNIFORM",
+            "seasonCostumeType": "UNIFORM_WINTER",
+            "sdAssetBundleName": "00115",
+            "live2dAssetBundleName": "015_school_winter",
+            "seasonType": "season_2"
+          }
+        ]
+      }
+    }
+  },
+  "ruby": [
+    "おくさわ みさき",
+    "　",
+    "Okusawa Misaki",
+    "Okusawa Misaki",
+    null
+  ]
+}
