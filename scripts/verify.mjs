@@ -197,6 +197,39 @@ ok('C 最近查询写入', (await page.evaluate(() => JSON.parse(localStorage.ge
 await page.keyboard.press('Control+k'); await page.waitForTimeout(120);
 ok('C 最近查询展示', (await page.locator('#searchResults .sr').count()) > 0);
 await page.keyboard.press('Escape');
+await page.evaluate(() => closeModal());
+await page.click('[data-act="popmenu"][data-menu="more"]'); await page.waitForTimeout(100);
+ok('C 悬浮菜单无裸键', !/ctl\.|nav\.|set\.|cmd\./.test(await page.locator('#popMore').innerText()));
+await page.evaluate(() => { closeModal(); closePopmenus(); });
+
+// ---- 阶段 D 回归断言 ----
+console.log('== 阶段 D 回归 ==');
+await page.goto(BASE + '#/timeline/compare', { waitUntil: 'networkidle' });
+await page.click('[data-act="tl-viz"]'); await page.waitForTimeout(250);
+ok('D 图谱 SVG 渲染', (await page.locator('#vizSvg').count()) === 1 && (await page.locator('.viz-node').count()) > 0);
+const vizExpected = await page.evaluate(() => {
+  const a = vizClusters(tlFiltered(BC_DATA.worldEvents)), b = vizClusters(tlFiltered(BC_DATA.realEvents));
+  return a.years.length + b.years.length + (a.undated ? 1 : 0) + (b.undated ? 1 : 0);
+});
+ok('D 簇数与过滤后条目一致', (await page.locator('.viz-node').count()) === vizExpected, String(vizExpected));
+await page.locator('[data-act="viz-year"]').first().click(); await page.waitForTimeout(180);
+ok('D 点击簇展开该年', (await page.locator('.viz-panel .tl-item').count()) > 0);
+await page.click('[data-act="viz-close"]'); await page.waitForTimeout(120);
+ok('D 收起该年', (await page.locator('.viz-panel').count()) === 0);
+const single = page.locator('[data-act="viz-node"]').first();
+if (await single.count()) { await single.click(); await page.waitForTimeout(150); ok('D 单节点直达详情', (await page.locator('#modal.active').count()) === 1); await page.keyboard.press('Escape'); }
+else ok('D 单节点直达详情', true, 'no single node');
+await page.click('[data-act="viz-zoom"][data-v="in"]'); await page.waitForTimeout(100);
+ok('D 放大改变 viewBox', (await page.evaluate(() => Number(document.querySelector('#vizSvg').getAttribute('viewBox').split(' ')[2]))) < 1200);
+await page.click('[data-act="viz-zoom"][data-v="fit"]'); await page.waitForTimeout(100);
+ok('D 适配宽度复位', (await page.evaluate(() => document.querySelector('#vizSvg').getAttribute('viewBox'))) === '0 0 1200 260');
+const allNodes = await page.locator('.viz-node').count();
+await page.selectOption('[data-act="tl-band"]', 'mygo'); await page.waitForTimeout(200);
+const hits = await page.locator('.viz-node.hit').count();
+ok('D 乐队筛选联动高亮', hits > 0 && hits < allNodes, `${hits}/${allNodes}`);
+await page.selectOption('[data-act="tl-band"]', 'all'); await page.waitForTimeout(150);
+await page.click('[data-act="tl-viz"]'); await page.waitForTimeout(150);
+ok('D 切回列表视图', (await page.locator('#view .tl-list').count()) > 0);
 
 console.log('== 汇总 ==');
 console.log(' 控制台错误', errs.length, errs.slice(0, 8));

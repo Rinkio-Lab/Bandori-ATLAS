@@ -1965,5 +1965,117 @@
     "ja": "5 秒送り / 戻し",
     "en": "Seek ±5 seconds",
     "ko": "5초 앞/뒤로 이동"
+  },
+  "viz.toggle": {
+    "zh-CN": "图谱",
+    "zh-TW": "圖譜",
+    "ja": "マップ",
+    "en": "Map",
+    "ko": "지도"
+  },
+  "viz.list": {
+    "zh-CN": "列表",
+    "zh-TW": "列表",
+    "ja": "リスト",
+    "en": "List",
+    "ko": "목록"
+  },
+  "viz.world": {
+    "zh-CN": "世界观线（邦历）",
+    "zh-TW": "世界觀線（邦曆）",
+    "ja": "世界観ライン（邦暦）",
+    "en": "World line (in-story)",
+    "ko": "세계관 라인"
+  },
+  "viz.real": {
+    "zh-CN": "现实线（公历）",
+    "zh-TW": "現實線（公曆）",
+    "ja": "現実ライン（西暦）",
+    "en": "Real-world line",
+    "ko": "현실 라인"
+  },
+  "viz.zoomIn": {
+    "zh-CN": "放大",
+    "zh-TW": "放大",
+    "ja": "拡大",
+    "en": "Zoom in",
+    "ko": "확대"
+  },
+  "viz.zoomOut": {
+    "zh-CN": "缩小",
+    "zh-TW": "縮小",
+    "ja": "縮小",
+    "en": "Zoom out",
+    "ko": "축소"
+  },
+  "viz.fit": {
+    "zh-CN": "适配宽度",
+    "zh-TW": "適配寬度",
+    "ja": "幅に合わせる",
+    "en": "Fit width",
+    "ko": "너비 맞춤"
+  },
+  "viz.cluster": {
+    "zh-CN": "条条目",
+    "zh-TW": "條條目",
+    "ja": "件の項目",
+    "en": "entries",
+    "ko": "개 항목"
+  },
+  "viz.empty": {
+    "zh-CN": "当前筛选下没有可绘制的年份条目",
+    "zh-TW": "目前篩選下沒有可繪製的年份條目",
+    "ja": "現在の絞り込みでは描画できる項目がありません",
+    "en": "No dated entries under the current filters",
+    "ko": "현재 필터로 표시할 날짜 항목이 없습니다"
+  },
+  "viz.note": {
+    "zh-CN": "按年份聚合成簇；点击簇查看该年条目，点击单个节点直接打开详情。颜色对应事件类别，乐队筛选会高亮命中条目。数据来自 CiRCLE 年譜，逐条来源见详情弹层。",
+    "zh-TW": "按年份聚合成簇；點擊簇查看該年條目，點擊單個節點直接打開詳情。顏色對應事件類別，樂隊篩選會高亮命中條目。資料來自 CiRCLE 年譜，逐條來源見詳情彈層。",
+    "ja": "年ごとにクラスタ化。クラスタでその年の項目、単一ノードで詳細を開きます。色は種別、バンド絞り込みで該当項目が強調されます。出典は CiRCLE 年譜、各項目の詳細を参照。",
+    "en": "Clustered by year; click a cluster for its entries, or a single node for the detail. Colors mark event kinds and band filters highlight matches. Data: CiRCLE chronicle; see each detail for sources.",
+    "ko": "연도별로 묶음. 묶음을 누르면 해당 연도 항목, 단일 노드는 상세를 엽니다. 색은 종류, 밴드 필터는 일치 항목을 강조합니다. 출처는 각 상세 참조."
+  },
+  "viz.year": {
+    "zh-CN": "年份",
+    "zh-TW": "年份",
+    "ja": "年",
+    "en": "Year",
+    "ko": "연도"
+  },
+  "viz.hint": {
+    "zh-CN": "横向年份轴 · 双泳道对照 · 可缩放拖拽",
+    "zh-TW": "橫向年份軸 · 雙泳道對照 · 可縮放拖曳",
+    "ja": "横軸年 · 2 レーン対照 · ズーム/ドラッグ可",
+    "en": "Year axis · dual lanes · zoom & drag",
+    "ko": "연도 축 · 이중 레인 · 확대/드래그"
+  },
+  "viz.undated": {
+    "zh-CN": "未纪年",
+    "zh-TW": "未紀年",
+    "ja": "年代不明",
+    "en": "Undated",
+    "ko": "연도 미상"
+  },
+  "viz.close": {
+    "zh-CN": "收起该年",
+    "zh-TW": "收起該年",
+    "ja": "この年を閉じる",
+    "en": "Close year",
+    "ko": "해당 연도 닫기"
+  },
+  "viz.pick": {
+    "zh-CN": "该年条目",
+    "zh-TW": "該年條目",
+    "ja": "この年の項目",
+    "en": "Entries in this year",
+    "ko": "해당 연도 항목"
+  },
+  "ctl.search": {
+    "zh-CN": "全站搜索",
+    "zh-TW": "全站搜尋",
+    "ja": "全体検索",
+    "en": "Global search",
+    "ko": "전체 검색"
   }
 }

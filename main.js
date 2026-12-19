@@ -48,6 +48,7 @@ const state = {
   lang: 'zh-CN', theme: 'dark', route: '#/characters',
   activeBand: 'all', sortField: 'id', sortOrder: 'asc', searchQuery: '', constellation: 'all', filterMode: 'or', positions: new Set(),
   tlMode: 'world', tlKind: 'all', tlBand: 'all', tlQuery: '', tlAll: false,
+  tlViz: false, vizSel: null, vizScale: 1, vizOffset: 0,
   birthCursor: null, liveQuery: '', liveFilter: 'all',
   catTab: 'songs', catQuery: '', catBand: 'all', catLimit: 60, // 启动时由 SETTINGS.pageSize 覆盖
   srcCat: 'all', srcQuery: '', srcOpen: new Set(),
@@ -924,17 +925,109 @@ function tlFiltered(list) {
     && (state.tlBand === 'all' || (e.bands || []).includes(state.tlBand))
     && (!q || (entryText(e) + ' ' + (e.body ? loc(e.body) : '') + ' ' + e.date).toLowerCase().includes(q)));
 }
+// ============================================================
+// 双线年表可视化：纯 SVG 年份轴 + 世界观 / 现实双泳道（不改任何生成数据）
+// ============================================================
+const VIZ_W = 1200, VIZ_H = 260, VIZ_X0 = 76, VIZ_X1 = VIZ_W - 36;
+const vizYearOf = e => { const m = String(e.date || '').match(/(\d{4})/); return m ? Number(m[1]) : null; };
+function vizClusters(list) {
+  const map = new Map(); let undated = 0;
+  list.forEach(e => { const y = vizYearOf(e); if (y == null) { undated++; return; } if (!map.has(y)) map.set(y, []); map.get(y).push(e); });
+  return { years: [...map.entries()].sort((a, b) => a[0] - b[0]), undated };
+}
+function applyVizViewBox() {
+  const s = $('#vizSvg'); if (!s) return;
+  const w = VIZ_W / state.vizScale;
+  state.vizOffset = Math.max(0, Math.min(VIZ_W - w, state.vizOffset));
+  s.setAttribute('viewBox', state.vizOffset + ' 0 ' + w + ' ' + VIZ_H);
+}
+function bindViz() {
+  const s = $('#vizSvg'); if (!s) return;
+  applyVizViewBox();
+  let drag = null;
+  s.addEventListener('pointerdown', ev => {
+    if (ev.target.closest('[data-act]')) return;
+    drag = { x: ev.clientX, o: state.vizOffset }; s.setPointerCapture(ev.pointerId); s.classList.add('dragging');
+  });
+  s.addEventListener('pointermove', ev => {
+    if (!drag) return;
+    const r = s.getBoundingClientRect(), px = r.width / (VIZ_W / state.vizScale);
+    state.vizOffset = drag.o - (ev.clientX - drag.x) / px; applyVizViewBox();
+  });
+  const end = () => { drag = null; s.classList.remove('dragging'); };
+  s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
+}
+function vizSection() {
+  const w = vizClusters(tlFiltered(C.worldEvents)), r = vizClusters(tlFiltered(C.realEvents));
+  const all = w.years.concat(r.years);
+  if (!all.length) return '<div class="card muted">' + esc(u('viz.empty')) + '</div>';
+  const minY = Math.min(...all.map(x => x[0])), maxY = Math.max(...all.map(x => x[0])), span = Math.max(1, maxY - minY);
+  const X = y => VIZ_X0 + (y - minY) / span * (VIZ_X1 - VIZ_X0);
+  const step = span > 24 ? 5 : span > 12 ? 2 : 1;
+  let h = '<div class="viz-toolbar">'
+    + '<span class="viz-hint">' + esc(u('viz.hint')) + '</span>'
+    + '<button class="btn ghost" data-act="viz-zoom" data-v="in" title="' + esc(u('viz.zoomIn')) + '">＋</button>'
+    + '<button class="btn ghost" data-act="viz-zoom" data-v="out" title="' + esc(u('viz.zoomOut')) + '">－</button>'
+    + '<button class="btn ghost" data-act="viz-zoom" data-v="fit">' + esc(u('viz.fit')) + '</button>'
+    + '<span class="count">' + (w.years.length + r.years.length) + ' ' + u('viz.year') + '</span></div>';
+  let g = '';
+  for (let y = minY - (minY % step); y <= maxY; y += step) {
+    if (y < minY || y > maxY) continue;
+    g += '<line class="viz-grid" x1="' + X(y) + '" y1="26" x2="' + X(y) + '" y2="232"/>'
+      + '<text class="viz-tick" x="' + X(y) + '" y="248" text-anchor="middle">' + y + '</text>';
+  }
+  const lane = (data, y, label, name) => {
+    let s = '<text class="viz-lane-label" x="10" y="' + (y - 18) + '">' + esc(label) + '</text>'
+      + '<line class="viz-axis" x1="' + VIZ_X0 + '" y1="' + y + '" x2="' + VIZ_X1 + '" y2="' + y + '"/>';
+    data.years.forEach(([yr, arr]) => {
+      const hit = state.tlBand === 'all' || arr.some(e => (e.bands || []).includes(state.tlBand));
+      const cls = 'viz-node' + (hit ? ' hit' : ' dim') + (state.tlMode !== 'compare' && state.tlMode !== name ? ' faded' : '');
+      const act = arr.length === 1 ? 'viz-node' : 'viz-year';
+      const attrs = arr.length === 1 ? 'data-id="' + esc(arr[0].id) + '"' : 'data-year="' + yr + '" data-lane="' + name + '"';
+      const rad = 5 + Math.min(9, Math.sqrt(arr.length) * 2.4);
+      s += '<g class="' + cls + '" data-act="' + act + '" ' + attrs + '>'
+        + '<circle class="viz-dot" cx="' + X(yr) + '" cy="' + y + '" r="' + rad.toFixed(1) + '" style="fill:' + kindColor(arr[0].kind) + '"/>'
+        + (arr.length > 1 ? '<text class="viz-n" x="' + X(yr) + '" y="' + (y + 3.5) + '" text-anchor="middle">' + arr.length + '</text>' : '')
+        + '<title>' + yr + ' · ' + arr.length + ' ' + esc(u('viz.cluster')) + ' · ' + esc(entryText(arr[0]).slice(0, 60)) + '</title></g>';
+    });
+    if (data.undated) s += '<g class="viz-node dim" data-act="viz-year" data-year="none" data-lane="' + name + '">'
+      + '<rect class="viz-undated" x="' + (VIZ_X1 - 54) + '" y="' + (y - 12) + '" width="52" height="24" rx="4"/>'
+      + '<text class="viz-n" x="' + (VIZ_X1 - 28) + '" y="' + (y + 4) + '" text-anchor="middle">' + data.undated + '</text>'
+      + '<title>' + esc(u('viz.undated')) + '</title></g>';
+    return s;
+  };
+  g += lane(w, 92, u('viz.world'), 'world') + lane(r, 190, u('viz.real'), 'real');
+  h += '<div class="viz-wrap"><svg id="vizSvg" class="viz-svg" viewBox="0 0 ' + VIZ_W + ' ' + VIZ_H + '" role="img" aria-label="' + esc(u('viz.hint')) + '">' + g + '</svg></div>';
+  if (state.vizSel) {
+    const src = state.vizSel.lane === 'world' ? w : r;
+    const arr = state.vizSel.year === 'none'
+      ? (state.vizSel.lane === 'world' ? C.worldEvents : C.realEvents).filter(e => vizYearOf(e) === null)
+      : (src.years.find(x => String(x[0]) === String(state.vizSel.year)) || [[], []])[1];
+    h += '<div class="viz-panel"><div class="viz-panel-head"><b>' + (state.vizSel.year === 'none' ? esc(u('viz.undated')) : esc(state.vizSel.year)) + ' · ' + esc(u('viz.pick')) + ' (' + arr.length + ')</b>'
+      + '<button class="btn ghost" data-act="viz-close">' + esc(u('viz.close')) + '</button></div>'
+      + '<div class="tl-list">' + arr.map(tlItem).join('') + '</div></div>';
+  }
+  h += '<div class="note-strip">' + esc(u('viz.note')) + '</div>';
+  setTimeout(bindViz, 0);
+  return h;
+}
 function viewTimeline() {
   const mode = state.tlMode;
   let h = pageHead('04 / ' + u('sec.timeline'), t('timeline.title') + ' · ' + t('switch.' + mode), t('switch.hint'), 'CiRCLE 年譜');
   h += '<div class="subbar">'
     + ['world', 'real', 'compare'].map(k => '<button class="chip' + (mode === k ? ' active' : '') + '" data-act="tl-mode" data-mode="' + k + '">' + esc(t('switch.' + k)) + '</button>').join('')
+    + '<button class="chip viz-chip' + (state.tlViz ? ' active' : '') + '" data-act="tl-viz">◈ ' + esc(u('viz.toggle')) + '</button>'
     + '<input class="field" data-act="tl-query" placeholder="' + esc(t('timeline.search')) + '" value="' + esc(state.tlQuery) + '">'
     + '<select class="field" data-act="tl-kind"><option value="all">' + esc(t('ctl.all')) + '</option>' + KINDS.map(k => '<option value="' + k + '"' + (state.tlKind === k ? ' selected' : '') + '>' + esc(t('kind.' + k)) + '</option>').join('') + '</select>'
     + '<select class="field" data-act="tl-band"><option value="all">' + esc(t('ctl.all')) + '</option>' + C.bands.map(b => '<option value="' + b.slug + '"' + (state.tlBand === b.slug ? ' selected' : '') + '>' + esc(bandZh(b.slug)) + '</option>').join('') + '</select>'
     + '<button class="btn ghost" data-act="tl-clear">' + esc(t('ctl.clear')) + '</button>'
     + '<button class="btn ghost" data-act="random">' + esc(t('ctl.random')) + '</button>'
     + '<span class="count" id="tlCount"></span></div>';
+  if (state.tlViz) {
+    const n = tlFiltered(C.worldEvents).length + tlFiltered(C.realEvents).length;
+    setTimeout(() => { const el = $('#tlCount'); if (el) el.textContent = n + ' ' + u('x.count'); }, 0);
+    return h + vizSection() + '<div class="note-strip">' + esc(t('timeline.note')) + ' · ' + esc(u('x.source')) + ': ' + srcTag('Z1+M1') + '</div>';
+  }
   if (mode === 'compare') {
     const w = tlFiltered(C.worldEvents), r = tlFiltered(C.realEvents);
     h += '<div class="compare-grid"><div class="compare-col"><h3>' + esc(t('switch.world')) + ' · ' + w.length + '</h3><div class="tl-list">' + w.slice(0, state.tlAll ? 999 : 60).map(tlItem).join('') + '</div></div>'
@@ -1624,9 +1717,19 @@ document.addEventListener('click', ev => {
     case 'position': if (el.checked) state.positions.add(d.value || el.value); else state.positions.delete(d.value || el.value); el.closest('label').classList.toggle('checked', el.checked); renderGrid(); break;
     case 'mode': state.filterMode = el.value; renderGrid(); break;
     case 'reset': resetFilters(); break;
-    case 'tl-mode': state.tlAll = false; state.tlQuery = ''; goto('#/timeline/' + d.mode); break;
+    case 'tl-mode': state.tlAll = false; state.tlQuery = ''; state.vizSel = null; goto('#/timeline/' + d.mode); break;
+    case 'tl-viz': state.tlViz = !state.tlViz; state.vizSel = null; state.vizScale = 1; state.vizOffset = 0; route(); break;
+    case 'viz-zoom': {
+      const f = d.v === 'in' ? 1.35 : d.v === 'out' ? 1 / 1.35 : null;
+      state.vizScale = f ? Math.max(1, Math.min(5, state.vizScale * f)) : 1;
+      if (d.v === 'fit') state.vizOffset = 0;
+      applyVizViewBox(); break;
+    }
+    case 'viz-year': state.vizSel = { lane: d.lane, year: d.year }; route(); break;
+    case 'viz-close': state.vizSel = null; route(); break;
+    case 'viz-node': showDetailFor('tl', d.id); break;
     case 'tl-more': state.tlAll = true; route(); break;
-    case 'tl-clear': state.tlQuery = ''; state.tlKind = 'all'; state.tlBand = 'all'; route(); break;
+    case 'tl-clear': state.tlQuery = ''; state.tlKind = 'all'; state.tlBand = 'all'; state.vizSel = null; route(); break;
     case 'random': randomTimeline(); break;
     case 'bd-prev': state.birthCursor--; route(); break;
     case 'bd-next': state.birthCursor++; route(); break;

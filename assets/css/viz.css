@@ -1,0 +1,27 @@
+/* ============================================
+   双线年表可视化（阶段 D）
+   纯 SVG 年份轴 + 双泳道，颜色沿用 --kc-* 事件类别变量
+   ============================================ */
+.viz-chip { border-style: dashed; }
+.viz-toolbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+.viz-hint { font-family: var(--mono); font-size: .68rem; color: var(--text3); margin-right: auto; }
+.viz-toolbar .btn { padding: 4px 10px; font-size: .72rem; }
+.viz-wrap { background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.viz-svg { display: block; width: 100%; height: auto; min-height: 220px; cursor: grab; touch-action: none; }
+.viz-svg.dragging { cursor: grabbing; }
+.viz-grid { stroke: var(--border); stroke-width: 1; stroke-dasharray: 3 6; }
+.viz-axis { stroke: var(--border2); stroke-width: 1.5; }
+.viz-tick { fill: var(--text3); font-family: var(--mono); font-size: 12px; }
+.viz-lane-label { fill: var(--text2); font-size: 12px; font-weight: 600; }
+.viz-node { cursor: pointer; transition: opacity .18s var(--ease); }
+.viz-node:hover .viz-dot { stroke: var(--text); stroke-width: 2; }
+.viz-node.dim { opacity: .28; }
+.viz-node.faded { opacity: .35; }
+.viz-node.hit .viz-dot { stroke: var(--bg); stroke-width: 1.5; }
+.viz-dot { opacity: .92; }
+.viz-n { fill: #fff; font-family: var(--mono); font-size: 10px; font-weight: 700; pointer-events: none; }
+.viz-undated { fill: var(--bg4); stroke: var(--border2); stroke-dasharray: 3 2; }
+.viz-panel { margin-top: 12px; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 7px; background: var(--bg2); padding: 10px 14px; }
+.viz-panel-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: 8px; border-bottom: 1px dashed var(--border); font-size: .8rem; }
+.viz-panel .tl-list { max-height: 420px; overflow: auto; margin-top: 8px; }
+html[data-motion="off"] .viz-node { transition: none; }
