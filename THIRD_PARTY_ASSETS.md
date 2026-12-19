@@ -6,7 +6,7 @@
 > 不由 MIT 授权，也不代表取得任何商标、角色形象、音乐或字体以外的授权。
 
 生成时间：2026-12-19 · 由 `node scripts/gen-third-party.mjs` 自动生成，请勿手工编辑。
-统计：全仓 1809 个文件 / 74.73 MB；其中第三方或含第三方内容的文件 **1750 个 / 73.80 MB**。
+统计：全仓 1809 个文件 / 75.02 MB；其中第三方或含第三方内容的文件 **1751 个 / 74.08 MB**。
 
 ## 免责与权属声明
 
@@ -15,7 +15,7 @@
 - 文本性考据内容依其原许可使用：bandori.fans 原创内容与萌娘百科 **CC BY-NC-SA 4.0**，Wikipedia / Fandom **CC BY-SA**，知乎考据长文与新闻媒体仅引用结构性事实并链接回原文。逐条来源、许可、取用范围、检索日与获取方式见 [docs/数据来源.md](docs/数据来源.md) 与站内「资料来源」页。
 - 字体依 **SIL Open Font License 1.1** 单独授权（授权全文 `assets/fonts/LICENSE.txt`）；允许随本仓库再分发，但字体著作权归 Adobe / Google，不在 MIT 范围内。
 - **未明示许可的上游数据、图片与缓存一律视为「归原作者所有」**，本仓库不主张任何权利，也不授予再许可。
-- **两套立绘均为官方 / 上游图片，不是本项目创作**：「原立绘」来自 Bestdori 静态资源与 Our Notes 中文 Wiki，「11周年」立绘与 12 张官方 LOGO 来自 bang-dream.com 官方成员页（OF2）。两套都未做裁剪、重绘或二次编码，仅重命名归档；本站提供的套装切换、自动轮播与单条目切换只是**查看方式**，不构成任何新图像、衍生作品或再许可。
+- **两套立绘均为官方 / 上游图片，不是本项目创作**：「原立绘」来自 Bestdori 静态资源与 Our Notes 中文 Wiki，「11周年」立绘与 12 张官方 LOGO 来自 bang-dream.com 官方成员页（OF2）。两套都未做裁剪、重绘或二次编码，仅重命名归档；本站提供的套装切换、自动轮播与单条目切换只是**查看方式**，不构成任何新图像、衍生作品或再许可；深色模式对 5 张黑 / 深色字 LOGO 的 CSS `invert(1) hue-rotate(180deg)` 只作用于浏览器显示层，未生成改写图、未改动文件，可在设置页关闭。
 - **二次创作请注意**：本仓库不代替 Bushiroad 的二次创作规范，也不因其可下载就授予商用 / 二创授权。若用于二创、视频或公开传播，请先确认并遵守 [Bushiroad 官方二次创作相关指引](https://bang-dream.com/) 及相应作品的权利说明。
 - **音频不在本仓库内**：曲目试听通过 `preload="none"` 的 `Audio` 按需从 Bestdori / OtoNote 直链加载，仓库不下载、不分发任何 mp3 / m4a。
 - 权利人如不希望相关文件出现在本仓库，可通过 GitHub Issues 提出；删除对应目录后站点仍可运行（图片将回退为远程加载或缺失），重新抓取命令见 [scripts/README.md](scripts/README.md)。
@@ -28,12 +28,12 @@
 | [Bestdori 静态资源本地副本（立绘 / 头像 / 乐队徽标 / LOGO）](#bd-images) | 128 | 6.12 MB | **不归仓库所有者** | 上游未明示许可 → 归原作者所有；非商业识别性引用并署名 | bestdori.com 静态资源、bandori.fans 团体标志 API（BD3 / B4）；`logos/*.svg` 由本项目 `scripts/gen_logos.py` 排字生成 |
 | [Our Notes / OtoNote 新团图片本地副本](#on-images) | 332 | 9.20 MB | **不归仓库所有者** | 站点声明为非官方粉丝站、素材版权归原权利人；未明示许可 → 归原作者所有 | Our Notes 中文 Wiki (`ournotes-wiki.xyz/img/*`) 与 OtoNote (`ournotes.stonebg.cn/content/*`)（ON1 / ON2） |
 | [官网 11 周年官方立绘与无损 LOGO（第二套立绘）](#official-anniv) | 72 | 10.61 MB | **不归仓库所有者** | 官网未明示再分发许可 → 版权归原作者所有；非商业识别性引用并署名 | bang-dream.com 官方成员页与官方乐队 LOGO（用户提供的官网素材归档包；OF2） |
-| [脚本生成的前端数据（第三方事实性字段的汇编）](#generated-data) | 11 | 3.51 MB | **不归仓库所有者** | 各自的来源许可混合（见 docs/数据来源.md）；原创内容依 CC BY-NC-SA 4.0 / CC BY-SA；未明示许可者归原作者所有 | 由 `scripts/build-data.mjs` 离线汇编：Bestdori API、Our Notes / OtoNote、bandori.fans、萌娘百科、Wikipedia / Fandom、知乎考据文 |
+| [脚本生成的前端数据（第三方事实性字段的汇编）](#generated-data) | 11 | 3.52 MB | **不归仓库所有者** | 各自的来源许可混合（见 docs/数据来源.md）；原创内容依 CC BY-NC-SA 4.0 / CC BY-SA；未明示许可者归原作者所有 | 由 `scripts/build-data.mjs` 离线汇编：Bestdori API、Our Notes / OtoNote、bandori.fans、萌娘百科、Wikipedia / Fandom、知乎考据文 |
 | [上游 API / 抓取结果原始缓存](#raw-cache) | 887 | 16.00 MB | **不归仓库所有者** | 未明示许可 → 归原作者所有；仅作增量更新缓存 | Bestdori API 端点与逐曲详情、Our Notes Wiki 抓取结果（BD1 / BD2 / BD4 / ON1） |
 | [旧项目 BestDORI 只读完整副本](#legacy-bestdori) | 15 | 4.28 MB | **不归仓库所有者** | 原项目未声明许可 → 归原作者所有；仅只读复制、未改动 | 2026-08-12 的 Bestdori Character Browser v2.0 完整包（LG1） |
-| [调研产物：抓取页快照、探针数据与截图](#research) | 102 | 14.03 MB | **不归仓库所有者** | 混合：CC BY-NC-SA 4.0（萌娘百科 / bandori.fans 原创文本）、CC BY-SA（Wikipedia / Fandom）、其余未明示许可 → 归原作者所有 | bestdori.com、bandori.fans、萌娘百科、Wikipedia / Fandom、OtoNote、Our Notes Wiki 的页面快照与解析中间产物 |
+| [调研产物：抓取页快照、探针数据与截图](#research) | 103 | 14.31 MB | **不归仓库所有者** | 混合：CC BY-NC-SA 4.0（萌娘百科 / bandori.fans 原创文本）、CC BY-SA（Wikipedia / Fandom）、其余未明示许可 → 归原作者所有 | bestdori.com、bandori.fans、萌娘百科、Wikipedia / Fandom、OtoNote、Our Notes Wiki 的页面快照与解析中间产物 |
 | [本项目上一版备份（自有）](#own-legacy) | 5 | 0.12 MB | 自有（MIT） | MIT（与仓库一致） | 本项目 CiRCLE 年譜 v0.9 旧版文件（LG2） |
-| [本项目原创代码、样式、字典与文档（MIT）](#own) | 54 | 0.81 MB | 自有（MIT） | MIT License（仓库根目录 LICENSE） | 本项目编写 |
+| [本项目原创代码、样式、字典与文档（MIT）](#own) | 53 | 0.82 MB | 自有（MIT） | MIT License（仓库根目录 LICENSE） | 本项目编写 |
 
 <a id="fonts"></a>
 
@@ -846,7 +846,7 @@ assets/img/logos-official/yumemita.webp  (38344 B)
 - **许可**：各自的来源许可混合（见 docs/数据来源.md）；原创内容依 CC BY-NC-SA 4.0 / CC BY-SA；未明示许可者归原作者所有
 - **来源**：由 `scripts/build-data.mjs` 离线汇编：Bestdori API、Our Notes / OtoNote、bandori.fans、萌娘百科、Wikipedia / Fandom、知乎考据文
 - **说明**：这些 .js 是**生成物**，版权状况取决于其内容来源；MIT 仅覆盖生成脚本，不覆盖其中的第三方数据。
-- **文件数 / 体积**：11 个 / 3.51 MB
+- **文件数 / 体积**：11 个 / 3.52 MB
 
 <details><summary>展开完整文件列表（11 个）</summary>
 
@@ -861,7 +861,7 @@ assets/data/lives.js  (99616 B)
 assets/data/ournotes.js  (158658 B)
 assets/data/song-meta.js  (1062864 B)
 assets/data/timeline.js  (99156 B)
-assets/data/ui-strings.js  (76288 B)
+assets/data/ui-strings.js  (80458 B)
 ```
 
 </details>
@@ -1810,9 +1810,9 @@ legacy/BestDORI/README.md  (4847 B)
 - **许可**：混合：CC BY-NC-SA 4.0（萌娘百科 / bandori.fans 原创文本）、CC BY-SA（Wikipedia / Fandom）、其余未明示许可 → 归原作者所有
 - **来源**：bestdori.com、bandori.fans、萌娘百科、Wikipedia / Fandom、OtoNote、Our Notes Wiki 的页面快照与解析中间产物
 - **说明**：**版权不归本仓库所有者**。仅用于考据溯源与回归对照，站点运行不依赖本目录。`research/tools/*.mjs` 是本项目自写的小脚本，MIT。
-- **文件数 / 体积**：102 个 / 14.03 MB
+- **文件数 / 体积**：103 个 / 14.31 MB
 
-<details><summary>展开完整文件列表（102 个）</summary>
+<details><summary>展开完整文件列表（103 个）</summary>
 
 ```text
 research/bf_events_top.json  (12315 B)
@@ -1823,6 +1823,7 @@ research/build_timeline.py  (23578 B)
 research/fandom_chars.json  (46697 B)
 research/fandom_chars.py  (2646 B)
 research/gen_logos.py  (3567 B)
+research/logos-contact.png  (288807 B)
 research/members_raw.json  (6340 B)
 research/moe_cf.html  (246935 B)
 research/moe_cf.txt  (40709 B)
@@ -1951,36 +1952,35 @@ legacy/chronicle-v1/style.css  (30191 B)
 - **许可**：MIT License（仓库根目录 LICENSE）
 - **来源**：本项目编写
 - **说明**：包含 index.html、main.js、style.css、assets/css/（除生成物外）、assets/js/player.js、scripts/、docs/、lang/、package.json、.teaproject、.gitignore、README.md、NOTICE.md、data/manifest.json、data/UPDATE-LOG.md 等。
-- **文件数 / 体积**：54 个 / 0.81 MB
+- **文件数 / 体积**：53 个 / 0.82 MB
 
-<details><summary>展开完整文件列表（54 个）</summary>
+<details><summary>展开完整文件列表（53 个）</summary>
 
 ```text
 .gitignore  (375 B)
 .teaproject  (1907 B)
 assets/css/fonts.css  (201683 B)
 assets/css/player.css  (8120 B)
-assets/css/shell.css  (18580 B)
+assets/css/shell.css  (20995 B)
 assets/css/viz.css  (2009 B)
 assets/js/player.js  (12627 B)
 data/manifest.json  (41925 B)
 data/UPDATE-LOG.md  (408 B)
 docs/功能规划.md  (23556 B)
 docs/数据更新.md  (11371 B)
-docs/数据来源.md  (11181 B)
-index.html  (10959 B)
+docs/数据来源.md  (11324 B)
+index.html  (11096 B)
 lang/en.json  (2291 B)
-lang/extra.json  (70491 B)
+lang/extra.json  (74775 B)
 lang/ja.json  (2529 B)
 lang/ko.json  (2457 B)
 lang/zh-CN.json  (2269 B)
 lang/zh-TW.json  (2269 B)
 LICENSE  (1084 B)
-main.js  (156308 B)
-NOTICE.md  (4211 B)
+main.js  (161199 B)
+NOTICE.md  (4389 B)
 package.json  (1387 B)
-README.md  (15075 B)
-scripts/_probe_art.mjs  (3996 B)
+README.md  (15381 B)
 scripts/atlas_check.mjs  (4009 B)
 scripts/build_core.py  (24358 B)
 scripts/build_lives.py  (3871 B)
@@ -1996,7 +1996,7 @@ scripts/fetch.mjs  (1257 B)
 scripts/file_check.mjs  (2535 B)
 scripts/final_check.mjs  (2719 B)
 scripts/gen_logos.py  (3803 B)
-scripts/gen-third-party.mjs  (13268 B)
+scripts/gen-third-party.mjs  (13445 B)
 scripts/html-utils.mjs  (3360 B)
 scripts/imgcheck.mjs  (988 B)
 scripts/import-anniv.mjs  (7826 B)
@@ -2008,7 +2008,7 @@ scripts/scrape-ournotes.mjs  (11798 B)
 scripts/seed-cache.mjs  (1969 B)
 scripts/serve.mjs  (3963 B)
 scripts/update.mjs  (5014 B)
-scripts/verify.mjs  (20897 B)
+scripts/verify.mjs  (23960 B)
 style.css  (35829 B)
 ```
 

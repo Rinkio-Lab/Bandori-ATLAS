@@ -62,12 +62,18 @@ const SETTINGS = {
   collapsed: false, fontScale: 100, serifTitles: true,
   home: 'characters', pageSize: 60, rowDetail: true, autoNext: true, visualBars: true,
   volume: 80, loop: 'off', showGroupArt: true, showHints: true,
-  portraitSet: 'classic', autoInterval: 12,
+  portraitSet: 'auto', autoInterval: 12, logoAdapt: true,
 };
 const ACCENTS = ['#e94560', '#4ecdc4', '#7c83c4', '#d09a45', '#3aa76d', '#a17bd0'];
 try {
   const saved = JSON.parse(localStorage.getItem('atlas-settings') || '{}');
   Object.keys(SETTINGS).forEach(k => { if (saved[k] !== undefined) SETTINGS[k] = saved[k]; });
+  // 旧版默认固定「原立绘」，轮播要自己开；一次性迁移到新的默认「自动轮播」（用户后来主动改过的值不再动）
+  if (saved.portraitSet === 'classic' && !localStorage.getItem('atlas-art-v2')) {
+    SETTINGS.portraitSet = 'auto';
+    localStorage.setItem('atlas-art-v2', '1');
+    saveSettings();
+  }
   const sl = localStorage.getItem('atlas-lang'); if (sl && LANGS.includes(sl)) SETTINGS.lang = sl;
   const st = localStorage.getItem('atlas-theme'); if (st === 'light' || st === 'dark') SETTINGS.theme = st;
   state.lang = SETTINGS.lang; state.theme = SETTINGS.theme;
@@ -80,6 +86,7 @@ function applySettings() {
   const h = document.documentElement;
   h.setAttribute('data-theme', state.theme); h.setAttribute('data-density', s.density);
   h.setAttribute('data-motion', s.motion ? 'on' : 'off');
+  h.setAttribute('data-logo-adapt', s.logoAdapt ? 'on' : 'off');
   h.setAttribute('data-hints', s.showHints ? 'on' : 'off'); h.lang = state.lang;
   h.style.setProperty('--accent', s.accent);
   h.style.fontSize = (s.fontScale / 100 * 16) + 'px';
@@ -104,10 +111,20 @@ window.ATLAS_SETTINGS = SETTINGS;
 // 因此滚动位置、详情弹层、播放器与搜索框都不受影响；单条目手动切换是临时覆盖。
 // ============================================================
 const ANNIV_CHARS = ANNIV.characters || {}, ANNIV_LOGOS = ANNIV.logos || {};
+/**
+ * 黑色 / 深色字官方 LOGO：在深色背景上几乎看不见。
+ * 逐张统计不透明像素的亮度占比（lum<70 的像素 ≥45%，见 research/logos-contact.png）：
+ *   afterglow 100% / ave-mujica 99.9% / millsage 87.1% / raise-a-suilen 80.8% / roselia 48.3%
+ * 仅在深色模式下用 CSS filter: invert(1) hue-rotate(180deg) 做显示层反相提亮，
+ * 既保留品牌色相，也不改动任何图片文件（版权声明仍是「未修改素材」）。
+ * 新增 / 更换官方 LOGO 时，重新量一下暗像素占比再更新此表即可。
+ */
+const DARK_INK_LOGOS = new Set(['afterglow', 'ave-mujica', 'millsage', 'raise-a-suilen', 'roselia']);
 const ART_SETS = ['classic', 'anniv', 'auto'];
 let activePortraitSet = SETTINGS.portraitSet === 'anniv' ? 'anniv' : 'classic';
 const ART_OVERRIDES = new Map();   // 角色 id -> 手动指定的套装（本次浏览有效，不持久化）
-let artTimer = null;
+let artTimer = null, artClock = null, artDeadline = 0, artFlashTimer = null;
+const artIntervalMs = () => Math.max(4, Number(SETTINGS.autoInterval) || 12) * 1000;
 /** [原立绘, 11周年立绘]；缺套装则用另一套兜底，保证不出现破图 */
 function portraitPair(c) {
   const a = c?.portrait || '', b = ANNIV_CHARS[String(c?.id)] || '';
@@ -160,27 +177,65 @@ function applyPortraitSet() {
   });
   updateArtStatus();
 }
+/** 顶栏套装状态 + 轮播倒计时 / 进度条；每 200ms 由 artClock 刷新 */
+function updateArtProgress() {
+  const chip = $('#artStatus'); if (!chip) return;
+  const auto = SETTINGS.portraitSet === 'auto';
+  const total = artIntervalMs(), left = auto ? Math.max(0, artDeadline - Date.now()) : 0;
+  const secs = Math.ceil(left / 1000);
+  const setName = u(activePortraitSet === 'anniv' ? 'art.anniv' : 'art.classic');
+  chip.classList.toggle('auto', auto);
+  const bar = $('#artProgress i');
+  if (bar) bar.style.width = auto ? (100 * (1 - left / total)).toFixed(1) + '%' : '0%';
+  const count = $('#artStatusCount');
+  if (count) count.textContent = auto ? secs + 's' : '';
+  chip.setAttribute('data-tip', auto ? u('art.autoTip').replace('{set}', setName).replace('{s}', String(secs)) : u('art.setHint'));
+  const inSet = $('#setArtStatus');
+  if (inSet) inSet.textContent = auto ? u('art.auto') + ' · ' + setName + ' · ' + secs + 's' : setName;
+}
 function updateArtStatus() {
   const el = $('#artStatusText'); if (!el) return;
   const s = SETTINGS.portraitSet;
   el.textContent = s === 'auto' ? u('art.auto') + ' · ' + u(activePortraitSet === 'anniv' ? 'art.anniv' : 'art.classic')
     : u(s === 'anniv' ? 'art.anniv' : 'art.classic');
   $('#artStatus')?.classList.toggle('on', s !== 'classic');
-  $('#artStatus')?.setAttribute('data-tip', u('art.setHint'));
+  updateArtProgress();
+}
+/** 轮播跳到下一套时，顶栏轻微高亮一下，让「刚刚变了」这件事可见 */
+function flashArtChip() {
+  const chip = $('#artStatus'); if (!chip || !SETTINGS.motion) return;
+  chip.classList.remove('switched'); void chip.offsetWidth; chip.classList.add('switched');
+  clearTimeout(artFlashTimer); artFlashTimer = setTimeout(() => chip.classList.remove('switched'), 900);
 }
 /** classic / anniv 固定；auto 每 N 秒全站同步换一套，并清掉手动覆盖以恢复统一 */
 function configureArtTimer() {
-  clearInterval(artTimer); artTimer = null;
+  clearInterval(artTimer); clearInterval(artClock); artTimer = artClock = null;
   ART_OVERRIDES.clear();
   if (SETTINGS.portraitSet === 'auto') {
     activePortraitSet = 'classic';
-    artTimer = setInterval(() => {
-      activePortraitSet = activePortraitSet === 'anniv' ? 'classic' : 'anniv';
-      ART_OVERRIDES.clear();
-      applyPortraitSet();
-    }, Math.max(4, Number(SETTINGS.autoInterval) || 12) * 1000);
-  } else activePortraitSet = SETTINGS.portraitSet;
+    artDeadline = Date.now() + artIntervalMs();
+    artTimer = setInterval(rotateArtTick, artIntervalMs());
+    artClock = setInterval(updateArtProgress, 200);
+  } else { activePortraitSet = SETTINGS.portraitSet; artDeadline = 0; }
   applyPortraitSet();
+}
+/** 不等倒计时、立即换一套（命令面板 / 设置页 / 顶栏 Shift 点击共用） */
+function rotateArtNow() {
+  if (SETTINGS.portraitSet !== 'auto') { setSetting('portraitSet', 'auto'); applyChrome(); }
+  activePortraitSet = activePortraitSet === 'anniv' ? 'classic' : 'anniv';
+  artDeadline = Date.now() + artIntervalMs();
+  ART_OVERRIDES.clear();
+  clearInterval(artTimer); clearInterval(artClock);
+  artTimer = setInterval(rotateArtTick, artIntervalMs());
+  artClock = setInterval(updateArtProgress, 200);
+  applyPortraitSet(); flashArtChip();
+  toast(u('art.set') + ': ' + u(activePortraitSet === 'anniv' ? 'art.anniv' : 'art.classic'));
+}
+function rotateArtTick() {
+  activePortraitSet = activePortraitSet === 'anniv' ? 'classic' : 'anniv';
+  artDeadline = Date.now() + artIntervalMs();
+  ART_OVERRIDES.clear();
+  applyPortraitSet(); flashArtChip();
 }
 
 // ============================================================
@@ -288,7 +343,8 @@ function bl(slug, size, link) {
   // 12 团统一使用官网无损 LOGO（assets/img/logos-official/），其余仅作缺图兜底
   const logo = ANNIV_LOGOS[slug] || (size === 'sm' ? (onLogo || (bd && bd.logoS) || b.logo) : (onLogo || (bd && bd.logoL) || b.logo));
   const cls = 'bl' + (size ? ' ' + size : '') + (link ? ' bl-link' : '');
-  const inner = '<img class="mark" src="' + mark + '" alt="" loading="lazy"><img class="logo" src="' + logo + '" alt="' + esc(bandZh(slug)) + '" title="' + esc(bandZh(slug)) + '" loading="lazy">';
+  const ink = logo === ANNIV_LOGOS[slug] && DARK_INK_LOGOS.has(slug) ? ' ink-dark' : '';
+  const inner = '<img class="mark" src="' + mark + '" alt="" loading="lazy"><img class="logo' + ink + '" src="' + logo + '" alt="' + esc(bandZh(slug)) + '" title="' + esc(bandZh(slug)) + '" loading="lazy">';
   return link ? '<a class="' + cls + '" href="#/band/' + slug + '" aria-label="' + esc(bandZh(slug)) + '">' + inner + '</a>'
               : '<span class="' + cls + '" aria-label="' + esc(bandZh(slug)) + '">' + inner + '</span>';
 }
@@ -1516,7 +1572,8 @@ function viewSettings() {
     + setRow(u('set.density'), '', seg('density', [['comfortable', u('set.comfortable')], ['compact', u('set.compact')]]))
     + setRow(u('set.motion'), u('set.motionHint'), sw('motion'))
     + setRow(u('set.fontScale'), '', '<input class="set-range" type="range" min="88" max="118" step="2" value="' + s.fontScale + '" data-act="set-range" data-k="fontScale">')
-    + setRow(u('set.serifTitles'), u('set.serifHint'), sw('serifTitles')) + '</div>';
+    + setRow(u('set.serifTitles'), u('set.serifHint'), sw('serifTitles'))
+    + setRow(u('set.logoAdapt'), u('set.logoAdaptHint'), sw('logoAdapt')) + '</div>';
 
   h += '<div class="set-card"><h3><span class="num">02</span>' + esc(u('set.sidebar')) + '</h3>'
     + setRow(u('set.collapse'), u('set.collapseHint'), sw('collapsed'))
@@ -1550,6 +1607,8 @@ function viewSettings() {
     ].map(x => '<span>' + esc(x[0]) + '</span>').join('') + '</div>'
     + setRow(u('art.set'), u('art.setHint'), seg('portraitSet', [['classic', u('art.classic')], ['anniv', u('art.anniv')], ['auto', u('art.auto')]]))
     + setRow(u('art.interval'), u('art.intervalHint'), seg('autoInterval', [[6, '6s'], [12, '12s'], [24, '24s']]))
+    + setRow(u('art.status'), u('art.autoHint'), '<span class="pill" id="setArtStatus">' + esc(u(s.portraitSet === 'auto' ? 'art.auto' : s.portraitSet === 'anniv' ? 'art.anniv' : 'art.classic')) + '</span>')
+    + setRow(u('art.now'), u('art.nowHint'), '<button class="btn ghost" data-act="art-now">' + esc(u('art.now')) + '</button>')
     + setRow(u('art.manual'), u('art.manualHint'), '<span class="pill">' + esc(u('art.manualBtn')) + '</span>')
     + '<p class="muted" style="font-size:.7rem;margin-top:10px;line-height:1.7">' + esc(u('art.note')) + '</p></div>';
   h += '</div><div class="note-strip">' + esc(u('set.note')) + '</div>';
@@ -1642,6 +1701,7 @@ function commandList() {
   add('art:anniv', u('cmd.artAnniv'), '11th', 'portrait');
   add('art:classic', u('cmd.artClassic'), '', 'portrait');
   add('art:auto', u('cmd.artAuto'), '', 'portrait');
+  add('art:now', u('cmd.artNext'), '', 'portrait');
   add('random', u('cmd.random'), ''); add('shortcuts', u('cmd.shortcuts'), '?');
   return a;
 }
@@ -1662,8 +1722,11 @@ function runCommand(c) {
       break;
     }
     case 'art': {
+      if (v === 'now') { rotateArtNow(); toast(u('art.set') + ': ' + u(activePortraitSet === 'anniv' ? 'art.anniv' : 'art.classic')); return; }
       const next = v === 'cycle' ? ART_SETS[(ART_SETS.indexOf(SETTINGS.portraitSet) + 1) % ART_SETS.length] : v;
-      setSetting('portraitSet', next); applyChrome(); break;
+      setSetting('portraitSet', next); applyChrome();
+      if (next === 'auto') { toast(u('art.autoOn')); return; }
+      break;
     }
     case 'random': randomTimeline(); break;
     case 'shortcuts': showShortcuts(); break;
@@ -1773,11 +1836,13 @@ document.addEventListener('click', ev => {
     case 'lang': setLang(d.lang); break;
     case 'theme': setSetting('theme', state.theme === 'dark' ? 'light' : 'dark'); applyChrome(); break;
     case 'set-theme': setSetting('theme', d.v); applyChrome(); buildPopmenus(); break;
-    case 'set': { const v = /^\d+$/.test(d.v) ? Number(d.v) : (d.v === 'true' ? true : d.v === 'false' ? false : d.v); setSetting(d.k, v); applyChrome(); route(); break; }
+    case 'set': { const v = /^\d+$/.test(d.v) ? Number(d.v) : (d.v === 'true' ? true : d.v === 'false' ? false : d.v); setSetting(d.k, v); applyChrome(); route(); if (d.k === 'portraitSet' && v === 'auto') toast(u('art.autoOn')); break; }
+    case 'art-now': rotateArtNow(); if (state.route.startsWith('#/settings')) route(); break;
     case 'art-cycle': {
+      if (ev.shiftKey) { rotateArtNow(); break; }
       const next = ART_SETS[(ART_SETS.indexOf(SETTINGS.portraitSet) + 1) % ART_SETS.length];
       setSetting('portraitSet', next); applyChrome();
-      toast(u('art.set') + ': ' + u(next === 'auto' ? 'art.auto' : next === 'anniv' ? 'art.anniv' : 'art.classic'));
+      toast(next === 'auto' ? u('art.autoOn') : u('art.set') + ': ' + u(next === 'anniv' ? 'art.anniv' : 'art.classic'));
       break;
     }
     case 'art-swap': {
@@ -1932,3 +1997,12 @@ applyChrome();
 configureArtTimer();
 AtlasPlayer.configure({ autoNext: SETTINGS.autoNext, visualBars: SETTINGS.visualBars, defaultVolume: SETTINGS.volume, loop: SETTINGS.loop });
 route();
+// 首次以「自动轮播」启动时给一次性指引，避免用户不知道顶栏那颗按钮在做什么
+if (SETTINGS.portraitSet === 'auto' && SETTINGS.showHints) {
+  try {
+    if (!localStorage.getItem('atlas-art-hint')) {
+      localStorage.setItem('atlas-art-hint', '1');
+      setTimeout(() => toast(u('art.autoOn')), 500);
+    }
+  } catch (e) { /* file:// 下 localStorage 可能不可用 */ }
+}

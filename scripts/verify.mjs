@@ -260,6 +260,48 @@ ok('E 三态循环到自动轮播', art.set === 'auto' && (await page.locator('#
 await page.waitForTimeout(6400);
 art = await artStat();
 ok('E 轮播 tick 全站同步换源', art.anniv === art.cards, `${art.anniv}/${art.cards}`);
+
+// ---- 深色 LOGO 适配 / 轮播进度指引回归 ----
+console.log('== 深色 LOGO 与轮播指引 ==');
+const logoFilter = () => page.evaluate(() => {
+  const el = document.querySelector('img.logo.ink-dark');
+  return { n: document.querySelectorAll('img.logo.ink-dark').length,
+    filter: el ? getComputedStyle(el).filter : '',
+    theme: document.documentElement.dataset.theme,
+    adapt: document.documentElement.dataset.logoAdapt };
+});
+let lf = await logoFilter();
+ok('F 深色字 LOGO 已标记', lf.n > 0, JSON.stringify(lf));
+ok('F 深色模式反相提亮生效', lf.theme === 'dark' && lf.adapt === 'on' && lf.filter.includes('invert(1)') && lf.filter.includes('hue-rotate(180deg)'), lf.filter);
+await page.evaluate(() => setSetting('theme', 'light')); await page.waitForTimeout(80);
+lf = await logoFilter();
+ok('F 浅色主题保留官方原色', lf.filter === 'none', lf.filter);
+await page.evaluate(() => setSetting('theme', 'dark'));
+await page.evaluate(() => setSetting('logoAdapt', false)); await page.waitForTimeout(80);
+lf = await logoFilter();
+ok('F 设置开关可关闭适配', lf.filter === 'none', lf.filter);
+await page.evaluate(() => setSetting('logoAdapt', true));
+const progress = () => page.evaluate(() => ({
+  auto: document.querySelector('#artStatus').classList.contains('auto'),
+  width: parseFloat(document.querySelector('#artProgress i').style.width) || 0,
+  count: document.querySelector('#artStatusCount').textContent,
+  tip: document.querySelector('#artStatus').getAttribute('data-tip'),
+}));
+const p1 = await progress(); await page.waitForTimeout(700); const p2 = await progress();
+ok('F 顶栏轮播进度条与倒计时', p1.auto && p2.auto && p2.width > p1.width && /^\d+s$/.test(p2.count) && /\d+/.test(p2.tip), JSON.stringify({ p1, p2 }));
+await page.goto(BASE + '#/settings', { waitUntil: 'networkidle' });
+await page.click('[data-act="set"][data-k="portraitSet"][data-v="classic"]'); await page.waitForTimeout(120);
+const pOff = await progress();
+ok('F 关闭轮播后指引隐藏', !pOff.auto && pOff.width === 0 && pOff.count === '', JSON.stringify(pOff));
+await page.evaluate(() => setSetting('portraitSet', 'auto'));
+await page.goto(BASE + '#/settings', { waitUntil: 'networkidle' });
+const beforeNow = await page.evaluate(() => document.querySelector('#artStatusText').textContent);
+await page.click('[data-act="art-now"]'); await page.waitForTimeout(150);
+const afterNow = await page.evaluate(() => document.querySelector('#artStatusText').textContent);
+ok('F 设置页立即换一套', beforeNow !== afterNow && (await page.locator('#setArtStatus').count()) === 1, beforeNow + ' → ' + afterNow);
+const newKeys = ['art.status', 'art.autoHint', 'art.autoTip', 'art.autoOn', 'art.now', 'art.nowHint', 'cmd.artNext', 'set.logoAdapt', 'set.logoAdaptHint'];
+const dictMissing = await page.evaluate(keys => keys.flatMap(k => ['zh-CN', 'zh-TW', 'ja', 'en', 'ko'].filter(l => !ATLAS.ui[l][k]).map(l => l + ':' + k)), newKeys);
+ok('F 新增字典键五语齐全', dictMissing.length === 0, dictMissing.join(','));
 await page.goto(BASE + '#/settings', { waitUntil: 'networkidle' });
 ok('E 设置页含立绘套装卡', (await page.locator('.set-card').count()) === 5 && (await page.locator('[data-act="set"][data-k="portraitSet"]').count()) === 3);
 await page.evaluate(() => setSetting('portraitSet', 'classic'));

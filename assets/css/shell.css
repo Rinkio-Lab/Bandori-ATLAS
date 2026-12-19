@@ -77,6 +77,15 @@ html[data-hints="off"] .hint-strip, html[data-hints="off"] .note-strip { display
 }
 .app-shell[data-collapsed="true"] .sidebar [data-tip]:hover::after,
 [data-tip].tip-hover:hover::after { opacity: 1; transform: translateY(-50%) translateX(0); }
+/* 顶栏按钮的提示改朝下、右对齐，避免靠右时溢出视口 */
+.topbar .tb-right [data-tip]::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 9px); left: auto; right: 0;
+  transform: translateY(-4px); background: var(--bg4); color: var(--text);
+  border: 1px solid var(--border2); border-radius: 5px; padding: 5px 9px; font-size: .7rem;
+  white-space: nowrap; pointer-events: none; opacity: 0; transition: .16s var(--ease);
+  z-index: 90; box-shadow: 0 8px 24px var(--shadow);
+}
+.topbar .tb-right [data-tip]:hover::after { opacity: 1; transform: translateY(0); }
 
 /* ---------- 顶栏 ---------- */
 .topbar { height: var(--tb-h); min-height: var(--tb-h); padding: 0 clamp(14px, 2vw, 28px); margin: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--border); background: var(--bg); flex: none; }
@@ -175,11 +184,30 @@ html[data-hints="off"] .hint-strip, html[data-hints="off"] .note-strip { display
 .sr-kbd { flex: none; font-family: var(--mono); font-size: .64rem; color: var(--text3); background: var(--bg4); border: 1px solid var(--border); border-radius: 4px; padding: 2px 6px; max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .search-box .search-hint { color: var(--text2); }
 
+/* ---------- 官方 LOGO 的深色模式适配（纯显示层，不改动图片文件） ----------
+   5 张官方 LOGO 主体是黑 / 深紫 / 深蓝字，透明底贴在暗背景上几乎看不见。
+   invert(1) hue-rotate(180deg) 只提亮暗部并保留色相（黑→白、深紫→浅紫），
+   只在深色主题 + 设置开关打开时生效；关闭开关或浅色主题即还原官方原色。 */
+html[data-theme="dark"][data-logo-adapt="on"] img.logo.ink-dark { filter: invert(1) hue-rotate(180deg); }
+
 /* ---------- 双立绘套装（顶栏状态 / 单条目切换 / 11 周年构图） ---------- */
-.tb-art { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border: 1px solid var(--border); border-radius: 4px; background: var(--bg3); color: var(--text2); font: inherit; font-size: .72rem; cursor: pointer; transition: all .2s; }
+.tb-art { position: relative; display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border: 1px solid var(--border); border-radius: 4px; background: var(--bg3); color: var(--text2); font: inherit; font-size: .72rem; cursor: pointer; transition: all .2s; }
 .tb-art:hover, .tb-art.on { color: var(--text); border-color: var(--accent); }
-.tb-art-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--text3); transition: all .2s; }
+.tb-art-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--text3); transition: all .2s; flex: none; }
 .tb-art.on .tb-art-dot { background: var(--accent); box-shadow: 0 0 6px var(--accent); }
+.tb-art.auto { border-color: color-mix(in srgb, var(--accent) 48%, var(--border)); color: var(--text); }
+.tb-art.auto .tb-art-dot { animation: artDot 2.4s ease-in-out infinite; }
+@keyframes artDot { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+.tb-art-count { font-family: var(--mono); font-size: .62rem; color: var(--accent); min-width: 20px; text-align: right; }
+.tb-art:not(.auto) .tb-art-count { display: none; }
+/* 轮播进度：按钮底部 2px 细条，宽度由 updateArtProgress() 每 200ms 同步 */
+.tb-art-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; overflow: hidden; border-radius: 0 0 3px 3px; opacity: 0; transition: opacity .2s; }
+.tb-art.auto .tb-art-progress { opacity: 1; }
+.tb-art-progress i { display: block; height: 100%; width: 0; background: var(--accent); box-shadow: 0 0 6px var(--accent); }
+.tb-art.switched { animation: artFlash .9s ease; }
+@keyframes artFlash { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); } 30% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 30%, transparent); } 100% { box-shadow: 0 0 0 0 transparent; } }
+html[data-motion="off"] .tb-art.auto .tb-art-dot { animation: none; }
+html[data-motion="off"] .tb-art.switched { animation: none; }
 .art-swap { position: absolute; top: 7px; left: 8px; z-index: 5; min-width: 26px; height: 22px; padding: 0 5px; border: 1px solid var(--border2); border-radius: 4px; background: rgba(20,21,28,.78); color: var(--text2); font: inherit; font-size: .62rem; cursor: pointer; backdrop-filter: blur(3px); transition: all .18s; }
 .art-swap:hover { color: #fff; border-color: var(--accent); background: var(--accent); }
 .art-swap.on { color: var(--accent); border-color: var(--accent); }

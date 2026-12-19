@@ -2183,6 +2183,69 @@
     "en": "The \"11th Anniv.\" portraits and 12 official logos come from the official bang-dream.com member pages. Copyright © BanG Dream! Project / © Bushiroad Inc. They are unmodified (no crop, redraw or re-encode), only renamed and archived for non-commercial identification with attribution. Classic portraits come from Bestdori / Our Notes and are likewise not owned by this repository. For derivative works, follow Bushiroad's official fan-creation guidelines. See NOTICE.md and THIRD_PARTY_ASSETS.md.",
     "ko": "「11주년」일러스트와 공식 로고 12장은 bang-dream.com 공식 멤버 페이지에서 가져왔으며, 저작권은 © BanG Dream! Project / © Bushiroad Inc. 에 있습니다. 크롭·리드로·재인코딩 없이 이름만 바꿔 보관하며 비영리 식별 목적으로 출처를 표기합니다. 기본 일러스트는 Bestdori / Our Notes 유래로 역시 본 저장소 소유가 아닙니다. 2차 창작은 Bushiroad 공식 가이드라인을 따르세요. NOTICE.md 및 THIRD_PARTY_ASSETS.md 참고."
   },
+  "art.status": {
+    "zh-CN": "当前状态",
+    "zh-TW": "目前狀態",
+    "ja": "現在の状態",
+    "en": "Status",
+    "ko": "현재 상태"
+  },
+  "art.autoHint": {
+    "zh-CN": "顶栏按钮显示倒计时与进度条；点击可循环切换套装，设置页可调轮播间隔",
+    "zh-TW": "頂欄按鈕顯示倒數與進度條；點擊可循環切換套裝，設定頁可調輪播間隔",
+    "ja": "上部バーにカウントダウンと進捗バーを表示。クリックでセット循環、設定で間隔変更",
+    "en": "The top-bar chip shows a countdown and progress bar; click it to cycle sets, change the interval here",
+    "ko": "상단 버튼에 카운트다운·진행 표시, 클릭 시 세트 순환, 여기서 주기 조정"
+  },
+  "art.autoTip": {
+    "zh-CN": "自动轮播中 · 当前 {set} · {s} 秒后切换；点击切换套装，Shift+点击立即换一套",
+    "zh-TW": "自動輪播中 · 目前 {set} · {s} 秒後切換；點擊切換套裝，Shift+點擊立即換一套",
+    "ja": "自動切替中 · 現在 {set} · {s} 秒後に切替（クリックでセット変更、Shift+クリックで即切替）",
+    "en": "Auto rotate · now {set} · switching in {s}s; click to change sets, Shift+click to switch now",
+    "ko": "자동 전환 중 · 현재 {set} · {s}초 후 전환；클릭 시 세트 변경, Shift+클릭 시 즉시 전환"
+  },
+  "art.autoOn": {
+    "zh-CN": "两套立绘自动轮播已开启：看右上角倒计时 / 进度条，点那颗按钮可切换套装",
+    "zh-TW": "兩套立繪自動輪播已開啟：看右上角倒數 / 進度條，點該按鈕可切換套裝",
+    "ja": "立ち絵の自動切替が有効です：右上のカウントダウン / 進捗バー、クリックでセット切替",
+    "en": "Auto rotate is on: watch the countdown / progress bar at the top right, click the chip to change sets",
+    "ko": "일러스트 자동 전환 켜짐: 오른쪽 상단 카운트다운·진행 표시, 클릭 시 세트 변경"
+  },
+  "art.now": {
+    "zh-CN": "立即换一套",
+    "zh-TW": "立刻換一套",
+    "ja": "今すぐ切り替え",
+    "en": "Switch now",
+    "ko": "지금 전환"
+  },
+  "art.nowHint": {
+    "zh-CN": "不用等倒计时，马上切到另一套并重新开始计时；命令面板里也有 art:now",
+    "zh-TW": "不用等倒數，馬上切到另一套並重新計時；命令面板也有 art:now",
+    "ja": "カウントダウンを待たず即切替し、計時をリセット（コマンド art:now も可）",
+    "en": "Skip the countdown and switch immediately, restarting the timer; also available as art:now",
+    "ko": "카운트다운 없이 즉시 전환하고 타이머 재시작（명령 art:now 도 가능）"
+  },
+  "cmd.artNext": {
+    "zh-CN": "立即切换立绘套装",
+    "zh-TW": "立即切換立繪套裝",
+    "ja": "立ち絵セットを今すぐ切替",
+    "en": "Switch portrait set now",
+    "ko": "일러스트 세트 지금 전환"
+  },
+  "set.logoAdapt": {
+    "zh-CN": "深色模式 LOGO 适配",
+    "zh-TW": "深色模式 LOGO 適配",
+    "ja": "ダークモードのロゴ補正",
+    "en": "Dark-mode logo fix",
+    "ko": "다크 모드 로고 보정"
+  },
+  "set.logoAdaptHint": {
+    "zh-CN": "部分官方 LOGO 主体是黑 / 深色字，暗背景上看不见；深色模式下自动反相提亮并保留色相，只作用于显示、不改图片，可关掉看原色",
+    "zh-TW": "部分官方 LOGO 主體是黑 / 深色字，暗背景上看不見；深色模式自動反相提亮並保留色相，只作用於顯示、不改圖片，可關掉看原色",
+    "ja": "黒／濃色の公式ロゴは暗い背景で見えません。ダークモード時のみ表示層で反転・明るく補正（色相は保持、画像ファイルは無変更）。オフで原色",
+    "en": "Some official logos use black / dark lettering and vanish on dark backgrounds; in dark mode they are inverted and brightened at display level only (hue preserved, files untouched). Turn off to see the originals",
+    "ko": "일부 공식 로고가 검정·짙은 글자라 어두운 배경에서 안 보입니다. 다크 모드에서 표시 단계만 반전·밝게 보정（색상 유지, 파일 무변경）. 끄면 원본 색"
+  },
   "tip.artSet": {
     "zh-CN": "点击循环切换：原立绘 → 11周年 → 自动轮播",
     "zh-TW": "點擊循環切換：原立繪 → 11週年 → 自動輪播",
