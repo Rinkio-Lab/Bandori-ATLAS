@@ -26,8 +26,10 @@ deps:
 # ---- 操作与备注（手写）----
 notes: "2026-12-13 由 E:\\ai_temp\\bandori-chronicle 按 Tea PM 规则迁入；旧项目只读副本在 legacy/BestDORI/，上一版年谱在 legacy/chronicle-v1/。站点现名 BanG Dream! ATLAS，故目录名从不匹配旧名的 Bandori Chronicle 改为 Bandori ATLAS。"
 commands:
-    - name: 本地预览
+    - name: 本地预览（默认含局域网）
       command: npm run serve
+    - name: 仅本机预览
+      command: npm run serve -- --local
     - name: 探测更新
       command: npm run check
     - name: 增量更新

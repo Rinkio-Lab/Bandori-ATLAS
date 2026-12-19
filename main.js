@@ -486,9 +486,12 @@ function renderGrid() {
     const slug = SLUG_OF_BD[c.bandId];
     const bandTag = slug ? '<span class="mini-bl">' + bl(slug, 'sm').replace(/^<span class="bl sm"[^>]*>/, '').replace(/<\/span>$/, '') + '</span>' : '<span class="tag">' + esc(L(BD_BAND[String(c.bandId)]?.name)) + '</span>';
     const kv = c.portrait || '';
+    // Our Notes 新团立绘是 562x1000 的全身图，卡片按 2/3 裁切时默认居中会切掉头部；
+    // kv-on 让这类立绘从顶端开始裁（老团立绘保持原有居中构图）。
+    const kvCls = /\/on\/characters-full\//.test(kv) ? ' kv-on' : '';
     return '<div class="char-card" data-act="char" data-id="' + c.id + '">'
       + '<div class="color-bar" style="background:' + color + '"></div>'
-      + '<div class="img-wrap">' + (kv ? '<img class="kv-img" src="' + kv + '" alt="" loading="lazy">' : '<div class="no-kv">' + esc(u('bd.noPortrait')) + '</div>')
+      + '<div class="img-wrap">' + (kv ? '<img class="kv-img' + kvCls + '" src="' + kv + '" alt="" loading="lazy">' : '<div class="no-kv">' + esc(u('bd.noPortrait')) + '</div>')
       + '<div class="kv-overlay"></div>' + (c.icon ? '<img class="char-icon" src="' + c.icon + '" alt="" loading="lazy">' : '')
       + favStar('char', c.id, name, '#/characters') + '</div>'
       + '<div class="card-body"><div class="name">' + hi(name, q) + '</div><div class="name-en">' + hi(en, q) + '</div>'

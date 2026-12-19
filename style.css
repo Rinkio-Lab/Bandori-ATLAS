@@ -147,9 +147,12 @@ kbd { font-family:var(--mono); font-size:.65rem; border:1px solid var(--border2)
 .char-card:hover { border-color:var(--accent); transform:translateY(-2px); box-shadow:0 6px 24px var(--shadow); }
 .char-card .img-wrap { width:100%; aspect-ratio:2/3; overflow:hidden; position:relative; background:var(--bg3); }
 .char-card .img-wrap .kv-img { width:100%; height:100%; object-fit:cover; transition:transform .3s; }
+/* 新团全身立绘：从顶端裁切，保证脸部完整可见（老团立绘仍是默认 50% 50%） */
+.char-card .img-wrap .kv-img.kv-on { object-position:50% 0%; }
 .char-card:hover .img-wrap .kv-img { transform:scale(1.03); }
 .char-card .img-wrap .kv-overlay { position:absolute; bottom:0; left:0; right:0; height:55%; background:linear-gradient(transparent,var(--bg2)); }
-.char-card .char-icon { position:absolute; bottom:56px; left:10px; width:56px; height:56px; border-radius:50%; border:2px solid rgba(255,255,255,.25); background:var(--bg); object-fit:cover; z-index:3; box-shadow:0 2px 8px rgba(0,0,0,.4); }
+/* 小图标贴近卡片下方的名字（历史问题：原来 bottom:56px，与名字相隔 66px） */
+.char-card .char-icon { position:absolute; bottom:10px; left:10px; width:56px; height:56px; border-radius:50%; border:2px solid rgba(255,255,255,.25); background:var(--bg); object-fit:cover; z-index:3; box-shadow:0 2px 8px rgba(0,0,0,.4); }
 .char-card .card-body { padding:10px 12px 12px; position:relative; z-index:2; background:var(--bg2); }
 .char-card .name { font-size:.95rem; font-weight:700; margin-bottom:1px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .char-card .name-en { font-size:.72rem; color:var(--text2); margin-bottom:6px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }

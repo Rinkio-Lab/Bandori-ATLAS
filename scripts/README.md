@@ -11,7 +11,8 @@
 ## 一、快速开始
 
 ```bash
-npm run serve            # 本地预览 http://127.0.0.1:8931/（零依赖）
+npm run serve            # 预览 http://127.0.0.1:8931/（零依赖，默认同时可局域网访问）
+npm run serve -- --local # 只监听 127.0.0.1；也可 npm run serve -- 8933 换端口
 npm run check            # 只探测上游有没有更新，不写文件；退出码 2 = 有更新
 npm run update           # 增量同步变化的数据 + 图片 + 重建前端数据
 npm run build            # 完全离线，从 data/raw 重建 assets/data/*.js
@@ -70,7 +71,7 @@ Our Notes  https://ournotes-wiki.xyz/img/{characters-full|characters|bands|bands
 |---|---|
 | `common.mjs` | 路径常量、限速 `politeFetch`、SHA-256、JSON 读写、`data/manifest.json` 清单 |
 | `html-utils.mjs` | 零依赖 HTML 解析助手（`cards` / `kv` / `table` / `ids` / `strip`），供 Our Notes 抓取脚本使用 |
-| `serve.mjs` | 零依赖静态服务：`node scripts/serve.mjs [port] [--no-open]`，只监听 127.0.0.1，含 MIME / 目录穿越防护 |
+| `serve.mjs` | 零依赖静态服务：`node scripts/serve.mjs [port] [--local] [--host <addr>]`。默认监听 `0.0.0.0` 并打印全部局域网 IPv4 地址，其他设备可直接打开；`--local` 只监听 127.0.0.1。含 MIME、目录穿越 / 隐藏目录 / `node_modules` 拦截、端口占用友好提示。局域网打不开时需在 Windows 防火墙放行 Node.js 的专用网络入站 |
 
 ---
 

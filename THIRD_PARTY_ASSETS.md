@@ -30,7 +30,7 @@
 | [旧项目 BestDORI 只读完整副本](#legacy-bestdori) | 15 | 4.28 MB | **不归仓库所有者** | 原项目未声明许可 → 归原作者所有；仅只读复制、未改动 | 2026-08-12 的 Bestdori Character Browser v2.0 完整包（LG1） |
 | [调研产物：抓取页快照、探针数据与截图](#research) | 102 | 14.03 MB | **不归仓库所有者** | 混合：CC BY-NC-SA 4.0（萌娘百科 / bandori.fans 原创文本）、CC BY-SA（Wikipedia / Fandom）、其余未明示许可 → 归原作者所有 | bestdori.com、bandori.fans、萌娘百科、Wikipedia / Fandom、OtoNote、Our Notes Wiki 的页面快照与解析中间产物 |
 | [本项目上一版备份（自有）](#own-legacy) | 5 | 0.12 MB | 自有（MIT） | MIT（与仓库一致） | 本项目 CiRCLE 年譜 v0.9 旧版文件（LG2） |
-| [本项目原创代码、样式、字典与文档（MIT）](#own) | 52 | 0.76 MB | 自有（MIT） | MIT License（仓库根目录 LICENSE） | 本项目编写 |
+| [本项目原创代码、样式、字典与文档（MIT）](#own) | 52 | 0.77 MB | 自有（MIT） | MIT License（仓库根目录 LICENSE） | 本项目编写 |
 
 <a id="fonts"></a>
 
@@ -1857,13 +1857,13 @@ legacy/chronicle-v1/style.css  (30191 B)
 - **许可**：MIT License（仓库根目录 LICENSE）
 - **来源**：本项目编写
 - **说明**：包含 index.html、main.js、style.css、assets/css/（除生成物外）、assets/js/player.js、scripts/、docs/、lang/、package.json、.teaproject、.gitignore、README.md、NOTICE.md、data/manifest.json、data/UPDATE-LOG.md 等。
-- **文件数 / 体积**：52 个 / 0.76 MB
+- **文件数 / 体积**：52 个 / 0.77 MB
 
 <details><summary>展开完整文件列表（52 个）</summary>
 
 ```text
 .gitignore  (375 B)
-.teaproject  (1738 B)
+.teaproject  (1830 B)
 assets/css/fonts.css  (201683 B)
 assets/css/player.css  (8120 B)
 assets/css/shell.css  (16693 B)
@@ -1872,7 +1872,7 @@ assets/js/player.js  (12627 B)
 data/manifest.json  (41925 B)
 data/UPDATE-LOG.md  (408 B)
 docs/功能规划.md  (23556 B)
-docs/数据更新.md  (11100 B)
+docs/数据更新.md  (11178 B)
 docs/数据来源.md  (9331 B)
 index.html  (10692 B)
 lang/en.json  (2291 B)
@@ -1882,10 +1882,10 @@ lang/ko.json  (2457 B)
 lang/zh-CN.json  (2269 B)
 lang/zh-TW.json  (2269 B)
 LICENSE  (1084 B)
-main.js  (148071 B)
+main.js  (148360 B)
 NOTICE.md  (2906 B)
 package.json  (1334 B)
-README.md  (12493 B)
+README.md  (12786 B)
 scripts/atlas_check.mjs  (4009 B)
 scripts/build_core.py  (24358 B)
 scripts/build_lives.py  (3871 B)
@@ -1906,14 +1906,14 @@ scripts/html-utils.mjs  (3360 B)
 scripts/imgcheck.mjs  (988 B)
 scripts/parse_events.py  (1539 B)
 scripts/parse_moe.py  (2250 B)
-scripts/README.md  (9596 B)
+scripts/README.md  (9971 B)
 scripts/scrape-bestdori-songs.mjs  (3817 B)
 scripts/scrape-ournotes.mjs  (11798 B)
 scripts/seed-cache.mjs  (1969 B)
-scripts/serve.mjs  (1852 B)
+scripts/serve.mjs  (3963 B)
 scripts/update.mjs  (5014 B)
 scripts/verify.mjs  (18650 B)
-style.css  (35014 B)
+style.css  (35290 B)
 ```
 
 </details>

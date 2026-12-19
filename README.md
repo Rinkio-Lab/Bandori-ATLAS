@@ -11,7 +11,10 @@
 ## 快速开始
 
 ```bash
-npm run serve          # http://127.0.0.1:8931/（零依赖静态服务）
+npm run serve          # 零依赖静态服务：本机 http://127.0.0.1:8931/
+                       # 同时监听 0.0.0.0，启动时会打印 http://<局域网IP>:8931/
+                       # 供手机 / 平板等同一局域网设备打开；加 --local 则只监听本机
+npm run serve -- --local   # 仅本机；也可 npm run serve -- 8933 --local 换端口
 ```
 
 只需要 Node ≥ 18（仅用于本地服务与更新脚本）。网页本身是纯静态 HTML/CSS/JS，双击 `index.html` 用 `file://` 打开也能浏览（语言包、数据、字体均已本地化，无需 fetch 数据；曲目封面与部分卡面仍会按需从 bestdori.com 加载）。
