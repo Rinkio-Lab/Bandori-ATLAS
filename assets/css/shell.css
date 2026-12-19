@@ -150,6 +150,25 @@ html[data-hints="off"] .hint-strip, html[data-hints="off"] .note-strip { display
 .lib-recent { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
 .lib-recent a { font-size: .72rem; color: var(--text2); background: var(--bg3); border: 1px solid var(--border); border-radius: 5px; padding: 4px 9px; }
 .lib-recent a:hover { color: var(--text); border-color: var(--accent); text-decoration: none; }
+.lib-nav button.lib-fav-jump { margin-left: auto; }
+
+/* ---------- 我的收藏 ---------- */
+.fav-star { position: absolute; z-index: 3; top: 7px; right: 8px; width: 28px; height: 28px; line-height: 26px; padding: 0;
+  border: 1px solid var(--border2); border-radius: 50%; background: color-mix(in srgb, var(--bg) 78%, transparent);
+  color: var(--text2); font-size: .95rem; cursor: pointer; transition: .16s var(--ease); }
+.fav-star:hover, .fav-star.on { color: var(--accent); border-color: var(--accent); background: var(--bg); transform: scale(1.08); }
+.char-card .img-wrap { position: relative; }
+.detail-fav { position: absolute; top: 12px; right: 46px; z-index: 4; }
+.detail-fav .fav-star { position: static; width: 30px; height: 30px; line-height: 28px; }
+#modalInner { position: relative; }
+.fav-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; margin: 10px 0 22px; }
+.fav-tile { display: flex; align-items: stretch; background: var(--bg2); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 7px; overflow: hidden; }
+.fav-open { flex: 1; min-width: 0; text-align: left; display: flex; flex-direction: column; gap: 4px; padding: 11px 13px; border: 0; background: transparent; color: var(--text); cursor: pointer; }
+.fav-open:hover b { color: var(--accent); }
+.fav-open b { font-size: .82rem; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fav-open small { font-family: var(--mono); font-size: .64rem; color: var(--text3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fav-x { width: 34px; border: 0; border-left: 1px dashed var(--border); background: transparent; color: var(--text3); font-size: 1.05rem; cursor: pointer; }
+.fav-x:hover { color: var(--accent); background: var(--bg3); }
 
 /* ---------- 响应式 ---------- */
 @media (max-width: 900px) {

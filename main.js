@@ -266,6 +266,7 @@ const ICON = {
   quote: '<path d="M5 5h14v14H5zM8 9h8M8 13h8M8 17h5"/>',
   gear: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/>',
+  star: '<path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/>',
   music: '<path d="M9 18V5l11-2v13M9 18a3 3 0 11-6 0 3 3 0 016 0zM20 16a3 3 0 11-6 0 3 3 0 016 0z"/>',
 };
 const svg = k => '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + (ICON[k] || ICON.grid) + '</svg>';
@@ -276,7 +277,7 @@ const SB_GROUPS = [
   ] },
   { label: 'sb.reference', items: [
     ['library', '#/library', 'nav.library', 'folder'], ['catalog', '#/catalog', 'nav.catalog', 'list'],
-    ['sources', '#/sources', 'nav.sources', 'quote'],
+    ['favorites', '#/favorites', 'nav.favorites', 'star'], ['sources', '#/sources', 'nav.sources', 'quote'],
   ] },
   { label: 'sb.system', items: [['settings', '#/settings', 'nav.settings', 'gear'], ['about', '#/about', 'nav.about', 'info']] },
 ];
@@ -285,7 +286,7 @@ function applyChrome() {
   applySettings();
   $('#sbNav').innerHTML = SB_GROUPS.map(g => '<div class="sb-group"><div class="sb-group-label">' + esc(u(g.label)) + '</div>'
     + g.items.map(([id, href, key, ic], i) => '<a class="sb-link' + (isActiveNav(id) ? ' active' : '') + '" href="' + href + '" data-tip="' + esc(u(key)) + '">'
-      + svg(ic) + '<span>' + esc(u(key)) + '</span><span class="n">' + String(i + 1).padStart(2, '0') + '</span></a>').join('') + '</div>').join('');
+      + svg(ic) + '<span>' + esc(u(key)) + '</span><span class="n">' + (id === 'favorites' ? favs().length : String(i + 1).padStart(2, '0')) + '</span></a>').join('') + '</div>').join('');
   $('#sbFoot').innerHTML = '<span class="dot"></span><span class="sb-foot-text">' + esc(ALL_CHARS.length + ' chars · ' + (CAT.songs.length + (ON.songs || []).length) + ' songs · ' + C.bands.length + ' bands') + '</span>';
   const head = (state.route.replace(/^#\//, '').split('/')[0] || 'characters');
   const cur = NAV.find(([id]) => id === head);
@@ -360,6 +361,7 @@ function route() {
     case 'lives': html = viewLives(); break;
     case 'catalog': if (parts[1] && CAT_TABS[parts[1]]) state.catTab = parts[1]; html = viewCatalog(); break;
     case 'library': html = viewLibrary(); break;
+    case 'favorites': html = viewFavorites(); break;
     case 'settings': html = viewSettings(); break;
     case 'sources': html = viewSources(); break;
     case 'about': html = viewAbout(); break;
@@ -485,7 +487,8 @@ function renderGrid() {
     return '<div class="char-card" data-act="char" data-id="' + c.id + '">'
       + '<div class="color-bar" style="background:' + color + '"></div>'
       + '<div class="img-wrap">' + (kv ? '<img class="kv-img" src="' + kv + '" alt="" loading="lazy">' : '<div class="no-kv">' + esc(u('bd.noPortrait')) + '</div>')
-      + '<div class="kv-overlay"></div>' + (c.icon ? '<img class="char-icon" src="' + c.icon + '" alt="" loading="lazy">' : '') + '</div>'
+      + '<div class="kv-overlay"></div>' + (c.icon ? '<img class="char-icon" src="' + c.icon + '" alt="" loading="lazy">' : '')
+      + favStar('char', c.id, name, '#/characters') + '</div>'
       + '<div class="card-body"><div class="name">' + hi(name, q) + '</div><div class="name-en">' + hi(en, q) + '</div>'
       + '<div class="tags">' + bandTag + (cv ? '<span class="tag cv">CV: ' + hi(cv, q) + '</span>' : '') + '</div></div></div>';
   }).join('');
@@ -558,9 +561,13 @@ function audioBtn(url, src, meta) {
   return '<button class="play-btn" data-act="play" data-key="' + esc(key) + '" title="' + esc(u('x.audioNote')) + '">▶ ' + esc(u('x.play')) + '</button>';
 }
 /** 统一的详情弹层：cfg = {kicker,title,sub,img,player,fields:[[label,html]],html,src,footer} */
+let ACTIVE_DETAIL = null;   // showDetailFor 传入的 kind/id，供 openDetail 生成收藏星标
 function openDetail(cfg) {
   const fields = (cfg.fields || []).filter(x => x[1]).map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + v + '</td></tr>').join('');
+  const fav = ACTIVE_DETAIL ? { type: ACTIVE_DETAIL.kind, id: ACTIVE_DETAIL.id, title: cfg.title, hash: state.route } : null;
+  ACTIVE_DETAIL = null;
   $('#modalInner').innerHTML = '<button class="modal-close" data-act="close-modal">&times;</button>'
+    + (fav ? '<div class="detail-fav">' + favStar(fav.type, fav.id, fav.title, fav.hash) + '</div>' : '')
     + '<div class="detail-head">' + (cfg.img ? '<div class="detail-art"><img src="' + esc(cfg.img) + '" alt="" loading="lazy"></div>' : '')
     + '<div class="detail-titles"><div class="kicker">' + esc(cfg.kicker || u('x.detailTitle')) + '</div><h2>' + esc(cfg.title || '') + '</h2>'
     + (cfg.sub ? '<div class="sub">' + cfg.sub + '</div>' : '')
@@ -761,6 +768,7 @@ function showBandRow(key) {
 }
 /** 统一分派：所有 data-act="detail" 的行都走这里 */
 function showDetailFor(kind, id) {
+  ACTIVE_DETAIL = { kind: String(kind), id: String(id) };
   switch (kind) {
     case 'song': return showSongDetail(id);
     case 'onchar': return showOnChar(Number(id));
@@ -1213,12 +1221,64 @@ const LIB_PAGES = [
   ['music', '#/catalog/onsnaps', 'cat.onSnaps', 'lib.d.onsnaps', () => (ON.snaps || []).length, 'SNAPS'],
   ['music', '#/catalog/costumes', 'cat.costumes', 'lib.d.costumes', () => CAT.costumes.length, 'COSTUMES'],
   ['system', '#/sources', 'nav.sources', 'lib.d.sources', () => SOURCES.length, 'SOURCES'],
+  ['system', '#/favorites', 'nav.favorites', 'lib.d.favorites', () => favs().length, 'FAVORITES'],
   ['system', '#/settings', 'nav.settings', 'lib.d.settings', () => Object.keys(SETTINGS).length, 'CONFIG'],
   ['system', '#/about', 'nav.about', 'lib.d.about', () => 16, 'ABOUT'],
 ];
 const libTitle = k => (u(k) !== k ? u(k) : (t(k) !== k ? t(k) : k));
 function readList(k) { try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) { return []; } }
 function writeList(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+// ============================================================
+// 我的收藏：{ type, id, title, hash, at }，type 与 showDetailFor 的 kind 对齐
+// ============================================================
+const FAV_KEY = 'atlas-favs';
+const favs = () => readList(FAV_KEY);
+const isFav = (type, id) => favs().some(f => f.type === type && String(f.id) === String(id));
+function favStar(type, id, title, hash) {
+  const on = isFav(type, id), label = on ? u('fav.remove') : u('fav.add');
+  return '<button class="fav-star' + (on ? ' on' : '') + '" data-act="fav-toggle" data-type="' + esc(type) + '" data-id="' + esc(id) + '"'
+    + ' data-title="' + esc(title || '') + '" data-hash="' + esc(hash || state.route) + '" title="' + esc(label) + '" aria-label="' + esc(label) + '">'
+    + (on ? '★' : '☆') + '</button>';
+}
+function toggleFav(type, id, title, hash) {
+  const list = favs(), key = String(id);
+  const next = list.filter(f => !(f.type === type && String(f.id) === key));
+  const added = next.length === list.length;
+  if (added) next.unshift({ type: String(type), id: key, title: title || (type + ':' + key), hash: hash || state.route, at: Date.now() });
+  writeList(FAV_KEY, next.slice(0, 500));
+  toast(added ? u('fav.added') : u('fav.removed'));
+  return added;
+}
+function openFav(f) {
+  if (f.type === 'page') { goto(f.hash || '#/favorites'); return; }
+  if (f.type === 'char') { if (state.route !== '#/characters') goto('#/characters'); setTimeout(() => showChar(f.id), 70); return; }
+  const target = f.hash || state.route;
+  if (target !== state.route) goto(target);
+  setTimeout(() => showDetailFor(f.type, f.id), 90);
+}
+function viewFavorites() {
+  const list = favs();
+  let h = pageHead('11 / ' + u('nav.favorites'), u('sec.favorites'), u('lead.favorites'), list.length + ' SAVED');
+  h += '<div class="subbar">'
+    + '<button class="btn ghost" data-act="fav-export">' + esc(u('fav.export')) + '</button>'
+    + '<button class="btn ghost" data-act="fav-import">' + esc(u('fav.import')) + '</button>'
+    + '<button class="btn ghost" data-act="fav-clear">' + esc(u('fav.clear')) + '</button>'
+    + '<input type="file" id="favImport" accept="application/json,.json" hidden>'
+    + '<span class="count">' + list.length + ' ' + u('fav.count') + '</span></div>';
+  if (!list.length) return h + '<div class="card muted">' + esc(u('fav.empty')) + '</div>';
+  const groups = {};
+  list.forEach(f => (groups[f.type] = groups[f.type] || []).push(f));
+  Object.entries(groups).forEach(([type, arr]) => {
+    h += '<div class="sec-title"><span class="num">★</span><h2>' + esc(type.toUpperCase()) + '</h2><span class="aside">' + arr.length + ' ' + esc(u('fav.count')) + '</span></div>';
+    h += '<div class="fav-grid">' + arr.map(f =>
+      '<div class="fav-tile"><button class="fav-open" data-act="fav-open" data-type="' + esc(f.type) + '" data-id="' + esc(f.id) + '" data-hash="' + esc(f.hash || '') + '">'
+      + '<b>' + esc(f.title) + '</b><small>' + esc(f.hash || '') + ' · #' + esc(f.id) + '</small></button>'
+      + '<button class="fav-x" data-act="fav-remove" data-type="' + esc(f.type) + '" data-id="' + esc(f.id) + '" title="' + esc(u('fav.remove')) + '">×</button></div>').join('') + '</div>';
+  });
+  h += '<div class="note-strip">' + esc(u('set.localOnly')) + '</div>';
+  return h;
+}
 function rememberPage(h) {
   const r = readList('atlas-recent').filter(x => x !== h); r.unshift(h);
   writeList('atlas-recent', r.slice(0, 12));
@@ -1229,7 +1289,8 @@ function viewLibrary() {
   let h = pageHead('00 / ' + u('nav.library'), u('sec.library'), u('lead.library'), LIB_PAGES.length + ' PAGES');
   h += '<div class="lib-nav">' + LIB_CATS.map(([id, key]) => '<button data-act="lib-cat" data-cat="' + id + '" class="' + (cat === id ? 'on' : '') + '">'
     + esc(u(key)) + '<span class="n">' + (id === 'all' ? LIB_PAGES.length : LIB_PAGES.filter(p => p[0] === id).length) + '</span></button>').join('')
-    + '<button data-act="lib-cat" data-cat="pinned" class="' + (cat === 'pinned' ? 'on' : '') + '">★ ' + esc(u('lib.pinned')) + '<span class="n">' + pins.length + '</span></button></div>';
+    + '<button data-act="lib-cat" data-cat="pinned" class="' + (cat === 'pinned' ? 'on' : '') + '">★ ' + esc(u('lib.pinned')) + '<span class="n">' + pins.length + '</span></button>'
+    + '<button data-act="goto" data-h="#/favorites" class="lib-fav-jump">★ ' + esc(u('nav.favorites')) + '<span class="n">' + favs().length + '</span></button></div>';
   if (cat === 'all' && recent.length) {
     h += '<div class="sec-title"><span class="num">R</span><h2>' + esc(u('lib.recent')) + '</h2></div><div class="lib-recent">'
       + recent.slice(0, 8).map(x => { const p = LIB_PAGES.find(y => y[1] === x); return '<a href="' + esc(x) + '">' + esc(p ? libTitle(p[2]) : x) + '</a>'; }).join('') + '</div>';
@@ -1283,9 +1344,10 @@ function viewSettings() {
   h += '<div class="set-card"><h3><span class="num">04</span>' + esc(u('set.data')) + '</h3>'
     + '<div class="set-stat">' + [
       [ALL_CHARS.length + ' chars'], [(CAT.songs.length + (ON.songs || []).length) + ' songs'], [C.bands.length + ' bands'],
-      [SOURCES.length + ' sources'], [Object.keys(AtlasPlayer.state.map).length + ' queued'], [BD.meta.generated.slice(0, 10) + ' build'],
+      [SOURCES.length + ' sources'], [favs().length + ' favorites'], [Object.keys(AtlasPlayer.state.map).length + ' queued'], [BD.meta.generated.slice(0, 10) + ' build'],
     ].map(x => '<span>' + esc(x[0]) + '</span>').join('') + '</div>'
     + setRow(u('set.reset'), u('set.resetHint'), '<button class="btn ghost" data-act="set-reset">' + esc(u('set.reset')) + '</button>')
+    + setRow(u('set.clearFavs'), '', '<button class="btn ghost" data-act="fav-clear">' + esc(u('set.clear')) + '</button>')
     + setRow(u('set.clearRecent'), '', '<button class="btn ghost" data-act="set-clear-recent">' + esc(u('set.clear')) + '</button>')
     + setRow(u('set.clearQueue'), '', '<button class="btn ghost" data-act="set-clear-queue">' + esc(u('set.clear')) + '</button>')
     + '<p class="muted" style="font-size:.7rem;margin-top:10px;line-height:1.7">' + esc(u('set.localOnly')) + '</p></div>';
@@ -1426,6 +1488,31 @@ document.addEventListener('click', ev => {
     case 'goto': goto(d.h); break;
     case 'lib-cat': state.libCat = d.cat; route(); break;
     case 'lib-pin': { const pins = readList('atlas-pins'), h2 = d.h; const i = pins.indexOf(h2); if (i >= 0) pins.splice(i, 1); else pins.push(h2); writeList('atlas-pins', pins); route(); break; }
+    case 'fav-toggle': {
+      toggleFav(d.type, d.id, d.title, d.hash);
+      // 就地刷新星标，不整页重绘（保留弹层与滚动位置）
+      $$('.fav-star[data-type="' + CSS.escape(d.type) + '"][data-id="' + CSS.escape(String(d.id)) + '"]').forEach(b => {
+        const on = isFav(d.type, d.id), label = on ? u('fav.remove') : u('fav.add');
+        b.classList.toggle('on', on); b.textContent = on ? '★' : '☆';
+        b.setAttribute('title', label); b.setAttribute('aria-label', label);
+      });
+      applyChrome();
+      if (state.route === '#/favorites') route();
+      break;
+    }
+    case 'fav-open': { const f = favs().find(x => x.type === d.type && String(x.id) === String(d.id)); if (f) openFav(f); break; }
+    case 'fav-remove': { writeList(FAV_KEY, favs().filter(f => !(f.type === d.type && String(f.id) === String(d.id)))); applyChrome(); route(); toast(u('fav.removed')); break; }
+    case 'fav-clear': writeList(FAV_KEY, []); applyChrome(); route(); toast(u('fav.cleared')); break;
+    case 'fav-export': {
+      try {
+        const blob = new Blob([JSON.stringify(favs(), null, 2)], { type: 'application/json' });
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+        a.download = 'atlas-favs-' + iso(today()) + '.json'; document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000); toast(u('fav.export'));
+      } catch (e) { toast(u('fav.importFail')); }
+      break;
+    }
+    case 'fav-import': $('#favImport')?.click(); break;
     case 'player-toggle': AtlasPlayer.toggle(AtlasPlayer.state.queue[AtlasPlayer.state.index]?.key); break;
     case 'player-mini-play': AtlasPlayer.toggle(AtlasPlayer.state.queue[AtlasPlayer.state.index]?.key); break;
     case 'player-prev': AtlasPlayer.prev(); break;
@@ -1488,6 +1575,21 @@ document.addEventListener('input', ev => {
   else if (ev.target.id === 'globalInput') doSearch(ev.target.value);
 });
 document.addEventListener('change', ev => {
+  if (ev.target.id === 'favImport') {
+    const file = ev.target.files?.[0]; if (!file) return;
+    file.text().then(txt => {
+      const data = JSON.parse(txt);
+      if (!Array.isArray(data)) throw new Error('not array');
+      const clean = data.filter(f => f && f.type && f.id != null).map(f => ({
+        type: String(f.type), id: String(f.id), title: String(f.title || f.id), hash: String(f.hash || ''), at: Number(f.at) || Date.now(),
+      }));
+      const known = new Set(favs().map(f => f.type + ':' + f.id));
+      writeList(FAV_KEY, favs().concat(clean.filter(f => !known.has(f.type + ':' + f.id))).slice(0, 500));
+      applyChrome(); route(); toast(u('fav.importOk'));
+    }).catch(() => toast(u('fav.importFail')));
+    ev.target.value = '';
+    return;
+  }
   const a = ev.target.dataset.act;
   if (a === 'constellation') { state.constellation = ev.target.value; renderGrid(); }
   else if (a === 'tl-kind') { state.tlKind = ev.target.value; route(); }

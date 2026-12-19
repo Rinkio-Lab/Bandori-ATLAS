@@ -149,6 +149,31 @@ const dupes = await page.evaluate(() => [...document.querySelectorAll('#searchRe
 ok('P4 索引无重复 ON 角色条目', dupes === 0, String(dupes));
 await page.keyboard.press('Escape');
 
+// ---- 阶段 A 回归断言 ----
+console.log('== 阶段 A 回归 ==');
+await page.evaluate(() => localStorage.removeItem('atlas-favs'));
+await page.goto(BASE + '#/characters', { waitUntil: 'networkidle' });
+await page.locator('.char-card .fav-star').first().click(); await page.waitForTimeout(120);
+const fav1 = await page.evaluate(() => ({ n: JSON.parse(localStorage.getItem('atlas-favs') || '[]').length, on: document.querySelector('.char-card .fav-star.on') !== null, badge: document.querySelector('.sb-link[href="#/favorites"] .n')?.textContent }));
+ok('A 角色卡加收藏', fav1.n === 1 && fav1.on, JSON.stringify(fav1));
+await page.reload({ waitUntil: 'networkidle' });
+ok('A 收藏持久化', await page.evaluate(() => JSON.parse(localStorage.getItem('atlas-favs') || '[]').length) === 1);
+await page.goto(BASE + '#/favorites', { waitUntil: 'networkidle' });
+ok('A 收藏页与侧栏计数', (await page.locator('.fav-tile').count()) === 1 && (await page.evaluate(() => document.querySelector('.sb-link[href="#/favorites"] .n')?.textContent)) === '1');
+ok('A 导入导出控件', (await page.locator('[data-act="fav-export"]').count()) === 1 && (await page.locator('#favImport').count()) === 1);
+await page.locator('.fav-open').first().click(); await page.waitForTimeout(200);
+ok('A 收藏条目可打开详情', (await page.locator('#modal.active').count()) === 1);
+await page.keyboard.press('Escape');
+await page.goto(BASE + '#/catalog', { waitUntil: 'networkidle' });
+await page.locator('table.data tbody tr').first().locator('td').nth(2).click(); await page.waitForTimeout(150);
+ok('A 详情弹层有星标', (await page.locator('.detail-fav .fav-star').count()) === 1);
+await page.locator('.detail-fav .fav-star').click(); await page.waitForTimeout(120);
+ok('A 详情弹层可加收藏', (await page.evaluate(() => JSON.parse(localStorage.getItem('atlas-favs') || '[]').length)) === 2);
+await page.keyboard.press('Escape');
+await page.goto(BASE + '#/favorites', { waitUntil: 'networkidle' });
+await page.click('[data-act="fav-clear"]'); await page.waitForTimeout(120);
+ok('A 清空收藏', (await page.evaluate(() => JSON.parse(localStorage.getItem('atlas-favs') || '[]').length)) === 0);
+
 console.log('== 汇总 ==');
 console.log(' 控制台错误', errs.length, errs.slice(0, 8));
 console.log(' 破损图片', broken.length, broken.slice(0, 8));

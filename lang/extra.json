@@ -1657,5 +1657,131 @@
     "ja": "切り替え",
     "en": "Toggle",
     "ko": "전환"
+  },
+  "nav.favorites": {
+    "zh-CN": "我的收藏",
+    "zh-TW": "我的收藏",
+    "ja": "お気に入り",
+    "en": "Favorites",
+    "ko": "즐겨찾기"
+  },
+  "sec.favorites": {
+    "zh-CN": "我的收藏",
+    "zh-TW": "我的收藏",
+    "ja": "お気に入り",
+    "en": "Favorites",
+    "ko": "즐겨찾기"
+  },
+  "lead.favorites": {
+    "zh-CN": "把角色、曲目与资料条目收进个人清单，跨会话保留，可导出备份。",
+    "zh-TW": "把角色、曲目與資料條目收進個人清單，跨會話保留，可匯出備份。",
+    "ja": "キャラクターや楽曲、データ項目を個人リストに保存し、エクスポートできます。",
+    "en": "Keep characters, tracks and records in a personal list that survives reloads; exportable as JSON.",
+    "ko": "캐릭터·곡·항목을 개인 목록에 저장하고 JSON으로 내보낼 수 있습니다."
+  },
+  "fav.add": {
+    "zh-CN": "加入收藏",
+    "zh-TW": "加入收藏",
+    "ja": "お気に入りに追加",
+    "en": "Add to favorites",
+    "ko": "즐겨찾기에 추가"
+  },
+  "fav.remove": {
+    "zh-CN": "移出收藏",
+    "zh-TW": "移出收藏",
+    "ja": "お気に入りから削除",
+    "en": "Remove from favorites",
+    "ko": "즐겨찾기에서 제거"
+  },
+  "fav.added": {
+    "zh-CN": "已加入收藏",
+    "zh-TW": "已加入收藏",
+    "ja": "お気に入りに追加しました",
+    "en": "Added to favorites",
+    "ko": "즐겨찾기에 추가됨"
+  },
+  "fav.removed": {
+    "zh-CN": "已移出收藏",
+    "zh-TW": "已移出收藏",
+    "ja": "お気に入りから削除しました",
+    "en": "Removed from favorites",
+    "ko": "즐겨찾기에서 제거됨"
+  },
+  "fav.empty": {
+    "zh-CN": "还没有收藏 · 在角色卡或详情弹层点击 ★ 即可加入",
+    "zh-TW": "還沒有收藏 · 在角色卡或詳情彈層點擊 ★ 即可加入",
+    "ja": "お気に入りはまだありません · カードまたは詳細の ★ を押してください",
+    "en": "No favorites yet · click ★ on a card or in a detail panel",
+    "ko": "즐겨찾기가 없습니다 · 카드나 상세 창의 ★를 누르세요"
+  },
+  "fav.export": {
+    "zh-CN": "导出 JSON",
+    "zh-TW": "匯出 JSON",
+    "ja": "JSON を書き出す",
+    "en": "Export JSON",
+    "ko": "JSON 내보내기"
+  },
+  "fav.import": {
+    "zh-CN": "导入 JSON",
+    "zh-TW": "匯入 JSON",
+    "ja": "JSON を読み込む",
+    "en": "Import JSON",
+    "ko": "JSON 가져오기"
+  },
+  "fav.clear": {
+    "zh-CN": "清空收藏",
+    "zh-TW": "清空收藏",
+    "ja": "お気に入りを消去",
+    "en": "Clear favorites",
+    "ko": "즐겨찾기 비우기"
+  },
+  "fav.cleared": {
+    "zh-CN": "收藏已清空",
+    "zh-TW": "收藏已清空",
+    "ja": "お気に入りを消去しました",
+    "en": "Favorites cleared",
+    "ko": "즐겨찾기를 비웠습니다"
+  },
+  "fav.importOk": {
+    "zh-CN": "收藏导入完成",
+    "zh-TW": "收藏匯入完成",
+    "ja": "お気に入りを読み込みました",
+    "en": "Favorites imported",
+    "ko": "즐겨찾기를 가져왔습니다"
+  },
+  "fav.importFail": {
+    "zh-CN": "导入失败 · 需要本站点导出的 JSON 数组",
+    "zh-TW": "匯入失敗 · 需要本站點匯出的 JSON 陣列",
+    "ja": "読み込み失敗 · 本サイトの JSON 配列が必要です",
+    "en": "Import failed · expected a JSON array exported by this site",
+    "ko": "가져오기 실패 · 이 사이트에서 내보낸 JSON 배열이 필요합니다"
+  },
+  "fav.count": {
+    "zh-CN": "条收藏",
+    "zh-TW": "條收藏",
+    "ja": "件",
+    "en": "favorites",
+    "ko": "개"
+  },
+  "lib.d.favorites": {
+    "zh-CN": "个人收藏条目、导出与导入",
+    "zh-TW": "個人收藏條目、匯出與匯入",
+    "ja": "個人のお気に入り、書き出しと読み込み",
+    "en": "Personal favorites, export and import",
+    "ko": "개인 즐겨찾기, 내보내기와 가져오기"
+  },
+  "set.clearFavs": {
+    "zh-CN": "清空收藏",
+    "zh-TW": "清空收藏",
+    "ja": "お気に入りを消去",
+    "en": "Clear favorites",
+    "ko": "즐겨찾기 비우기"
+  },
+  "fav.open": {
+    "zh-CN": "打开",
+    "zh-TW": "開啟",
+    "ja": "開く",
+    "en": "Open",
+    "ko": "열기"
   }
 }
