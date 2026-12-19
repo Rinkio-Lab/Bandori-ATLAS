@@ -38,5 +38,7 @@ commands:
       command: npm run build
     - name: 全站自检
       command: npm run verify
+    - name: 导入官网 11 周年素材
+      command: npm run import:anniv
     - name: 重建第三方文件清单
       command: npm run legal:assets

@@ -10,6 +10,7 @@
  *   ATLAS.extra    追加来源、抓取日志、来源分类
  *   ATLAS.on       Our Notes 新团资料（Our Notes Wiki + OtoNote，脚本生成）
  *   ATLAS.songMeta Bestdori 逐曲详情：试听音频 / 封面 / 制作人员（脚本生成）
+ *   ATLAS.anniv   官网 11 周年第二套立绘 + 无损 LOGO（import-anniv.mjs / build-data.mjs 生成）
  *   BC_DATA        CiRCLE 年譜：12 团 / 61 人 / 20 条来源 / 附属团体
  *   BC_DATA.worldEvents / realEvents / lives / songs / releases / news / setlists / featuredLive
  *   BC_I18N        年譜五语字典
@@ -22,6 +23,7 @@
 const BD = globalThis.ATLAS.bd, CAT = globalThis.ATLAS.catalog, UI = globalThis.ATLAS.ui, EX = globalThis.ATLAS.extra;
 const ON = globalThis.ATLAS.on || { bands: [], characters: [], songs: [], members: [], snaps: [], events: [], gachas: [], calendar: [], otoAudio: {}, media: {}, meta: {} };
 const SM = globalThis.ATLAS.songMeta || { songs: {} };
+const ANNIV = globalThis.ATLAS.anniv || { meta: {}, characters: {}, logos: {} };
 const C = globalThis.BC_DATA, I = globalThis.BC_I18N;
 const $ = s => document.querySelector(s), $$ = s => Array.from(document.querySelectorAll(s));
 const LANGS = ['zh-CN', 'zh-TW', 'ja', 'en', 'ko'];
@@ -60,6 +62,7 @@ const SETTINGS = {
   collapsed: false, fontScale: 100, serifTitles: true,
   home: 'characters', pageSize: 60, rowDetail: true, autoNext: true, visualBars: true,
   volume: 80, loop: 'off', showGroupArt: true, showHints: true,
+  portraitSet: 'classic', autoInterval: 12,
 };
 const ACCENTS = ['#e94560', '#4ecdc4', '#7c83c4', '#d09a45', '#3aa76d', '#a17bd0'];
 try {
@@ -90,9 +93,95 @@ function setSetting(k, v) {
   SETTINGS[k] = v; if (k === 'pageSize') state.catLimit = Number(v);
   if (k === 'lang') localStorage.setItem('atlas-lang', v);
   if (k === 'theme') localStorage.setItem('atlas-theme', v);
+  if (k === 'portraitSet' || k === 'autoInterval') configureArtTimer();
   saveSettings(); applySettings();
 }
 window.ATLAS_SETTINGS = SETTINGS;
+
+// ============================================================
+// 两套立绘：classic（既有 Bestdori / Our Notes）/ anniv（官网 11 周年）
+// 关键约定：全站同一时刻只展示同一套装，切换时只改 <img src>，不重渲染，
+// 因此滚动位置、详情弹层、播放器与搜索框都不受影响；单条目手动切换是临时覆盖。
+// ============================================================
+const ANNIV_CHARS = ANNIV.characters || {}, ANNIV_LOGOS = ANNIV.logos || {};
+const ART_SETS = ['classic', 'anniv', 'auto'];
+let activePortraitSet = SETTINGS.portraitSet === 'anniv' ? 'anniv' : 'classic';
+const ART_OVERRIDES = new Map();   // 角色 id -> 手动指定的套装（本次浏览有效，不持久化）
+let artTimer = null;
+/** [原立绘, 11周年立绘]；缺套装则用另一套兜底，保证不出现破图 */
+function portraitPair(c) {
+  const a = c?.portrait || '', b = ANNIV_CHARS[String(c?.id)] || '';
+  return [a || b, b || a];
+}
+function portraitSrc(c, set) { const [a, b] = portraitPair(c); return set === 'anniv' ? b : a; }
+const artSetOf = key => ART_OVERRIDES.get(key) || activePortraitSet;
+/** 给立绘 <img> 打上成对 data 属性，供 applyPortraitSet() 全站同步换源 */
+function pAttrs(c, cls) {
+  const [a, b] = portraitPair(c);
+  return 'class="' + (cls ? cls + ' ' : '') + (a !== b ? 'portrait-swap' : 'local-art') + '"'
+    + ' data-pa="' + esc(a) + '" data-pb="' + esc(b) + '" data-pkey="' + esc(String(c.id)) + '"';
+}
+function portraitTag(c, cls, extra) {
+  if (!c) return '';
+  const [a] = portraitPair(c);
+  return a ? '<img ' + pAttrs(c, cls) + ' src="' + esc(portraitSrc(c, artSetOf(String(c.id)))) + '" alt="" ' + (extra || '') + '>' : '';
+}
+/** 「放大 / 下载」链接跟随当前套装 */
+function artHrefAttrs(c, cls) {
+  const [a, b] = portraitPair(c);
+  return 'class="' + cls + ' art-href" data-pa="' + esc(a) + '" data-pb="' + esc(b) + '" data-pkey="' + esc(String(c.id)) + '"';
+}
+/** 单条目手动切换按钮：仅在确实存在第二套立绘时出现 */
+function artSwapBtn(c) {
+  const [a, b] = portraitPair(c);
+  return a !== b ? '<button class="art-swap" data-act="art-swap" data-id="' + esc(String(c.id)) + '" data-tip="' + esc(u('art.swap')) + '" aria-label="' + esc(u('art.swap')) + '">⇄</button>' : '';
+}
+function applyPortraitSet() {
+  $$('.portrait-swap').forEach(img => {
+    const key = img.dataset.pkey, set = artSetOf(key), ov = ART_OVERRIDES.has(key);
+    const src = (set === 'anniv' ? img.dataset.pb : img.dataset.pa) || img.dataset.pa;
+    if (src && img.getAttribute('src') !== src) img.setAttribute('src', src);
+    img.classList.toggle('is-anniv', set === 'anniv');
+    // 全身立绘从顶端裁切：11 周年图与 Our Notes 新团立绘都需要
+    if (img.classList.contains('kv-img')) img.classList.toggle('kv-on', set === 'anniv' || /\/on\/characters-full\//.test(img.dataset.pa));
+    const box = img.closest('.img-wrap, .portrait-wrap, .detail-art, .birth-hero .pic, .band-card');
+    if (box) { box.classList.toggle('anniv-art', set === 'anniv'); box.classList.toggle('art-overridden', ov); }
+  });
+  $$('.art-href').forEach(a => {
+    const set = artSetOf(a.dataset.pkey);
+    const src = (set === 'anniv' ? a.dataset.pb : a.dataset.pa) || a.dataset.pa;
+    if (src && a.getAttribute('href') !== src) a.setAttribute('href', src);
+  });
+  $$('.art-swap').forEach(btn => {
+    const set = artSetOf(btn.dataset.id);
+    btn.classList.toggle('on', set === 'anniv');
+    btn.textContent = set === 'anniv' ? '11th' : '⇄';
+    btn.setAttribute('data-tip', u('art.swap'));
+  });
+  updateArtStatus();
+}
+function updateArtStatus() {
+  const el = $('#artStatusText'); if (!el) return;
+  const s = SETTINGS.portraitSet;
+  el.textContent = s === 'auto' ? u('art.auto') + ' · ' + u(activePortraitSet === 'anniv' ? 'art.anniv' : 'art.classic')
+    : u(s === 'anniv' ? 'art.anniv' : 'art.classic');
+  $('#artStatus')?.classList.toggle('on', s !== 'classic');
+  $('#artStatus')?.setAttribute('data-tip', u('art.setHint'));
+}
+/** classic / anniv 固定；auto 每 N 秒全站同步换一套，并清掉手动覆盖以恢复统一 */
+function configureArtTimer() {
+  clearInterval(artTimer); artTimer = null;
+  ART_OVERRIDES.clear();
+  if (SETTINGS.portraitSet === 'auto') {
+    activePortraitSet = 'classic';
+    artTimer = setInterval(() => {
+      activePortraitSet = activePortraitSet === 'anniv' ? 'classic' : 'anniv';
+      ART_OVERRIDES.clear();
+      applyPortraitSet();
+    }, Math.max(4, Number(SETTINGS.autoInterval) || 12) * 1000);
+  } else activePortraitSet = SETTINGS.portraitSet;
+  applyPortraitSet();
+}
 
 // ============================================================
 // 索引与映射
@@ -196,7 +285,8 @@ function bl(slug, size, link) {
   const onMark = onId ? ON.media?.bandIcons?.[onId] : null;
   const onLogo = onId ? ON.media?.bandLogos?.[onId] : null;
   const mark = onMark || (bd && bd.icon) || b.mark;
-  const logo = size === 'sm' ? (onLogo || (bd && bd.logoS) || b.logo) : (onLogo || (bd && bd.logoL) || b.logo);
+  // 12 团统一使用官网无损 LOGO（assets/img/logos-official/），其余仅作缺图兜底
+  const logo = ANNIV_LOGOS[slug] || (size === 'sm' ? (onLogo || (bd && bd.logoS) || b.logo) : (onLogo || (bd && bd.logoL) || b.logo));
   const cls = 'bl' + (size ? ' ' + size : '') + (link ? ' bl-link' : '');
   const inner = '<img class="mark" src="' + mark + '" alt="" loading="lazy"><img class="logo" src="' + logo + '" alt="' + esc(bandZh(slug)) + '" title="' + esc(bandZh(slug)) + '" loading="lazy">';
   return link ? '<a class="' + cls + '" href="#/band/' + slug + '" aria-label="' + esc(bandZh(slug)) + '">' + inner + '</a>'
@@ -304,6 +394,7 @@ function applyChrome() {
     + '<p>' + esc(u('footerSiteLine2')) + ' · ' + esc(BD.meta.sources.copyright) + ' · ' + esc(u('x.rights')) + '</p>'
     + '<p>' + esc(t('footer.note')) + ' · <a href="#/sources">' + esc(u('nav.sources')) + '</a></p>';
   buildSortButtons(); buildPositionFilters(); buildConstellationOptions();
+  applyPortraitSet();
 }
 function buildPopmenus() {
   $('#popLang').innerHTML = '<div class="pm-title">' + esc(u('set.lang')) + '</div>' + LANGS.map(l =>
@@ -314,6 +405,7 @@ function buildPopmenus() {
   $('#popMore').innerHTML = '<div class="pm-title">' + esc(u('set.quick')) + '</div>'
     + '<button data-act="global-search">' + esc(u('ctl.search')) + ' <span class="ck">Ctrl K</span></button>'
     + '<button data-act="shortcuts">' + esc(u('cmd.shortcuts')) + ' <span class="ck">?</span></button>'
+    + '<button data-act="art-cycle">' + esc(u('art.cycle')) + ' <span class="ck">' + esc(u(SETTINGS.portraitSet === 'auto' ? 'art.auto' : SETTINGS.portraitSet === 'anniv' ? 'art.anniv' : 'art.classic')) + '</span></button>'
     + '<button data-act="sidebar-toggle">' + esc(SETTINGS.collapsed ? u('set.expand') : u('set.collapse')) + '</button>'
     + '<button data-act="player-queue">' + esc(u('pl.queue')) + '</button>'
     + '<button data-act="player-expand">' + esc(u('pl.expand')) + '</button><hr>'
@@ -485,18 +577,15 @@ function renderGrid() {
     const name = L(c.name), en = L(c.name, 'en'), cv = L(c.profile?.cv), color = c.color || '#e94560';
     const slug = SLUG_OF_BD[c.bandId];
     const bandTag = slug ? '<span class="mini-bl">' + bl(slug, 'sm').replace(/^<span class="bl sm"[^>]*>/, '').replace(/<\/span>$/, '') + '</span>' : '<span class="tag">' + esc(L(BD_BAND[String(c.bandId)]?.name)) + '</span>';
-    const kv = c.portrait || '';
-    // Our Notes 新团立绘是 562x1000 的全身图，卡片按 2/3 裁切时默认居中会切掉头部；
-    // kv-on 让这类立绘从顶端开始裁（老团立绘保持原有居中构图）。
-    const kvCls = /\/on\/characters-full\//.test(kv) ? ' kv-on' : '';
     return '<div class="char-card" data-act="char" data-id="' + c.id + '">'
       + '<div class="color-bar" style="background:' + color + '"></div>'
-      + '<div class="img-wrap">' + (kv ? '<img class="kv-img' + kvCls + '" src="' + kv + '" alt="" loading="lazy">' : '<div class="no-kv">' + esc(u('bd.noPortrait')) + '</div>')
+      + '<div class="img-wrap">' + (portraitTag(c, 'kv-img', 'loading="lazy"') || '<div class="no-kv">' + esc(u('bd.noPortrait')) + '</div>')
       + '<div class="kv-overlay"></div>' + (c.icon ? '<img class="char-icon" src="' + c.icon + '" alt="" loading="lazy">' : '')
-      + favStar('char', c.id, name, '#/characters') + '</div>'
+      + artSwapBtn(c) + favStar('char', c.id, name, '#/characters') + '</div>'
       + '<div class="card-body"><div class="name">' + hi(name, q) + '</div><div class="name-en">' + hi(en, q) + '</div>'
       + '<div class="tags">' + bandTag + (cv ? '<span class="tag cv">CV: ' + hi(cv, q) + '</span>' : '') + '</div></div></div>';
   }).join('');
+  applyPortraitSet();
 }
 function renderChars() { applyChrome(); renderDateBar(); renderBandTabs(); renderGrid(); markNav(); }
 
@@ -523,10 +612,11 @@ function showChar(id) {
 
   $('#modalInner').innerHTML = '<button class="modal-close" data-act="close-modal">&times;</button>'
     + '<div class="modal-header"><div class="portrait-wrap">'
-    + (c.portrait ? '<img src="' + c.portrait + '" alt="">' : '<div style="padding:24px;color:var(--text3);font-size:.8rem">' + esc(u('bd.noPortrait')) + '</div>')
+    + (portraitTag(c, '', '') || '<div style="padding:24px;color:var(--text3);font-size:.8rem">' + esc(u('bd.noPortrait')) + '</div>')
     + (c.icon ? '<img class="icon-overlay" src="' + c.icon + '" alt="">' : '')
-    + '<div class="portrait-actions"><a class="portrait-btn" href="' + esc(c.portrait || c.portraitRemote) + '" target="_blank" rel="noopener" title="' + esc(u('preview')) + '">' + svgZoom + '</a>'
-    + '<a class="portrait-btn" href="' + esc(c.portrait || c.portraitRemote) + '" target="_blank" rel="noopener" download title="' + esc(u('download')) + '">' + svgDl + '</a></div></div>'
+    + artSwapBtn(c)
+    + '<div class="portrait-actions"><a ' + artHrefAttrs(c, 'portrait-btn') + ' href="' + esc(portraitSrc(c, artSetOf(String(c.id)))) + '" target="_blank" rel="noopener" title="' + esc(u('preview')) + '">' + svgZoom + '</a>'
+    + '<a ' + artHrefAttrs(c, 'portrait-btn') + ' href="' + esc(portraitSrc(c, artSetOf(String(c.id)))) + '" target="_blank" rel="noopener" download title="' + esc(u('download')) + '">' + svgDl + '</a></div></div>'
     + '<div class="info-wrap"><div class="title-row"><h2 style="color:' + color + '">' + esc(name) + '</h2>' + (c.icon ? '<img class="mini-icon" src="' + c.icon + '">' : '') + '</div>'
     + '<div class="sub">' + esc(nameEn) + ' · #' + c.id + (slug ? ' · ' + bl(slug, 'sm', true) : '') + '</div>'
     + '<table class="profile-table">'
@@ -550,6 +640,7 @@ function showChar(id) {
     + (tl.length ? '<div class="modal-section"><h3>' + esc(u('nav.timeline')) + '</h3>' + tl.map(e => '<div style="font-size:.78rem;padding:4px 0;border-bottom:1px dotted var(--border)"><span class="mono muted" style="font-size:.7rem">' + esc(e.date) + '</span> · ' + injectBands(entryText(e)) + '</div>').join('') + '</div>' : '')
     + '<div class="modal-footer"><p>' + esc(u('footerSource')) + ' · API: bestdori.com/api/characters/' + c.id + '.json</p><p>' + esc(u('footerCopyright')) + ' · ' + esc(u('x.rights')) + '</p></div>';
   $('#modal').classList.add('active'); document.body.style.overflow = 'hidden';
+  applyPortraitSet();
 }
 function hexToRgb(hex) { const c = String(hex || '').replace('#', ''); return 'RGB(' + parseInt(c.slice(0, 2), 16) + ', ' + parseInt(c.slice(2, 4), 16) + ', ' + parseInt(c.slice(4, 6), 16) + ')'; }
 function closeModal() { $('#modal').classList.remove('active'); document.body.style.overflow = ''; }
@@ -573,7 +664,9 @@ function openDetail(cfg) {
   ACTIVE_DETAIL = null;
   $('#modalInner').innerHTML = '<button class="modal-close" data-act="close-modal">&times;</button>'
     + (fav ? '<div class="detail-fav">' + favStar(fav.type, fav.id, fav.title, fav.hash) + '</div>' : '')
-    + '<div class="detail-head">' + (cfg.img ? '<div class="detail-art"><img src="' + esc(cfg.img) + '" alt="" loading="lazy"></div>' : '')
+    + '<div class="detail-head">' + ((cfg.img || cfg.portraitFor) ? '<div class="detail-art">'
+      + (cfg.portraitFor ? portraitTag(cfg.portraitFor, '', 'loading="lazy"') : '<img src="' + esc(cfg.img) + '" alt="" loading="lazy">')
+      + artSwapBtn(cfg.portraitFor) + '</div>' : '')
     + '<div class="detail-titles"><div class="kicker">' + esc(cfg.kicker || u('x.detailTitle')) + '</div><h2>' + esc(cfg.title || '') + '</h2>'
     + (cfg.sub ? '<div class="sub">' + cfg.sub + '</div>' : '')
     + (cfg.player ? '<div class="detail-player">' + cfg.player + '<span class="muted" style="font-size:.68rem;line-height:1.6">' + esc(u('x.audioNote')) + '</span></div>' : '')
@@ -583,6 +676,7 @@ function openDetail(cfg) {
     + (cfg.src ? '<div class="detail-src">' + esc(u('x.source')) + '：' + srcTag(cfg.src) + '</div>' : '')
     + '<div class="modal-footer"><p>' + esc(cfg.footer || u('x.rights')) + '</p><p>' + esc(u('x.clickDetail')) + '</p></div>';
   $('#modal').classList.add('active'); document.body.style.overflow = 'hidden';
+  applyPortraitSet();
 }
 const F = (k, v) => [k, esc(v || '')];
 const thumb = (src, cls) => src ? '<img class="' + (cls || 'card-thumb') + '" src="' + esc(src) + '" alt="" loading="lazy">' : '<span class="card-thumb-empty">—</span>';
@@ -593,7 +687,6 @@ const bdTrimUrl = res => res ? 'https://bestdori.com/assets/jp/characters/resour
 function showOnChar(onId) {
   const c = ON_CHAR[onId]; if (!c) return;
   const b = ON_BAND[c.bandId], slug = ON_BAND_SLUG[c.bandId];
-  const art = ON.media?.charactersFull?.[onId] || '';
   const cards = (c.memberCards || []).map(id => ON_MEMBER[id]).filter(Boolean);
   const snaps = (c.snapCards || []).map(id => ON_SNAP[id]).filter(Boolean);
   const grid = (arr, kind) => arr.length ? '<div class="thumb-grid">' + arr.map(x =>
@@ -602,7 +695,7 @@ function showOnChar(onId) {
   openDetail({
     kicker: 'Our Notes · ' + u('nav.characters') + ' #' + onId,
     title: c.name, sub: esc(c.altName || '') + (slug ? ' · ' + bl(slug, 'sm', true) : ''),
-    img: art,
+    portraitFor: ALL_CHAR_BY_ID['n' + onId],
     fields: [
       F(u('x.band'), b?.name || ''), [u('x.band'), slug ? bl(slug, 'sm', true) + ' <span class="muted">' + esc(bandZh(slug)) + '</span>' : ''],
       F(t('birth.role'), c.part), F(u('voiceActor'), c.cv), F(u('birthday'), c.birthday),
@@ -863,7 +956,7 @@ function viewBand(slug) {
     h += '<div class="grid3">' + members.map(m => {
       const cid = BD.memberToBd[m.id], c = cid ? BD_CHAR[String(cid)] : null;
       return '<div class="band-card" data-act="char" data-id="' + (cid || '') + '" data-member="' + m.id + '"><div class="bar" style="background:' + m.color + '"></div>'
-        + (c?.portrait ? '<div style="height:150px;overflow:hidden;margin:-14px -14px 10px"><img src="' + c.portrait + '" style="width:100%;height:100%;object-fit:cover;object-position:top"></div>' : '')
+        + (c?.portrait ? '<div style="height:150px;overflow:hidden;margin:-14px -14px 10px">' + portraitTag(c, '', 'style="width:100%;height:100%;object-fit:cover;object-position:top"') + '</div>' : '')
         + '<div style="font-weight:700;font-size:.9rem">' + esc(m.name[CKEY[state.lang]] || m.name.zh) + '</div>'
         + '<div class="ja">' + esc(m.name.en || '') + '</div>'
         + '<div class="meta"><span class="pill">' + esc(m.role) + '</span><span class="pill">' + esc(m.bd) + '</span>' + (m.cv ? '<span class="pill">CV ' + esc(m.cv) + '</span>' : '') + '</div></div>';
@@ -1069,13 +1162,13 @@ function birthData() {
   const next = order[(state.birthCursor + 1) % order.length];
   return { cur, next, order, passed: prevBd(cur, base), days: daysToBd(next, base) };
 }
-function personPic(p) { const id = BD.memberToBd[p.id]; return id ? BD_CHAR[String(id)]?.portrait : ''; }
+function personImgTag(p) { const id = BD.memberToBd[p.id]; return id ? portraitTag(BD_CHAR[String(id)], '') : ''; }
 function viewBirthday() {
   const { cur, next, order, passed, days } = birthData();
-  const pic = personPic(cur), bd = cur.band === 'sumimi' ? null : bl(cur.band, 'sm', true);
+  const pic = personImgTag(cur), bd = cur.band === 'sumimi' ? null : bl(cur.band, 'sm', true);
   let h = pageHead('05 / ' + u('sec.birthday'), t('birth.title'), t('birth.lead'), u('bd.updated'));
   const ph = '<div class="ph" style="flex-direction:column;gap:14px">' + (bd || '<span class="pill">sumimi</span>') + '<div style="font-family:var(--serif);font-size:2.4rem;color:' + cur.color + '">' + esc((cur.name[CKEY[state.lang]] || cur.name.zh || '?').slice(0, 1)) + '</div><span>' + esc(u('bd.noPortrait')) + '</span></div>';
-  h += '<div class="birth-hero"><div class="pic">' + (pic ? '<img src="' + pic + '" alt="">' : ph) + '</div>'
+  h += '<div class="birth-hero"><div class="pic">' + (pic || ph) + '</div>'
     + '<div class="body"><div class="kicker mono" style="color:var(--accent);font-size:.68rem">' + esc(t('birth.kicker')) + ' · ' + esc(iso(today())) + '</div>'
     + '<div class="name">' + esc(cur.name[CKEY[state.lang]] || cur.name.zh) + '</div>'
     + '<div class="sub">' + esc(cur.name.en) + ' · ' + esc(cur.bd) + (cur.by ? ' · ' + cur.by : '') + '</div>'
@@ -1111,11 +1204,12 @@ function showPerson(id) {
   const p = C_MEMBER[id]; if (!p) return;
   const bdId = BD.memberToBd[id];
   if (bdId) { showChar(bdId); return; }
-  const pic = personPic(p);
-  $('#modalInner').innerHTML = '<button class="modal-close" data-act="close-modal">&times;</button><div class="modal-header"><div class="portrait-wrap">' + (pic ? '<img src="' + pic + '">' : '') + '</div><div class="info-wrap"><h2>' + esc(p.name[CKEY[state.lang]] || p.name.zh) + '</h2><div class="sub">' + esc(p.name.en) + '</div><table class="profile-table">'
+  const pic = personImgTag(p);
+  $('#modalInner').innerHTML = '<button class="modal-close" data-act="close-modal">&times;</button><div class="modal-header"><div class="portrait-wrap">' + pic + '</div><div class="info-wrap"><h2>' + esc(p.name[CKEY[state.lang]] || p.name.zh) + '</h2><div class="sub">' + esc(p.name.en) + '</div><table class="profile-table">'
     + '<tr><td>' + t('birth.age') + '</td><td>' + esc(p.bd) + '</td></tr><tr><td>' + t('birth.role') + '</td><td>' + esc(p.role) + '</td></tr><tr><td>' + t('birth.cv') + '</td><td>' + esc(p.cv || '—') + '</td></tr><tr><td>' + u('x.band') + '</td><td>' + (p.band === 'sumimi' ? 'sumimi' : bl(p.band, 'sm', true)) + '</td></tr></table></div></div>'
     + '<div class="modal-footer"><p>' + esc(u('x.source')) + ': ' + esc(p.src) + ' · ' + esc(u('x.rights')) + '</p></div>';
   $('#modal').classList.add('active'); document.body.style.overflow = 'hidden';
+  applyPortraitSet();
 }
 
 // ============================================================
@@ -1448,6 +1542,16 @@ function viewSettings() {
     + setRow(u('set.clearRecent'), '', '<button class="btn ghost" data-act="set-clear-recent">' + esc(u('set.clear')) + '</button>')
     + setRow(u('set.clearQueue'), '', '<button class="btn ghost" data-act="set-clear-queue">' + esc(u('set.clear')) + '</button>')
     + '<p class="muted" style="font-size:.7rem;margin-top:10px;line-height:1.7">' + esc(u('set.localOnly')) + '</p></div>';
+
+  h += '<div class="set-card"><h3><span class="num">05</span>' + esc(u('set.art')) + '</h3>'
+    + '<div class="set-stat">' + [
+      [Object.keys(ANNIV_CHARS).length + ' ' + u('art.anniv')], [Object.keys(ANNIV_LOGOS).length + ' ' + u('art.logos')],
+      [ANNIV.meta?.dimensions || '1100×1400'],
+    ].map(x => '<span>' + esc(x[0]) + '</span>').join('') + '</div>'
+    + setRow(u('art.set'), u('art.setHint'), seg('portraitSet', [['classic', u('art.classic')], ['anniv', u('art.anniv')], ['auto', u('art.auto')]]))
+    + setRow(u('art.interval'), u('art.intervalHint'), seg('autoInterval', [[6, '6s'], [12, '12s'], [24, '24s']]))
+    + setRow(u('art.manual'), u('art.manualHint'), '<span class="pill">' + esc(u('art.manualBtn')) + '</span>')
+    + '<p class="muted" style="font-size:.7rem;margin-top:10px;line-height:1.7">' + esc(u('art.note')) + '</p></div>';
   h += '</div><div class="note-strip">' + esc(u('set.note')) + '</div>';
   return h;
 }
@@ -1457,7 +1561,11 @@ function viewAbout() {
   h += '<div class="card"><p style="font-size:.88rem;line-height:1.9">' + esc(t('about.body')) + '</p><p style="font-size:.88rem;line-height:1.9;margin-top:10px">'
     + '本版以 2026-08-12 的 <b>Bestdori Character Browser v2.0</b> 为 UI 与主交互基准：原目录完整复制到 <code>legacy/BestDORI/</code>、原文件未改动；'
     + '把 2026-12-12 构建的 <b>CiRCLE 年譜</b> 作为附属分区融合进来（旧版文件保留在 <code>legacy/chronicle-v1/</code>）。'
-    + '立绘、头像、乐队图标与 LOGO 已按资源 ETag 增量下载到本地，数据、字典与字体完全离线；曲目封面与部分卡面仍按需从 bestdori.com 加载，试听音频不下载到仓库。逐文件权属见仓库根目录 THIRD_PARTY_ASSETS.md / NOTICE.md。' + '</p></div>';
+    + '立绘、头像、乐队图标与 LOGO 已按资源 ETag 增量下载到本地，数据、字典与字体完全离线；曲目封面与部分卡面仍按需从 bestdori.com 加载，试听音频不下载到仓库。' + '</p><p style="font-size:.84rem;line-height:1.9;margin-top:10px">'
+    + '<b>关于两套立绘</b>：「原立绘」来自 Bestdori 静态资源与 Our Notes 中文 Wiki，「11周年」立绘与 12 张官方无损 LOGO 来自 bang-dream.com 官方成员页（60 张 1100×1400 立绘，12 团 × 5 人）。'
+    + '两套均为官方 / 上游图片，本站未做裁剪、重绘或二次编码，仅重命名归档；套装切换、自动轮播与单条目切换只是查看方式，不产生新图像或衍生作品。'
+    + '版权归 © BanG Dream! Project / © Bushiroad Inc. 及各自原作者，本站仅作非商业识别性引用并署名，不主张权利、不授予再许可。'
+    + '二次创作 / 视频 / 公开传播前请先确认并遵守 Bushiroad 官方二次创作规范。逐文件权属见仓库根目录 THIRD_PARTY_ASSETS.md / NOTICE.md 与「资料来源」页 OF2 条目。' + '</p></div>';
   h += secTitle('09a', u('bd.stats'));
   const c = BD.meta.counts;
   h += '<div class="grid3">' + Object.entries({
@@ -1530,6 +1638,10 @@ function commandList() {
   add('player:toggle', u('cmd.play'), 'Space');
   add('player:next', u('cmd.next'), '→'); add('player:prev', u('cmd.prev'), '←'); add('player:stop', u('cmd.stop'), '');
   add('player:queue', u('cmd.queue'), '☰'); add('player:expand', u('cmd.expand'), '⤢');
+  add('art:cycle', u('cmd.art'), '⇄', 'portrait');
+  add('art:anniv', u('cmd.artAnniv'), '11th', 'portrait');
+  add('art:classic', u('cmd.artClassic'), '', 'portrait');
+  add('art:auto', u('cmd.artAuto'), '', 'portrait');
   add('random', u('cmd.random'), ''); add('shortcuts', u('cmd.shortcuts'), '?');
   return a;
 }
@@ -1548,6 +1660,10 @@ function runCommand(c) {
       else if (v === 'queue') AtlasPlayer.toggleQueue();
       else if (v === 'expand') AtlasPlayer.toggleExpand();
       break;
+    }
+    case 'art': {
+      const next = v === 'cycle' ? ART_SETS[(ART_SETS.indexOf(SETTINGS.portraitSet) + 1) % ART_SETS.length] : v;
+      setSetting('portraitSet', next); applyChrome(); break;
     }
     case 'random': randomTimeline(); break;
     case 'shortcuts': showShortcuts(); break;
@@ -1658,6 +1774,17 @@ document.addEventListener('click', ev => {
     case 'theme': setSetting('theme', state.theme === 'dark' ? 'light' : 'dark'); applyChrome(); break;
     case 'set-theme': setSetting('theme', d.v); applyChrome(); buildPopmenus(); break;
     case 'set': { const v = /^\d+$/.test(d.v) ? Number(d.v) : (d.v === 'true' ? true : d.v === 'false' ? false : d.v); setSetting(d.k, v); applyChrome(); route(); break; }
+    case 'art-cycle': {
+      const next = ART_SETS[(ART_SETS.indexOf(SETTINGS.portraitSet) + 1) % ART_SETS.length];
+      setSetting('portraitSet', next); applyChrome();
+      toast(u('art.set') + ': ' + u(next === 'auto' ? 'art.auto' : next === 'anniv' ? 'art.anniv' : 'art.classic'));
+      break;
+    }
+    case 'art-swap': {
+      const cur = artSetOf(d.id);
+      ART_OVERRIDES.set(d.id, cur === 'anniv' ? 'classic' : 'anniv');
+      applyPortraitSet(); break;
+    }
     case 'set-toggle': setSetting(d.k, !SETTINGS[d.k]); applyChrome(); route(); break;
     case 'set-reset': localStorage.removeItem('atlas-settings'); location.reload(); break;
     case 'set-clear-recent': writeList('atlas-recent', []); route(); toast(u('set.cleared')); break;
@@ -1802,5 +1929,6 @@ window.addEventListener('hashchange', () => { closeModal(); closeOverlays(); rou
 state.catLimit = SETTINGS.pageSize;
 if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (SETTINGS.theme === 'system') applySettings(); });
 applyChrome();
+configureArtTimer();
 AtlasPlayer.configure({ autoNext: SETTINGS.autoNext, visualBars: SETTINGS.visualBars, defaultVolume: SETTINGS.volume, loop: SETTINGS.loop });
 route();

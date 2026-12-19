@@ -6,7 +6,7 @@
 > 不由 MIT 授权，也不代表取得任何商标、角色形象、音乐或字体以外的授权。
 
 生成时间：2026-12-19 · 由 `node scripts/gen-third-party.mjs` 自动生成，请勿手工编辑。
-统计：全仓 1733 个文件 / 64.06 MB；其中第三方或含第三方内容的文件 **1676 个 / 63.17 MB**。
+统计：全仓 1809 个文件 / 74.73 MB；其中第三方或含第三方内容的文件 **1750 个 / 73.80 MB**。
 
 ## 免责与权属声明
 
@@ -15,6 +15,8 @@
 - 文本性考据内容依其原许可使用：bandori.fans 原创内容与萌娘百科 **CC BY-NC-SA 4.0**，Wikipedia / Fandom **CC BY-SA**，知乎考据长文与新闻媒体仅引用结构性事实并链接回原文。逐条来源、许可、取用范围、检索日与获取方式见 [docs/数据来源.md](docs/数据来源.md) 与站内「资料来源」页。
 - 字体依 **SIL Open Font License 1.1** 单独授权（授权全文 `assets/fonts/LICENSE.txt`）；允许随本仓库再分发，但字体著作权归 Adobe / Google，不在 MIT 范围内。
 - **未明示许可的上游数据、图片与缓存一律视为「归原作者所有」**，本仓库不主张任何权利，也不授予再许可。
+- **两套立绘均为官方 / 上游图片，不是本项目创作**：「原立绘」来自 Bestdori 静态资源与 Our Notes 中文 Wiki，「11周年」立绘与 12 张官方 LOGO 来自 bang-dream.com 官方成员页（OF2）。两套都未做裁剪、重绘或二次编码，仅重命名归档；本站提供的套装切换、自动轮播与单条目切换只是**查看方式**，不构成任何新图像、衍生作品或再许可。
+- **二次创作请注意**：本仓库不代替 Bushiroad 的二次创作规范，也不因其可下载就授予商用 / 二创授权。若用于二创、视频或公开传播，请先确认并遵守 [Bushiroad 官方二次创作相关指引](https://bang-dream.com/) 及相应作品的权利说明。
 - **音频不在本仓库内**：曲目试听通过 `preload="none"` 的 `Audio` 按需从 Bestdori / OtoNote 直链加载，仓库不下载、不分发任何 mp3 / m4a。
 - 权利人如不希望相关文件出现在本仓库，可通过 GitHub Issues 提出；删除对应目录后站点仍可运行（图片将回退为远程加载或缺失），重新抓取命令见 [scripts/README.md](scripts/README.md)。
 
@@ -25,12 +27,13 @@
 | [本地字体（OFL 1.1，可再分发）](#fonts) | 203 | 10.04 MB | **不归仓库所有者** | SIL Open Font License 1.1（OFL 1.1） | Google Fonts 提供的 Noto Sans SC / Noto Serif SC 可变字体分片（原始设计 Adobe） |
 | [Bestdori 静态资源本地副本（立绘 / 头像 / 乐队徽标 / LOGO）](#bd-images) | 128 | 6.12 MB | **不归仓库所有者** | 上游未明示许可 → 归原作者所有；非商业识别性引用并署名 | bestdori.com 静态资源、bandori.fans 团体标志 API（BD3 / B4）；`logos/*.svg` 由本项目 `scripts/gen_logos.py` 排字生成 |
 | [Our Notes / OtoNote 新团图片本地副本](#on-images) | 332 | 9.20 MB | **不归仓库所有者** | 站点声明为非官方粉丝站、素材版权归原权利人；未明示许可 → 归原作者所有 | Our Notes 中文 Wiki (`ournotes-wiki.xyz/img/*`) 与 OtoNote (`ournotes.stonebg.cn/content/*`)（ON1 / ON2） |
-| [脚本生成的前端数据（第三方事实性字段的汇编）](#generated-data) | 10 | 3.50 MB | **不归仓库所有者** | 各自的来源许可混合（见 docs/数据来源.md）；原创内容依 CC BY-NC-SA 4.0 / CC BY-SA；未明示许可者归原作者所有 | 由 `scripts/build-data.mjs` 离线汇编：Bestdori API、Our Notes / OtoNote、bandori.fans、萌娘百科、Wikipedia / Fandom、知乎考据文 |
-| [上游 API / 抓取结果原始缓存](#raw-cache) | 886 | 15.99 MB | **不归仓库所有者** | 未明示许可 → 归原作者所有；仅作增量更新缓存 | Bestdori API 端点与逐曲详情、Our Notes Wiki 抓取结果（BD1 / BD2 / BD4 / ON1） |
+| [官网 11 周年官方立绘与无损 LOGO（第二套立绘）](#official-anniv) | 72 | 10.61 MB | **不归仓库所有者** | 官网未明示再分发许可 → 版权归原作者所有；非商业识别性引用并署名 | bang-dream.com 官方成员页与官方乐队 LOGO（用户提供的官网素材归档包；OF2） |
+| [脚本生成的前端数据（第三方事实性字段的汇编）](#generated-data) | 11 | 3.51 MB | **不归仓库所有者** | 各自的来源许可混合（见 docs/数据来源.md）；原创内容依 CC BY-NC-SA 4.0 / CC BY-SA；未明示许可者归原作者所有 | 由 `scripts/build-data.mjs` 离线汇编：Bestdori API、Our Notes / OtoNote、bandori.fans、萌娘百科、Wikipedia / Fandom、知乎考据文 |
+| [上游 API / 抓取结果原始缓存](#raw-cache) | 887 | 16.00 MB | **不归仓库所有者** | 未明示许可 → 归原作者所有；仅作增量更新缓存 | Bestdori API 端点与逐曲详情、Our Notes Wiki 抓取结果（BD1 / BD2 / BD4 / ON1） |
 | [旧项目 BestDORI 只读完整副本](#legacy-bestdori) | 15 | 4.28 MB | **不归仓库所有者** | 原项目未声明许可 → 归原作者所有；仅只读复制、未改动 | 2026-08-12 的 Bestdori Character Browser v2.0 完整包（LG1） |
 | [调研产物：抓取页快照、探针数据与截图](#research) | 102 | 14.03 MB | **不归仓库所有者** | 混合：CC BY-NC-SA 4.0（萌娘百科 / bandori.fans 原创文本）、CC BY-SA（Wikipedia / Fandom）、其余未明示许可 → 归原作者所有 | bestdori.com、bandori.fans、萌娘百科、Wikipedia / Fandom、OtoNote、Our Notes Wiki 的页面快照与解析中间产物 |
 | [本项目上一版备份（自有）](#own-legacy) | 5 | 0.12 MB | 自有（MIT） | MIT（与仓库一致） | 本项目 CiRCLE 年譜 v0.9 旧版文件（LG2） |
-| [本项目原创代码、样式、字典与文档（MIT）](#own) | 52 | 0.77 MB | 自有（MIT） | MIT License（仓库根目录 LICENSE） | 本项目编写 |
+| [本项目原创代码、样式、字典与文档（MIT）](#own) | 54 | 0.81 MB | 自有（MIT） | MIT License（仓库根目录 LICENSE） | 本项目编写 |
 
 <a id="fonts"></a>
 
@@ -329,18 +332,18 @@ assets/img/icons/6.png  (10934 B)
 assets/img/icons/7.png  (11575 B)
 assets/img/icons/8.png  (10814 B)
 assets/img/icons/9.png  (11463 B)
-assets/img/logos/afterglow.svg  (489 B)
-assets/img/logos/ave-mujica.svg  (503 B)
-assets/img/logos/hello-happy-world.svg  (551 B)
-assets/img/logos/ikka-dumb-rock.svg  (537 B)
-assets/img/logos/millsage.svg  (493 B)
-assets/img/logos/morfonica.svg  (477 B)
-assets/img/logos/mygo.svg  (482 B)
-assets/img/logos/pastel-palettes.svg  (1603 B)
-assets/img/logos/poppin-party.svg  (521 B)
-assets/img/logos/raise-a-suilen.svg  (507 B)
-assets/img/logos/roselia.svg  (576 B)
-assets/img/logos/yumemita.svg  (577 B)
+assets/img/logos/afterglow.svg  (485 B)
+assets/img/logos/ave-mujica.svg  (499 B)
+assets/img/logos/hello-happy-world.svg  (547 B)
+assets/img/logos/ikka-dumb-rock.svg  (533 B)
+assets/img/logos/millsage.svg  (489 B)
+assets/img/logos/morfonica.svg  (473 B)
+assets/img/logos/mygo.svg  (478 B)
+assets/img/logos/pastel-palettes.svg  (1599 B)
+assets/img/logos/poppin-party.svg  (517 B)
+assets/img/logos/raise-a-suilen.svg  (503 B)
+assets/img/logos/roselia.svg  (572 B)
+assets/img/logos/yumemita.svg  (573 B)
 assets/img/marks/afterglow.svg  (35009 B)
 assets/img/marks/ave-mujica.webp  (77816 B)
 assets/img/marks/hello-happy-world.svg  (38972 B)
@@ -746,6 +749,95 @@ assets/img/on/songs/100201.webp  (18970 B)
 
 </details>
 
+<a id="official-anniv"></a>
+
+## 官网 11 周年官方立绘与无损 LOGO（第二套立绘）
+
+- **权属**：© BanG Dream! Project / © Bushiroad Inc.
+- **许可**：官网未明示再分发许可 → 版权归原作者所有；非商业识别性引用并署名
+- **来源**：bang-dream.com 官方成员页与官方乐队 LOGO（用户提供的官网素材归档包；OF2）
+- **说明**：**版权不归本仓库所有者**。60 张 1100×1400 RGBA 立绘（12 团 × 5 人）与 12 张官方无损 LOGO；由 `scripts/import-anniv.mjs` 从归档包离线解包，**未做裁剪、重绘或二次编码，仅重命名归档**（只保留官网 WebP 版）。作为「11周年」第二套立绘供全站同步切换 / 自动轮播 / 单条目查看；`logos-official/` 用于乐队名签。官网素材不等同于获得商用或二次创作授权，二次创作请另行遵守 Bushiroad 官方二次创作规范。
+- **文件数 / 体积**：72 个 / 10.61 MB
+
+<details><summary>展开完整文件列表（72 个）</summary>
+
+```text
+assets/img/anniv/aoba-moca.webp  (125990 B)
+assets/img/anniv/chihaya-anon.webp  (150520 B)
+assets/img/anniv/chu2.webp  (130026 B)
+assets/img/anniv/fuji-miyako.webp  (228194 B)
+assets/img/anniv/futaba-tsukushi.webp  (175874 B)
+assets/img/anniv/hamasaki-mahoro.webp  (169062 B)
+assets/img/anniv/hanazono-tae.webp  (222586 B)
+assets/img/anniv/hazawa-tsugumi.webp  (151312 B)
+assets/img/anniv/hikawa-hina.webp  (166930 B)
+assets/img/anniv/hikawa-sayo.webp  (235688 B)
+assets/img/anniv/hiromachi-nanami.webp  (171072 B)
+assets/img/anniv/ichigaya-arisa.webp  (240010 B)
+assets/img/anniv/imai-lisa.webp  (224682 B)
+assets/img/anniv/izawa-natsume.webp  (173456 B)
+assets/img/anniv/izumi-houka.webp  (134360 B)
+assets/img/anniv/kaname-rana.webp  (120648 B)
+assets/img/anniv/kirigaya-toko.webp  (224646 B)
+assets/img/anniv/kitazawa-hagumi.webp  (171562 B)
+assets/img/anniv/kotohira-nagi.webp  (163374 B)
+assets/img/anniv/kurata-mashiro.webp  (176774 B)
+assets/img/anniv/layer.webp  (119674 B)
+assets/img/anniv/lock.webp  (149228 B)
+assets/img/anniv/mahashi-miku.webp  (175932 B)
+assets/img/anniv/maruyama-aya.webp  (198218 B)
+assets/img/anniv/masking.webp  (134028 B)
+assets/img/anniv/matsubara-kanon.webp  (188762 B)
+assets/img/anniv/michelle.webp  (154190 B)
+assets/img/anniv/minato-yukina.webp  (258464 B)
+assets/img/anniv/minetsuki-ritsu.webp  (189578 B)
+assets/img/anniv/misumi-uika.webp  (195178 B)
+assets/img/anniv/mitake-ran.webp  (129910 B)
+assets/img/anniv/miyanaga-nonoka.webp  (210224 B)
+assets/img/anniv/nagasaki-soyo.webp  (185022 B)
+assets/img/anniv/nakamachi-arale.webp  (213166 B)
+assets/img/anniv/pareo.webp  (160014 B)
+assets/img/anniv/sengoku-yuno.webp  (131768 B)
+assets/img/anniv/seta-kaoru.webp  (188794 B)
+assets/img/anniv/shiina-taki.webp  (103980 B)
+assets/img/anniv/shinomiya-shizuku.webp  (110342 B)
+assets/img/anniv/shiomi-hotaru.webp  (194498 B)
+assets/img/anniv/shirasagi-chisato.webp  (164482 B)
+assets/img/anniv/shirokane-rinko.webp  (232884 B)
+assets/img/anniv/suga-raika.webp  (177436 B)
+assets/img/anniv/takamatsu-tomori.webp  (95680 B)
+assets/img/anniv/togawa-sakiko.webp  (217734 B)
+assets/img/anniv/toyama-kasumi.webp  (251156 B)
+assets/img/anniv/tsurumaki-kokoro.webp  (198720 B)
+assets/img/anniv/udagawa-ako.webp  (185874 B)
+assets/img/anniv/udagawa-tomoe.webp  (117262 B)
+assets/img/anniv/uehara-himari.webp  (115304 B)
+assets/img/anniv/umezato-chieri.webp  (175628 B)
+assets/img/anniv/ushigome-rimi.webp  (238200 B)
+assets/img/anniv/wakaba-mutsumi.webp  (162052 B)
+assets/img/anniv/wakamiya-eve.webp  (179812 B)
+assets/img/anniv/yahata-umiri.webp  (163140 B)
+assets/img/anniv/yakura-yomogi.webp  (141710 B)
+assets/img/anniv/yamabuki-saya.webp  (250106 B)
+assets/img/anniv/yamato-maya.webp  (157908 B)
+assets/img/anniv/yashio-rui.webp  (162716 B)
+assets/img/anniv/yutenji-nyamu.webp  (144612 B)
+assets/img/logos-official/afterglow.webp  (26142 B)
+assets/img/logos-official/ave-mujica.webp  (77816 B)
+assets/img/logos-official/hello-happy-world.webp  (56596 B)
+assets/img/logos-official/ikka-dumb-rock.webp  (82184 B)
+assets/img/logos-official/millsage.webp  (62420 B)
+assets/img/logos-official/morfonica.webp  (37316 B)
+assets/img/logos-official/mygo.webp  (54182 B)
+assets/img/logos-official/pastel-palettes.webp  (53052 B)
+assets/img/logos-official/poppin-party.webp  (61064 B)
+assets/img/logos-official/raise-a-suilen.webp  (10498 B)
+assets/img/logos-official/roselia.webp  (82628 B)
+assets/img/logos-official/yumemita.webp  (38344 B)
+```
+
+</details>
+
 <a id="generated-data"></a>
 
 ## 脚本生成的前端数据（第三方事实性字段的汇编）
@@ -754,12 +846,13 @@ assets/img/on/songs/100201.webp  (18970 B)
 - **许可**：各自的来源许可混合（见 docs/数据来源.md）；原创内容依 CC BY-NC-SA 4.0 / CC BY-SA；未明示许可者归原作者所有
 - **来源**：由 `scripts/build-data.mjs` 离线汇编：Bestdori API、Our Notes / OtoNote、bandori.fans、萌娘百科、Wikipedia / Fandom、知乎考据文
 - **说明**：这些 .js 是**生成物**，版权状况取决于其内容来源；MIT 仅覆盖生成脚本，不覆盖其中的第三方数据。
-- **文件数 / 体积**：10 个 / 3.50 MB
+- **文件数 / 体积**：11 个 / 3.51 MB
 
-<details><summary>展开完整文件列表（10 个）</summary>
+<details><summary>展开完整文件列表（11 个）</summary>
 
 ```text
-assets/data/atlas-extra.js  (9897 B)
+assets/data/anniv.js  (3880 B)
+assets/data/atlas-extra.js  (11028 B)
 assets/data/bestdori.js  (238060 B)
 assets/data/catalog.js  (1853577 B)
 assets/data/core.js  (45992 B)
@@ -768,7 +861,7 @@ assets/data/lives.js  (99616 B)
 assets/data/ournotes.js  (158658 B)
 assets/data/song-meta.js  (1062864 B)
 assets/data/timeline.js  (99156 B)
-assets/data/ui-strings.js  (69345 B)
+assets/data/ui-strings.js  (76288 B)
 ```
 
 </details>
@@ -781,11 +874,12 @@ assets/data/ui-strings.js  (69345 B)
 - **许可**：未明示许可 → 归原作者所有；仅作增量更新缓存
 - **来源**：Bestdori API 端点与逐曲详情、Our Notes Wiki 抓取结果（BD1 / BD2 / BD4 / ON1）
 - **说明**：**版权不归本仓库所有者**。含 834 份逐曲 JSON 与目录端点快照；不含音频文件（试听音频按需从上游加载，未下载入库）。
-- **文件数 / 体积**：886 个 / 15.99 MB
+- **文件数 / 体积**：887 个 / 16.00 MB
 
-<details><summary>展开完整文件列表（886 个）</summary>
+<details><summary>展开完整文件列表（887 个）</summary>
 
 ```text
+data/raw/anniv.json  (5806 B)
 data/raw/bestdori-songs-detail.json  (1780252 B)
 data/raw/bestdori-songs/1.json  (12686 B)
 data/raw/bestdori-songs/10.json  (12435 B)
@@ -1857,40 +1951,41 @@ legacy/chronicle-v1/style.css  (30191 B)
 - **许可**：MIT License（仓库根目录 LICENSE）
 - **来源**：本项目编写
 - **说明**：包含 index.html、main.js、style.css、assets/css/（除生成物外）、assets/js/player.js、scripts/、docs/、lang/、package.json、.teaproject、.gitignore、README.md、NOTICE.md、data/manifest.json、data/UPDATE-LOG.md 等。
-- **文件数 / 体积**：52 个 / 0.77 MB
+- **文件数 / 体积**：54 个 / 0.81 MB
 
-<details><summary>展开完整文件列表（52 个）</summary>
+<details><summary>展开完整文件列表（54 个）</summary>
 
 ```text
 .gitignore  (375 B)
-.teaproject  (1830 B)
+.teaproject  (1907 B)
 assets/css/fonts.css  (201683 B)
 assets/css/player.css  (8120 B)
-assets/css/shell.css  (16693 B)
+assets/css/shell.css  (18580 B)
 assets/css/viz.css  (2009 B)
 assets/js/player.js  (12627 B)
 data/manifest.json  (41925 B)
 data/UPDATE-LOG.md  (408 B)
 docs/功能规划.md  (23556 B)
-docs/数据更新.md  (11178 B)
-docs/数据来源.md  (9331 B)
-index.html  (10692 B)
+docs/数据更新.md  (11371 B)
+docs/数据来源.md  (11181 B)
+index.html  (10959 B)
 lang/en.json  (2291 B)
-lang/extra.json  (63212 B)
+lang/extra.json  (70491 B)
 lang/ja.json  (2529 B)
 lang/ko.json  (2457 B)
 lang/zh-CN.json  (2269 B)
 lang/zh-TW.json  (2269 B)
 LICENSE  (1084 B)
-main.js  (148360 B)
-NOTICE.md  (2906 B)
-package.json  (1334 B)
-README.md  (12786 B)
+main.js  (156308 B)
+NOTICE.md  (4211 B)
+package.json  (1387 B)
+README.md  (15075 B)
+scripts/_probe_art.mjs  (3996 B)
 scripts/atlas_check.mjs  (4009 B)
 scripts/build_core.py  (24358 B)
 scripts/build_lives.py  (3871 B)
 scripts/build_timeline.py  (23885 B)
-scripts/build-data.mjs  (21988 B)
+scripts/build-data.mjs  (23939 B)
 scripts/check-update.mjs  (4475 B)
 scripts/common.mjs  (3779 B)
 scripts/fandom_chars.py  (2932 B)
@@ -1901,19 +1996,20 @@ scripts/fetch.mjs  (1257 B)
 scripts/file_check.mjs  (2535 B)
 scripts/final_check.mjs  (2719 B)
 scripts/gen_logos.py  (3803 B)
-scripts/gen-third-party.mjs  (11490 B)
+scripts/gen-third-party.mjs  (13268 B)
 scripts/html-utils.mjs  (3360 B)
 scripts/imgcheck.mjs  (988 B)
+scripts/import-anniv.mjs  (7826 B)
 scripts/parse_events.py  (1539 B)
 scripts/parse_moe.py  (2250 B)
-scripts/README.md  (9971 B)
+scripts/README.md  (10757 B)
 scripts/scrape-bestdori-songs.mjs  (3817 B)
 scripts/scrape-ournotes.mjs  (11798 B)
 scripts/seed-cache.mjs  (1969 B)
 scripts/serve.mjs  (3963 B)
 scripts/update.mjs  (5014 B)
-scripts/verify.mjs  (18650 B)
-style.css  (35290 B)
+scripts/verify.mjs  (20897 B)
+style.css  (35829 B)
 ```
 
 </details>

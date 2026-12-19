@@ -2077,5 +2077,145 @@
     "ja": "全体検索",
     "en": "Global search",
     "ko": "전체 검색"
+  },
+  "set.art": {
+    "zh-CN": "立绘套装",
+    "zh-TW": "立繪套裝",
+    "ja": "立ち絵セット",
+    "en": "Portrait sets",
+    "ko": "일러스트 세트"
+  },
+  "art.set": {
+    "zh-CN": "显示套装",
+    "zh-TW": "顯示套裝",
+    "ja": "表示セット",
+    "en": "Active set",
+    "ko": "표시 세트"
+  },
+  "art.setHint": {
+    "zh-CN": "全站所有立绘同时切换，保证同一时刻画风一致",
+    "zh-TW": "全站所有立繪同時切換，維持同一時刻畫風一致",
+    "ja": "全ページの立ち絵を同時に切り替え、画風を揃えます",
+    "en": "Switch every portrait at once so the whole page keeps one art style",
+    "ko": "페이지 전체 일러스트를 동시에 전환해 화풍을 맞춥니다"
+  },
+  "art.classic": {
+    "zh-CN": "原立绘",
+    "zh-TW": "原立繪",
+    "ja": "通常立ち絵",
+    "en": "Classic",
+    "ko": "기본 일러스트"
+  },
+  "art.anniv": {
+    "zh-CN": "11周年",
+    "zh-TW": "11週年",
+    "ja": "11周年",
+    "en": "11th Anniv.",
+    "ko": "11주년"
+  },
+  "art.auto": {
+    "zh-CN": "自动轮播",
+    "zh-TW": "自動輪播",
+    "ja": "自動切替",
+    "en": "Auto rotate",
+    "ko": "자동 전환"
+  },
+  "art.cycle": {
+    "zh-CN": "切换立绘套装",
+    "zh-TW": "切換立繪套裝",
+    "ja": "立ち絵セット切替",
+    "en": "Cycle portrait set",
+    "ko": "일러스트 세트 전환"
+  },
+  "art.swap": {
+    "zh-CN": "单独切换这张立绘",
+    "zh-TW": "單獨切換這張立繪",
+    "ja": "この立ち絵だけ切り替え",
+    "en": "Switch this portrait only",
+    "ko": "이 일러스트만 전환"
+  },
+  "art.interval": {
+    "zh-CN": "轮播间隔",
+    "zh-TW": "輪播間隔",
+    "ja": "切替間隔",
+    "en": "Rotate interval",
+    "ko": "전환 간격"
+  },
+  "art.intervalHint": {
+    "zh-CN": "自动轮播时每隔多久换一套；切换后重新开始计时",
+    "zh-TW": "自動輪播時每隔多久換一套；切換後重新計時",
+    "ja": "自動切替の間隔（変更後は再計時）",
+    "en": "How often auto rotate switches sets; restarts the timer on change",
+    "ko": "자동 전환 주기（변경 시 타이머 재시작）"
+  },
+  "art.manual": {
+    "zh-CN": "单条目手动切换",
+    "zh-TW": "單條目手動切換",
+    "ja": "個別切替",
+    "en": "Per-item toggle",
+    "ko": "개별 전환"
+  },
+  "art.manualHint": {
+    "zh-CN": "点卡片或详情里的 ⇄ / 11th 可单独查看另一套，不受全局套装限制；下一次轮播或切换套装时回归统一",
+    "zh-TW": "點卡片或詳情裡的 ⇄ / 11th 可單獨查看另一套，不受全局套裝限制；下一次輪播或切換套裝時回歸統一",
+    "ja": "カード／詳細の ⇄ / 11th で個別に閲覧できます。次の自動切替またはセット変更で統一に戻ります",
+    "en": "Use ⇄ / 11th on a card or detail panel to view the other set alone; the next rotate or set change restores uniformity",
+    "ko": "카드/상세의 ⇄ / 11th 로 개별 열람 가능하며, 다음 전환 시 통일됩니다"
+  },
+  "art.manualBtn": {
+    "zh-CN": "⇄ / 11th 按钮",
+    "zh-TW": "⇄ / 11th 按鈕",
+    "ja": "⇄ / 11th ボタン",
+    "en": "⇄ / 11th button",
+    "ko": "⇄ / 11th 버튼"
+  },
+  "art.logos": {
+    "zh-CN": "官方 LOGO",
+    "zh-TW": "官方 LOGO",
+    "ja": "公式ロゴ",
+    "en": "Official logos",
+    "ko": "공식 로고"
+  },
+  "art.note": {
+    "zh-CN": "「11周年」立绘与 12 张官方 LOGO 取自 bang-dream.com 官方成员页，版权归 © BanG Dream! Project / © Bushiroad Inc. 所有；本站未作裁剪、重绘或二次编码，仅重命名归档，作非商业识别性引用并署名。原立绘来自 Bestdori / Our Notes，同样不归本仓库所有。二次创作请另行遵守 Bushiroad 官方二次创作规范，详见 NOTICE.md 与 THIRD_PARTY_ASSETS.md。",
+    "zh-TW": "「11週年」立繪與 12 張官方 LOGO 取自 bang-dream.com 官方成員頁，版權歸 © BanG Dream! Project / © Bushiroad Inc. 所有；本站未作裁切、重繪或二次編碼，僅重新命名歸檔，作非商業識別性引用並署名。原立繪來自 Bestdori / Our Notes，同樣不歸本倉庫所有。二次創作請另行遵守 Bushiroad 官方二次創作規範，詳見 NOTICE.md 與 THIRD_PARTY_ASSETS.md。",
+    "ja": "「11周年」立ち絵と 12 個の公式ロゴは bang-dream.com 公式メンバーページ由来で、著作権は © BanG Dream! Project / © Bushiroad Inc. に帰属します。当サイトではトリミング・改変・再エンコードを行わず、改名と保管のみを行い、非営利の識別目的で引用し出典を明記しています。従来の立ち絵は Bestdori / Our Notes 由来で同様に権利者に帰属します。二次創作は Bushiroad 公式ガイドラインに従ってください。詳細は NOTICE.md と THIRD_PARTY_ASSETS.md。",
+    "en": "The \"11th Anniv.\" portraits and 12 official logos come from the official bang-dream.com member pages. Copyright © BanG Dream! Project / © Bushiroad Inc. They are unmodified (no crop, redraw or re-encode), only renamed and archived for non-commercial identification with attribution. Classic portraits come from Bestdori / Our Notes and are likewise not owned by this repository. For derivative works, follow Bushiroad's official fan-creation guidelines. See NOTICE.md and THIRD_PARTY_ASSETS.md.",
+    "ko": "「11주년」일러스트와 공식 로고 12장은 bang-dream.com 공식 멤버 페이지에서 가져왔으며, 저작권은 © BanG Dream! Project / © Bushiroad Inc. 에 있습니다. 크롭·리드로·재인코딩 없이 이름만 바꿔 보관하며 비영리 식별 목적으로 출처를 표기합니다. 기본 일러스트는 Bestdori / Our Notes 유래로 역시 본 저장소 소유가 아닙니다. 2차 창작은 Bushiroad 공식 가이드라인을 따르세요. NOTICE.md 및 THIRD_PARTY_ASSETS.md 참고."
+  },
+  "tip.artSet": {
+    "zh-CN": "点击循环切换：原立绘 → 11周年 → 自动轮播",
+    "zh-TW": "點擊循環切換：原立繪 → 11週年 → 自動輪播",
+    "ja": "クリックで順に切替：通常 → 11周年 → 自動",
+    "en": "Click to cycle: Classic → 11th Anniv. → Auto rotate",
+    "ko": "클릭 시 순환: 기본 → 11주년 → 자동"
+  },
+  "cmd.art": {
+    "zh-CN": "切换立绘套装",
+    "zh-TW": "切換立繪套裝",
+    "ja": "立ち絵セットを切り替え",
+    "en": "Cycle portrait set",
+    "ko": "일러스트 세트 전환"
+  },
+  "cmd.artAnniv": {
+    "zh-CN": "全部切到 11周年立绘",
+    "zh-TW": "全部切到 11週年立繪",
+    "ja": "全て 11周年立ち絵に",
+    "en": "Switch all to 11th Anniv. portraits",
+    "ko": "모두 11주년 일러스트로"
+  },
+  "cmd.artClassic": {
+    "zh-CN": "全部切到原立绘",
+    "zh-TW": "全部切到原立繪",
+    "ja": "全て通常立ち絵に",
+    "en": "Switch all to classic portraits",
+    "ko": "모두 기본 일러스트로"
+  },
+  "cmd.artAuto": {
+    "zh-CN": "立绘自动轮播",
+    "zh-TW": "立繪自動輪播",
+    "ja": "立ち絵を自動切替",
+    "en": "Auto-rotate portraits",
+    "ko": "일러스트 자동 전환"
   }
 }

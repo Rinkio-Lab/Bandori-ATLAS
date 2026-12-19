@@ -21,6 +21,7 @@
     "media": "node scripts/fetch-media.mjs",
     "fonts": "node scripts/fetch-fonts.mjs",
     "verify": "node scripts/verify.mjs",
+    "import:anniv": "node scripts/import-anniv.mjs",
     "legal:assets": "node scripts/gen-third-party.mjs"
   },
   "engines": { "node": ">=18" },

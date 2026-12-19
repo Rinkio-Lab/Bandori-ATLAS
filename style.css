@@ -133,6 +133,13 @@ kbd { font-family:var(--mono); font-size:.65rem; border:1px solid var(--border2)
 .bl img.logo[src*="band-logos/"] { height:26px; max-width:140px; }
 .bl.sm img.logo[src*="band-logos/"] { height:20px; max-width:100px; }
 .bl.xl img.logo[src*="band-logos/"] { height:48px; max-width:260px; }
+/* 官网无损 LOGO：画布比例各异，给足高度让字形在名签里清晰可辨 */
+.bl img.logo[src*="logos-official/"] { height:22px; max-width:130px; }
+.bl.sm img.logo[src*="logos-official/"] { height:16px; max-width:95px; }
+.bl.xl img.logo[src*="logos-official/"] { height:40px; max-width:240px; }
+.band-tab img.logo[src*="logos-official/"] { height:20px; max-width:112px; }
+.band-hero .logo-big img.logo[src*="logos-official/"] { max-height:66px; }
+.band-card .logo-wrap img.logo[src*="logos-official/"] { max-height:62px; }
 .band-hero .logo-big img.logo[src*="band-logos/"] { max-height:70px; }
 .band-card .logo-wrap img.logo[src*="band-logos/"] { max-height:66px; }
 .bl-link { cursor:pointer; border-bottom:1px dotted transparent; }

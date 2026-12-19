@@ -2,8 +2,8 @@
  * 离线重建前端数据（不联网）
  *   node scripts/build-data.mjs
  * 输入：data/raw/endpoints/*.json、data/raw/characters/*.json、data/raw/ournotes.json、
- *       data/raw/bestdori-songs-detail.json、assets/data/core.js
- * 输出：assets/data/bestdori.js、catalog.js、ournotes.js、song-meta.js、atlas-extra.js
+ *       data/raw/bestdori-songs-detail.json、data/raw/anniv.json、assets/data/core.js
+ * 输出：assets/data/bestdori.js、catalog.js、ournotes.js、song-meta.js、anniv.js、atlas-extra.js
  * 由 update.mjs 自动调用，也可单独运行。
  */
 import fs from 'node:fs';
@@ -226,6 +226,7 @@ const extraSources = [
   { id: 'ON1', cat: 'fan', title: 'BanG Dream! Our Notes 中文 Wiki（ournotes-wiki.xyz）', author: 'Our Notes Wiki  maintainers', url: 'https://ournotes-wiki.xyz/', kind: '静态粉丝资料库', date: '2026-12-12', license: '站点声明「非官方粉丝站点，游戏数据与素材版权归原权利人所有」→ 未明示许可，归原作者所有；仅引用事实性字段与识别性图片', use: '5 支新团（MyGO!!!!! / Ave Mujica / 梦限大MewType / millsage / 一家Dumb Rock!）的 25 位角色档案与立绘、97 首乐曲、81 张成员卡、85 张留影、活动 / 卡池 / 日历；/img/bands/ 成员合照仅作乐队头图', method: 'scripts/scrape-ournotes.mjs 遵守 robots.txt（不访问 /api/），限速 ≥140ms/请求解析静态页；scripts/fetch-media.mjs 按 ETag 增量本地化图片', note: '官方徽标与 LOGO 实际来自 OtoNote 的 data-filter-visuals（见 ON2），该站合照不是图标；图片本地留存于 assets/img/on/' },
   { id: 'ON2', cat: 'fan', title: 'OtoNote（ournotes.stonebg.cn）', author: 'OtoNote 玩家资料站', url: 'https://ournotes.stonebg.cn/global/zh-CN/', kind: '多语玩家资料站 + 试听', date: '2026-12-12', license: '未明示许可 → 归原作者所有；仅引用公开页面中的试听直链与事实性字段', use: 'Our Notes 曲库的 song audio 直链（/content/releases/.../media/music/*.m4a）、5 支新团的圆形徽标 PNG 与 250×140 透明官方 LOGO（曲库页内嵌 data-filter-visuals 的 band[].circleIcon / band[].icon）、多语 /global/{lang}/ 路由思路', method: 'scripts/scrape-ournotes.mjs 逐曲读取详情页 <audio data-song-audio> 的 src（只存 URL 不下载音频）；--visuals-only 只刷新徽标映射；scripts/fetch-media.mjs 本地化到 assets/img/on/band-icons|band-logos', note: '灵感功能：曲目试听、卡牌网格、活动倒计时、生日条、图片图集分类；网站以此解决了「合照当图标」的问题' },
   { id: 'OF1', cat: 'project', title: 'Noto Sans SC / Noto Serif SC 字体（Google Fonts）', author: 'Adobe / Google；SIL Open Font License 1.1', url: 'https://fonts.google.com/noto/specimen/Noto+Sans+SC', kind: '开源字体', date: '2026-12-12', license: 'SIL OFL 1.1（允许打包与再分发，保留版权声明）', use: '本地打包的 CJK 可变字体分片，解决 Windows 下中文回退点阵宋体、字重发虚、五语字形不统一的问题', method: 'scripts/fetch-fonts.mjs 下载 unicode-range 分片到 assets/fonts/ 并生成 assets/css/fonts.css（浏览器按需加载分片）', note: '许可证全文见 assets/fonts/LICENSE.txt；字体文件未做任何字形修改' },
+  { id: 'OF2', cat: 'official', title: 'BanG Dream! 官网 11 周年成员立绘与官方乐队 LOGO', author: '© BanG Dream! Project / © Bushiroad Inc.（bang-dream.com）', url: 'https://bang-dream.com/', kind: '官方图片素材', date: '2026-12-19', license: '官网未明示再分发许可 → 图片版权归原作者所有；本站仅作非商业识别性引用并署名，不主张任何权利，不用于商业用途', use: '第二套立绘「11周年」：60 张 1100×1400 RGBA 官方立绘（12 团 × 5 人），供全站套装切换与自动轮播；12 张官方无损 LOGO 用于乐队名签', method: '用户提供官网素材归档包，scripts/import-anniv.mjs 离线解包、按罗马字 slug 自动映射到项目角色 ID、只保留 WebP 版；scripts/build-data.mjs 生成 assets/data/anniv.js', note: '素材未做任何修改（未裁剪 / 未重绘 / 未压缩二次编码），仅重命名归档；与既有 Bestdori / Our Notes 立绘并存为两套，可全局同步切换；版权与下架方式见 NOTICE.md、THIRD_PARTY_ASSETS.md。二次创作请另行遵守 Bushiroad 官方二次创作规范' },
 ];
 const extraLogs = [
   ['2026-12-12', '增量探测', '40 位角色详情逐一 SHA 对比上游：40/40 完全一致；bands/main.1.json 无变化。'],
@@ -249,6 +250,22 @@ for (const [key, vals] of Object.entries(extra)) {
   for (const code of Object.keys(ui)) if (vals[code]) ui[code][key] = vals[code];
 }
 dump('ui-strings.js', 'ui', ui);
+
+// ---- 11 周年官方第二套立绘与无损 LOGO（由 import-anniv.mjs 生成映射） ----
+const annivRaw = readJSON(path.join(RAW, 'anniv.json'), null);
+if (annivRaw) {
+  const pick = m => Object.fromEntries(Object.entries(m || {}).filter(([, rel]) => fs.existsSync(path.join(ROOT, rel))));
+  const characters = pick(annivRaw.characters), logos = pick(annivRaw.logos);
+  dump('anniv.js', 'anniv', {
+    meta: {
+      source: annivRaw.source, holder: annivRaw.holder, license: annivRaw.license,
+      dimensions: annivRaw.dimensions, setId: annivRaw.setId, setLabel: annivRaw.setLabel,
+      importedAt: annivRaw.importedAt,
+      counts: { characters: Object.keys(characters).length, logos: Object.keys(logos).length },
+    },
+    characters, logos,
+  });
+}
 
 dump('atlas-extra.js', 'extra', { sources: extraSources, logs: extraLogs, sourceCategories: [
   { id: 'all', zh: '全部', zht: '全部', en: 'All', ja: 'すべて', ko: '전체' },

@@ -17,6 +17,7 @@ npm run check            # 只探测上游有没有更新，不写文件；退�
 npm run update           # 增量同步变化的数据 + 图片 + 重建前端数据
 npm run build            # 完全离线，从 data/raw 重建 assets/data/*.js
 npm run verify           # Playwright 全站自检（可选，需要 npm i -D playwright）
+npm run import:anniv     # 从官网 11 周年素材 zip 离线导入第二套立绘 / LOGO（需原始归档包）
 npm run legal:assets     # 重建 THIRD_PARTY_ASSETS.md（第三方文件逐文件清单）
 ```
 
@@ -72,6 +73,7 @@ Our Notes  https://ournotes-wiki.xyz/img/{characters-full|characters|bands|bands
 | `common.mjs` | 路径常量、限速 `politeFetch`、SHA-256、JSON 读写、`data/manifest.json` 清单 |
 | `html-utils.mjs` | 零依赖 HTML 解析助手（`cards` / `kv` / `table` / `ids` / `strip`），供 Our Notes 抓取脚本使用 |
 | `serve.mjs` | 零依赖静态服务：`node scripts/serve.mjs [port] [--local] [--host <addr>]`。默认监听 `0.0.0.0` 并打印全部局域网 IPv4 地址，其他设备可直接打开；`--local` 只监听 127.0.0.1。含 MIME、目录穿越 / 隐藏目录 / `node_modules` 拦截、端口占用友好提示。局域网打不开时需在 Windows 防火墙放行 Node.js 的专用网络入站 |
+| `import-anniv.mjs` | `npm run import:anniv`（`node scripts/import-anniv.mjs [zip路径]`）：从官网 11 周年素材归档包**离线**解包 60 张 1100×1400 WebP 立绘到 `assets/img/anniv/`、12 张官方无损 LOGO 到 `assets/img/logos-official/`，按罗马字 slug 自动映射到项目角色 ID 并写 `data/raw/anniv.json`；之后须 `npm run build` 生成 `assets/data/anniv.js`。仅 Node 标准库（自带 ZIP store/deflate 解码，中文目录名按 GBK 解）；少数艺名 / 别名在脚本内 `ALIASES` 表。只保留 WebP（与 PNG 近无损、体积约 1/3）。素材版权归 © BanG Dream! Project / © Bushiroad Inc.，见 NOTICE.md |
 
 ---
 

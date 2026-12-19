@@ -231,6 +231,39 @@ await page.selectOption('[data-act="tl-band"]', 'all'); await page.waitForTimeou
 await page.click('[data-act="tl-viz"]'); await page.waitForTimeout(150);
 ok('D 切回列表视图', (await page.locator('#view .tl-list').count()) > 0);
 
+// ---- 双立绘套装 / 官方 LOGO 回归 ----
+console.log('== 双立绘回归 ==');
+await page.evaluate(() => setSetting('portraitSet', 'classic'));
+await page.goto(BASE + '#/characters', { waitUntil: 'networkidle' });
+const artStat = () => page.evaluate(() => ({
+  set: window.ATLAS_SETTINGS.portraitSet,
+  cards: document.querySelectorAll('.char-card .kv-img').length,
+  anniv: [...document.querySelectorAll('.char-card .kv-img')].filter(i => i.getAttribute('src').includes('/anniv/')).length,
+  swap: document.querySelectorAll('.char-card .art-swap').length,
+  logos: document.querySelectorAll('img.logo').length,
+  logosOfficial: [...document.querySelectorAll('img.logo')].filter(i => i.getAttribute('src').includes('logos-official')).length,
+}));
+let art = await artStat();
+ok('E 初始为原立绘套装', art.set === 'classic' && art.cards === 60 && art.anniv === 0 && art.swap === 60, JSON.stringify(art));
+ok('E 官方无损 LOGO 全团生效', art.logos > 0 && art.logos === art.logosOfficial, `${art.logosOfficial}/${art.logos}`);
+await page.click('#artStatus'); await page.waitForTimeout(200);
+art = await artStat();
+ok('E 全站同步切到 11周年', art.set === 'anniv' && art.anniv === art.cards, JSON.stringify(art));
+await page.locator('.char-card .art-swap').first().click(); await page.waitForTimeout(120);
+art = await artStat();
+ok('E 单条目手动切换只影响一张', art.anniv === art.cards - 1, `${art.anniv}/${art.cards}`);
+await page.locator('.char-card .art-swap').first().click();
+await page.evaluate(() => setSetting('autoInterval', 6));
+await page.click('#artStatus'); await page.waitForTimeout(150);
+art = await artStat();
+ok('E 三态循环到自动轮播', art.set === 'auto' && (await page.locator('#artStatusText').count()) === 1, JSON.stringify(art));
+await page.waitForTimeout(6400);
+art = await artStat();
+ok('E 轮播 tick 全站同步换源', art.anniv === art.cards, `${art.anniv}/${art.cards}`);
+await page.goto(BASE + '#/settings', { waitUntil: 'networkidle' });
+ok('E 设置页含立绘套装卡', (await page.locator('.set-card').count()) === 5 && (await page.locator('[data-act="set"][data-k="portraitSet"]').count()) === 3);
+await page.evaluate(() => setSetting('portraitSet', 'classic'));
+
 console.log('== 汇总 ==');
 console.log(' 控制台错误', errs.length, errs.slice(0, 8));
 console.log(' 破损图片', broken.length, broken.slice(0, 8));

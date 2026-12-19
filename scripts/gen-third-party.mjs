@@ -43,6 +43,14 @@ const CATEGORIES = [
     note: '**版权不归本仓库所有者**。包含新团立绘、头像、成员合照、圆形徽标、透明 LOGO、曲封面、成员卡与留影；`/img/bands/` 是成员合照而非图标，圆形徽标与官方 LOGO 来自 OtoNote `data-filter-visuals`。',
   },
   {
+    id: 'official-anniv', title: '官网 11 周年官方立绘与无损 LOGO（第二套立绘）', own: false,
+    match: p => /^assets\/img\/(anniv|logos-official)\//.test(p),
+    source: 'bang-dream.com 官方成员页与官方乐队 LOGO（用户提供的官网素材归档包；OF2）',
+    license: '官网未明示再分发许可 → 版权归原作者所有；非商业识别性引用并署名',
+    holder: '© BanG Dream! Project / © Bushiroad Inc.',
+    note: '**版权不归本仓库所有者**。60 张 1100×1400 RGBA 立绘（12 团 × 5 人）与 12 张官方无损 LOGO；由 `scripts/import-anniv.mjs` 从归档包离线解包，**未做裁剪、重绘或二次编码，仅重命名归档**（只保留官网 WebP 版）。作为「11周年」第二套立绘供全站同步切换 / 自动轮播 / 单条目查看；`logos-official/` 用于乐队名签。官网素材不等同于获得商用或二次创作授权，二次创作请另行遵守 Bushiroad 官方二次创作规范。',
+  },
+  {
     id: 'generated-data', title: '脚本生成的前端数据（第三方事实性字段的汇编）', own: false,
     match: p => p.startsWith('assets/data/'),
     source: '由 `scripts/build-data.mjs` 离线汇编：Bestdori API、Our Notes / OtoNote、bandori.fans、萌娘百科、Wikipedia / Fandom、知乎考据文',
@@ -130,6 +138,8 @@ L.push('- 角色立绘、头像、乐队徽标 / LOGO、卡面、曲封面、留
 L.push('- 文本性考据内容依其原许可使用：bandori.fans 原创内容与萌娘百科 **CC BY-NC-SA 4.0**，Wikipedia / Fandom **CC BY-SA**，知乎考据长文与新闻媒体仅引用结构性事实并链接回原文。逐条来源、许可、取用范围、检索日与获取方式见 [docs/数据来源.md](docs/数据来源.md) 与站内「资料来源」页。');
 L.push('- 字体依 **SIL Open Font License 1.1** 单独授权（授权全文 `assets/fonts/LICENSE.txt`）；允许随本仓库再分发，但字体著作权归 Adobe / Google，不在 MIT 范围内。');
 L.push('- **未明示许可的上游数据、图片与缓存一律视为「归原作者所有」**，本仓库不主张任何权利，也不授予再许可。');
+L.push('- **两套立绘均为官方 / 上游图片，不是本项目创作**：「原立绘」来自 Bestdori 静态资源与 Our Notes 中文 Wiki，「11周年」立绘与 12 张官方 LOGO 来自 bang-dream.com 官方成员页（OF2）。两套都未做裁剪、重绘或二次编码，仅重命名归档；本站提供的套装切换、自动轮播与单条目切换只是**查看方式**，不构成任何新图像、衍生作品或再许可。');
+L.push('- **二次创作请注意**：本仓库不代替 Bushiroad 的二次创作规范，也不因其可下载就授予商用 / 二创授权。若用于二创、视频或公开传播，请先确认并遵守 [Bushiroad 官方二次创作相关指引](https://bang-dream.com/) 及相应作品的权利说明。');
 L.push('- **音频不在本仓库内**：曲目试听通过 `preload="none"` 的 `Audio` 按需从 Bestdori / OtoNote 直链加载，仓库不下载、不分发任何 mp3 / m4a。');
 L.push('- 权利人如不希望相关文件出现在本仓库，可通过 GitHub Issues 提出；删除对应目录后站点仍可运行（图片将回退为远程加载或缺失），重新抓取命令见 [scripts/README.md](scripts/README.md)。');
 L.push('');
