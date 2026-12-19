@@ -174,10 +174,34 @@ await page.goto(BASE + '#/favorites', { waitUntil: 'networkidle' });
 await page.click('[data-act="fav-clear"]'); await page.waitForTimeout(120);
 ok('A 清空收藏', (await page.evaluate(() => JSON.parse(localStorage.getItem('atlas-favs') || '[]').length)) === 0);
 
+// ---- 阶段 C 回归断言 ----
+console.log('== 阶段 C 回归 ==');
+await page.keyboard.press('Control+k'); await page.waitForTimeout(100);
+await page.fill('#globalInput', '>theme light'); await page.waitForTimeout(150);
+ok('C 命令模式有结果', (await page.locator('#searchResults .sr').count()) > 0);
+await page.keyboard.press('Enter'); await page.waitForTimeout(150);
+ok('C >theme light 生效', (await page.evaluate(() => document.documentElement.dataset.theme)) === 'light');
+await page.keyboard.press('Control+k'); await page.fill('#globalInput', '>theme dark'); await page.waitForTimeout(120);
+await page.keyboard.press('Enter'); await page.waitForTimeout(100);
+await page.keyboard.press('Control+k'); await page.waitForTimeout(100);
+await page.fill('#globalInput', '>sources'); await page.waitForTimeout(150);
+await page.keyboard.press('Enter'); await page.waitForTimeout(200);
+ok('C >sources 跳转', (await page.evaluate(() => location.hash)) === '#/sources');
+await page.keyboard.press('?'); await page.waitForTimeout(150);
+ok('C ? 快捷键面板', (await page.locator('#modal.active').count()) === 1 && /快捷键|Keyboard/.test(await page.locator('#modalInner h2').first().innerText()));
+await page.keyboard.press('Escape');
+await page.keyboard.press('Control+k'); await page.waitForTimeout(100);
+await page.fill('#globalInput', '祥子'); await page.waitForTimeout(200);
+await page.keyboard.press('Enter'); await page.waitForTimeout(150);
+ok('C 最近查询写入', (await page.evaluate(() => JSON.parse(localStorage.getItem('atlas-recent-queries') || '[]').includes('祥子'))));
+await page.keyboard.press('Control+k'); await page.waitForTimeout(120);
+ok('C 最近查询展示', (await page.locator('#searchResults .sr').count()) > 0);
+await page.keyboard.press('Escape');
+
 console.log('== 汇总 ==');
 console.log(' 控制台错误', errs.length, errs.slice(0, 8));
 console.log(' 破损图片', broken.length, broken.slice(0, 8));
 console.log(' 外部请求(去重)', external.size, [...external].slice(0, 8).map(x => x.slice(0, 110)));
 await browser.close();
-console.log(' 阶段 B 断言', checks.filter(c => c[1]).length + '/' + checks.length, checks.filter(c => !c[1]).map(c => c[0]));
+console.log(' 阶段回归断言', checks.filter(c => c[1]).length + '/' + checks.length, checks.filter(c => !c[1]).map(c => c[0]));
 if (errs.length || broken.length || checks.some(c => !c[1])) process.exitCode = 1;

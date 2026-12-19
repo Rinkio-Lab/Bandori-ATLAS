@@ -312,6 +312,7 @@ function buildPopmenus() {
     '<button data-act="set-theme" data-v="' + v + '" class="' + (SETTINGS.theme === v ? 'on' : '') + '">' + esc(n) + (SETTINGS.theme === v ? '<span class="ck">✓</span>' : '') + '</button>').join('');
   $('#popMore').innerHTML = '<div class="pm-title">' + esc(u('set.quick')) + '</div>'
     + '<button data-act="global-search">' + esc(u('ctl.search')) + ' <span class="ck">Ctrl K</span></button>'
+    + '<button data-act="shortcuts">' + esc(u('cmd.shortcuts')) + ' <span class="ck">?</span></button>'
     + '<button data-act="sidebar-toggle">' + esc(SETTINGS.collapsed ? u('set.expand') : u('set.collapse')) + '</button>'
     + '<button data-act="player-queue">' + esc(u('pl.queue')) + '</button>'
     + '<button data-act="player-expand">' + esc(u('pl.expand')) + '</button><hr>'
@@ -1415,30 +1416,101 @@ function buildIndex() {
     u('on.snap') + ' · ' + (s.rarity || ''), '#/catalog', ON.media?.snaps?.[s.id] || '', ['onsnap', s.id]));
   INDEX = a; return a;
 }
+// ============================================================
+// 命令面板：> 前缀进入命令模式；命令是纯字符串，由 runCommand 集中分派
+// ============================================================
+const RECENT_Q = 'atlas-recent-queries';
+function rememberQuery(q) {
+  const v = String(q || '').trim(); if (!v || v.startsWith('>')) return;
+  const list = readList(RECENT_Q).filter(x => x !== v); list.unshift(v);
+  writeList(RECENT_Q, list.slice(0, 8));
+}
+function commandList() {
+  const a = [];
+  const add = (cmd, title, sub, keys = '') => a.push({ cmd, title, sub, keys });
+  SB_GROUPS.forEach(g => g.items.forEach(([id, href, key]) => add('goto:' + href, u('cmd.goto') + ' · ' + u(key), href, id)));
+  LANGS.forEach(l => add('lang:' + l, u('cmd.lang') + ' · ' + LANG_NAMES[l], l, 'language'));
+  [['light', u('set.themeLight')], ['dark', u('set.themeDark')]].forEach(([v, n]) => add('theme:' + v, u('cmd.theme') + ' · ' + n, v, 'theme'));
+  add('player:toggle', u('cmd.play'), 'Space');
+  add('player:next', u('cmd.next'), '→'); add('player:prev', u('cmd.prev'), '←'); add('player:stop', u('cmd.stop'), '');
+  add('player:queue', u('cmd.queue'), '☰'); add('player:expand', u('cmd.expand'), '⤢');
+  add('random', u('cmd.random'), ''); add('shortcuts', u('cmd.shortcuts'), '?');
+  return a;
+}
+function runCommand(c) {
+  const [a, v] = String(c || '').split(/:(.*)/s).slice(0, 2);
+  switch (a) {
+    case 'goto': goto(v); break;
+    case 'lang': setLang(v); break;
+    case 'theme': setSetting('theme', v); applyChrome(); buildPopmenus(); break;
+    case 'player': {
+      const cur = AtlasPlayer.state.queue[AtlasPlayer.state.index]?.key;
+      if (v === 'toggle') cur && AtlasPlayer.toggle(cur);
+      else if (v === 'next') AtlasPlayer.next(false);
+      else if (v === 'prev') AtlasPlayer.prev();
+      else if (v === 'stop') AtlasPlayer.stop();
+      else if (v === 'queue') AtlasPlayer.toggleQueue();
+      else if (v === 'expand') AtlasPlayer.toggleExpand();
+      break;
+    }
+    case 'random': randomTimeline(); break;
+    case 'shortcuts': showShortcuts(); break;
+    case 'query': { $('#searchOverlay').hidden = false; $('#globalInput').value = v; doSearch(v); setTimeout(() => $('#globalInput').focus(), 30); return; }
+  }
+  toast(u('cmd.goto') + ' ✓');
+}
+function showShortcuts() {
+  const rows = [
+    ['Ctrl / ⌘ + K', u('sh.search')], ['↑ / ↓', u('sh.nav')], ['Enter', u('sh.open')], ['Esc', u('sh.close')],
+    ['>', u('sh.cmd')], ['?', u('sh.panel')], ['Space', u('sh.play')], ['M', u('sh.mute')], ['Alt + ← / →', u('sh.seek')],
+  ];
+  openDetail({ kicker: 'ATLAS / KEYS', title: u('sh.title'),
+    html: '<table class="profile-table">' + rows.map(([k, v]) => '<tr><td class="mono">' + esc(k) + '</td><td>' + esc(v) + '</td></tr>').join('') + '</table>' });
+}
+function renderSr(needle, emptyKey) {
+  srSel = 0;
+  const box = $('#searchResults');
+  if (!srList.length) { box.innerHTML = '<div class="sr"><span class="t muted">' + esc(u(emptyKey)) + '</span></div>'; return; }
+  let html = '', last = '';
+  srList.forEach((r, i) => {
+    if (r.group !== last) { html += '<div class="search-group">' + esc(u('global.group.' + r.group) || r.group) + '</div>'; last = r.group; }
+    html += '<div class="sr' + (i === 0 ? ' sel' : '') + '" data-act="sr" data-i="' + i + '">'
+      + (r.img ? '<img src="' + r.img + '" alt="">' : '<span class="sr-glyph">' + (r.cmd ? '&gt;' : '') + '</span>')
+      + '<span class="t">' + hi(r.title.length > 110 ? r.title.slice(0, 110) + '…' : r.title, needle) + '</span>'
+      + '<span class="s">' + esc(String(r.sub || '').slice(0, 46)) + '</span>'
+      + (r.kbd ? '<span class="sr-kbd">' + esc(r.kbd) + '</span>' : '') + '</div>';
+  });
+  box.innerHTML = html;
+}
+function doCommand(q) {
+  const needle = q.trim().toLowerCase(), words = needle.split(/\s+/).filter(Boolean);
+  const list = commandList();
+  const hit = (words.length ? list.filter(c => {
+    const hay = (c.title + ' ' + c.sub + ' ' + c.keys).toLowerCase();
+    return words.every(w => hay.includes(w));
+  }) : list).slice(0, 60);
+  srList = hit.map(c => ({ group: 'cmd', id: c.cmd, title: c.title, sub: c.sub, cmd: c.cmd, kbd: c.cmd.startsWith('goto:') ? '' : c.sub }));
+  $('#searchHint').textContent = u('cmd.hint') + ' · ' + hit.length + ' ' + u('x.match');
+  renderSr(needle, 'cmd.empty');
+}
 function doSearch(q) {
+  if (q.trim().startsWith('>')) return doCommand(q.trim().slice(1));
   const idx = buildIndex(), needle = q.trim().toLowerCase();
   srList = needle ? idx.filter(x => x.hay.includes(needle)).sort((a, b) => {
     const ai = a.title.toLowerCase().indexOf(needle), bi = b.title.toLowerCase().indexOf(needle);
     return (ai < 0 ? 9999 : ai) - (bi < 0 ? 9999 : bi) || a.title.length - b.title.length;
-  }).slice(0, 80) : [];
-  srSel = 0;
-  const box = $('#searchResults');
-  $('#searchHint').textContent = needle ? (srList.length + ' ' + u('x.match') + ' · ' + u('global.empty')) : u('global.empty');
-  if (!needle) { box.innerHTML = ''; return; }
-  if (!srList.length) { box.innerHTML = '<div class="sr"><span class="t muted">' + esc(u('x.empty')) + '</span></div>'; return; }
-  let html = '', last = '';
-  srList.forEach((r, i) => {
-    if (r.group !== last) { html += '<div class="search-group">' + esc(u('global.group.' + r.group) || r.group) + '</div>'; last = r.group; }
-    html += '<div class="sr' + (i === 0 ? ' sel' : '') + '" data-act="sr" data-i="' + i + '">' + (r.img ? '<img src="' + r.img + '" alt="">' : '<span style="width:28px"></span>')
-      + '<span class="t">' + hi(r.title.length > 110 ? r.title.slice(0, 110) + '…' : r.title, needle) + '</span><span class="s">' + esc(r.sub.slice(0, 46)) + '</span></div>';
-  });
-  box.innerHTML = html;
+  }).slice(0, 80) : readList(RECENT_Q).slice(0, 8).map(x => ({ group: 'cmd', id: 'query:' + x, title: '↺ ' + x, sub: u('cmd.recent'), cmd: 'query:' + x }));
+  $('#searchHint').textContent = needle ? (srList.length + ' ' + u('x.match') + ' · ' + u('global.empty')) : (srList.length ? u('cmd.recent') : u('global.empty'));
+  renderSr(needle, 'x.empty');
 }
 function openSearch() { $('#searchOverlay').hidden = false; $('#globalInput').value = ''; $('#globalInput').placeholder = u('global.placeholder'); doSearch(''); setTimeout(() => $('#globalInput').focus(), 30); }
 function closeOverlays() { $('#searchOverlay').hidden = true; }
 function activateSr(i) {
   const r = srList[i]; if (!r) return;
+  const typed = $('#globalInput').value.trim();
   closeOverlays();
+  if (r.cmd) { runCommand(r.cmd); return; }
+  rememberQuery(typed);
   if (r.detail) {
     if (r.group !== 'ournotes' && state.route !== r.hash) goto(r.hash);
     setTimeout(() => showDetailFor(r.detail[0], r.detail[1]), 90);
@@ -1456,6 +1528,17 @@ function activateSr(i) {
 // 事件
 // ============================================================
 function goto(h) { if (location.hash === h) route(); else location.hash = h; }
+function setLang(l) {
+  setSetting('lang', l); Object.values(BD_CHAR).forEach(c => { c._h = null; }); INDEX = null;
+  applyChrome(); AtlasPlayer.render(); route();
+}
+function randomTimeline() {
+  const pool = C.worldEvents.concat(C.realEvents).filter(e => /^\d{4}/.test(e.date));
+  const p = pool[Math.floor(Math.random() * pool.length)];
+  state.tlKind = 'all'; state.tlBand = 'all'; state.tlQuery = ''; state.tlAll = true;
+  goto('#/timeline/' + (/^w/.test(p.id) ? 'world' : 'real'));
+  setTimeout(() => document.getElementById('e-' + p.id)?.scrollIntoView({ block: 'center' }), 120);
+}
 function resetFilters() {
   state.activeBand = 'all'; state.sortField = 'id'; state.sortOrder = 'asc'; state.searchQuery = '';
   state.constellation = 'all'; state.filterMode = 'or'; state.positions.clear();
@@ -1475,7 +1558,7 @@ document.addEventListener('click', ev => {
   switch (a) {
     case 'play': if (d.key) AtlasPlayer.toggle(d.key); break;
     case 'detail': if (SETTINGS.rowDetail) showDetailFor(d.kind, d.id); break;
-    case 'lang': setSetting('lang', d.lang); Object.values(BD_CHAR).forEach(c => { c._h = null; }); INDEX = null; applyChrome(); AtlasPlayer.render(); route(); break;
+    case 'lang': setLang(d.lang); break;
     case 'theme': setSetting('theme', state.theme === 'dark' ? 'light' : 'dark'); applyChrome(); break;
     case 'set-theme': setSetting('theme', d.v); applyChrome(); buildPopmenus(); break;
     case 'set': { const v = /^\d+$/.test(d.v) ? Number(d.v) : (d.v === 'true' ? true : d.v === 'false' ? false : d.v); setSetting(d.k, v); applyChrome(); route(); break; }
@@ -1527,6 +1610,7 @@ document.addEventListener('click', ev => {
     case 'player-pick': AtlasPlayer.playIndex(Number(d.i)); break;
     case 'player-remove': AtlasPlayer.remove(Number(d.i)); break;
     case 'global-search': openSearch(); break;
+    case 'shortcuts': showShortcuts(); break;
     case 'close-search': closeOverlays(); break;
     case 'sr': activateSr(Number(d.i)); break;
     case 'char': if (d.id) showChar(d.id); else if (d.member) showPerson(d.member); break;
@@ -1543,13 +1627,7 @@ document.addEventListener('click', ev => {
     case 'tl-mode': state.tlAll = false; state.tlQuery = ''; goto('#/timeline/' + d.mode); break;
     case 'tl-more': state.tlAll = true; route(); break;
     case 'tl-clear': state.tlQuery = ''; state.tlKind = 'all'; state.tlBand = 'all'; route(); break;
-    case 'random': {
-      const pool = C.worldEvents.concat(C.realEvents).filter(e => /^\d{4}/.test(e.date));
-      const p = pool[Math.floor(Math.random() * pool.length)];
-      state.tlKind = 'all'; state.tlBand = 'all'; state.tlQuery = ''; state.tlAll = true;
-      goto('#/timeline/' + (/^w/.test(p.id) ? 'world' : 'real'));
-      setTimeout(() => document.getElementById('e-' + p.id)?.scrollIntoView({ block: 'center' }), 120); break;
-    }
+    case 'random': randomTimeline(); break;
     case 'bd-prev': state.birthCursor--; route(); break;
     case 'bd-next': state.birthCursor++; route(); break;
     case 'bd-today': { const o = birthOrder(), md = mdOf(today()); let i = o.findIndex(p => p.bd >= md); if (i < 0) i = o.length; state.birthCursor = (i - 1 + o.length) % o.length; route(); break; }
@@ -1598,8 +1676,10 @@ document.addEventListener('change', ev => {
 });
 document.addEventListener('keydown', ev => {
   const open = !$('#searchOverlay').hidden;
+  const typing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || '');
   if ((ev.ctrlKey || ev.metaKey) && ev.key.toLowerCase() === 'k') { ev.preventDefault(); open ? closeOverlays() : openSearch(); return; }
   if (ev.key === 'Escape') { if (open) closeOverlays(); else closeModal(); return; }
+  if (ev.key === '?' && !open && !typing && !$('#modal').classList.contains('active')) { ev.preventDefault(); showShortcuts(); return; }
   if (open) {
     if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
       ev.preventDefault(); srSel = Math.max(0, Math.min(srList.length - 1, srSel + (ev.key === 'ArrowDown' ? 1 : -1)));

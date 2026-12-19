@@ -170,6 +170,11 @@ html[data-hints="off"] .hint-strip, html[data-hints="off"] .note-strip { display
 .fav-x { width: 34px; border: 0; border-left: 1px dashed var(--border); background: transparent; color: var(--text3); font-size: 1.05rem; cursor: pointer; }
 .fav-x:hover { color: var(--accent); background: var(--bg3); }
 
+/* ---------- 命令面板 ---------- */
+.sr-glyph { width: 28px; flex: none; text-align: center; font-family: var(--mono); font-size: .95rem; color: var(--accent); }
+.sr-kbd { flex: none; font-family: var(--mono); font-size: .64rem; color: var(--text3); background: var(--bg4); border: 1px solid var(--border); border-radius: 4px; padding: 2px 6px; max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.search-box .search-hint { color: var(--text2); }
+
 /* ---------- 响应式 ---------- */
 @media (max-width: 900px) {
   .sidebar { position: fixed; left: 0; top: 0; transform: translateX(0); box-shadow: 6px 0 30px var(--shadow); }

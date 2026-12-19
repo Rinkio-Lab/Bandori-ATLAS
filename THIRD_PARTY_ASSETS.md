@@ -6,7 +6,7 @@
 > 不由 MIT 授权，也不代表取得任何商标、角色形象、音乐或字体以外的授权。
 
 生成时间：2026-12-19 · 由 `node scripts/gen-third-party.mjs` 自动生成，请勿手工编辑。
-统计：全仓 1732 个文件 / 64.03 MB；其中第三方或含第三方内容的文件 **1676 个 / 63.17 MB**。
+统计：全仓 1732 个文件 / 64.04 MB；其中第三方或含第三方内容的文件 **1676 个 / 63.17 MB**。
 
 ## 免责与权属声明
 
@@ -25,12 +25,12 @@
 | [本地字体（OFL 1.1，可再分发）](#fonts) | 203 | 10.04 MB | **不归仓库所有者** | SIL Open Font License 1.1（OFL 1.1） | Google Fonts 提供的 Noto Sans SC / Noto Serif SC 可变字体分片（原始设计 Adobe） |
 | [Bestdori 静态资源本地副本（立绘 / 头像 / 乐队徽标 / LOGO）](#bd-images) | 128 | 6.12 MB | **不归仓库所有者** | 上游未明示许可 → 归原作者所有；非商业识别性引用并署名 | bestdori.com 静态资源、bandori.fans 团体标志 API（BD3 / B4）；`logos/*.svg` 由本项目 `scripts/gen_logos.py` 排字生成 |
 | [Our Notes / OtoNote 新团图片本地副本](#on-images) | 332 | 9.20 MB | **不归仓库所有者** | 站点声明为非官方粉丝站、素材版权归原权利人；未明示许可 → 归原作者所有 | Our Notes 中文 Wiki (`ournotes-wiki.xyz/img/*`) 与 OtoNote (`ournotes.stonebg.cn/content/*`)（ON1 / ON2） |
-| [脚本生成的前端数据（第三方事实性字段的汇编）](#generated-data) | 10 | 3.49 MB | **不归仓库所有者** | 各自的来源许可混合（见 docs/数据来源.md）；原创内容依 CC BY-NC-SA 4.0 / CC BY-SA；未明示许可者归原作者所有 | 由 `scripts/build-data.mjs` 离线汇编：Bestdori API、Our Notes / OtoNote、bandori.fans、萌娘百科、Wikipedia / Fandom、知乎考据文 |
+| [脚本生成的前端数据（第三方事实性字段的汇编）](#generated-data) | 10 | 3.50 MB | **不归仓库所有者** | 各自的来源许可混合（见 docs/数据来源.md）；原创内容依 CC BY-NC-SA 4.0 / CC BY-SA；未明示许可者归原作者所有 | 由 `scripts/build-data.mjs` 离线汇编：Bestdori API、Our Notes / OtoNote、bandori.fans、萌娘百科、Wikipedia / Fandom、知乎考据文 |
 | [上游 API / 抓取结果原始缓存](#raw-cache) | 886 | 15.99 MB | **不归仓库所有者** | 未明示许可 → 归原作者所有；仅作增量更新缓存 | Bestdori API 端点与逐曲详情、Our Notes Wiki 抓取结果（BD1 / BD2 / BD4 / ON1） |
 | [旧项目 BestDORI 只读完整副本](#legacy-bestdori) | 15 | 4.28 MB | **不归仓库所有者** | 原项目未声明许可 → 归原作者所有；仅只读复制、未改动 | 2026-08-12 的 Bestdori Character Browser v2.0 完整包（LG1） |
 | [调研产物：抓取页快照、探针数据与截图](#research) | 102 | 14.03 MB | **不归仓库所有者** | 混合：CC BY-NC-SA 4.0（萌娘百科 / bandori.fans 原创文本）、CC BY-SA（Wikipedia / Fandom）、其余未明示许可 → 归原作者所有 | bestdori.com、bandori.fans、萌娘百科、Wikipedia / Fandom、OtoNote、Our Notes Wiki 的页面快照与解析中间产物 |
 | [本项目上一版备份（自有）](#own-legacy) | 5 | 0.12 MB | 自有（MIT） | MIT（与仓库一致） | 本项目 CiRCLE 年譜 v0.9 旧版文件（LG2） |
-| [本项目原创代码、样式、字典与文档（MIT）](#own) | 51 | 0.74 MB | 自有（MIT） | MIT License（仓库根目录 LICENSE） | 本项目编写 |
+| [本项目原创代码、样式、字典与文档（MIT）](#own) | 51 | 0.75 MB | 自有（MIT） | MIT License（仓库根目录 LICENSE） | 本项目编写 |
 
 <a id="fonts"></a>
 
@@ -754,7 +754,7 @@ assets/img/on/songs/100201.webp  (18970 B)
 - **许可**：各自的来源许可混合（见 docs/数据来源.md）；原创内容依 CC BY-NC-SA 4.0 / CC BY-SA；未明示许可者归原作者所有
 - **来源**：由 `scripts/build-data.mjs` 离线汇编：Bestdori API、Our Notes / OtoNote、bandori.fans、萌娘百科、Wikipedia / Fandom、知乎考据文
 - **说明**：这些 .js 是**生成物**，版权状况取决于其内容来源；MIT 仅覆盖生成脚本，不覆盖其中的第三方数据。
-- **文件数 / 体积**：10 个 / 3.49 MB
+- **文件数 / 体积**：10 个 / 3.50 MB
 
 <details><summary>展开完整文件列表（10 个）</summary>
 
@@ -768,7 +768,7 @@ assets/data/lives.js  (99616 B)
 assets/data/ournotes.js  (158658 B)
 assets/data/song-meta.js  (1062864 B)
 assets/data/timeline.js  (99156 B)
-assets/data/ui-strings.js  (61297 B)
+assets/data/ui-strings.js  (65834 B)
 ```
 
 </details>
@@ -1857,7 +1857,7 @@ legacy/chronicle-v1/style.css  (30191 B)
 - **许可**：MIT License（仓库根目录 LICENSE）
 - **来源**：本项目编写
 - **说明**：包含 index.html、main.js、style.css、assets/css/（除生成物外）、assets/js/player.js、scripts/、docs/、lang/、package.json、.teaproject、.gitignore、README.md、NOTICE.md、data/manifest.json、data/UPDATE-LOG.md 等。
-- **文件数 / 体积**：51 个 / 0.74 MB
+- **文件数 / 体积**：51 个 / 0.75 MB
 
 <details><summary>展开完整文件列表（51 个）</summary>
 
@@ -1866,25 +1866,25 @@ legacy/chronicle-v1/style.css  (30191 B)
 .teaproject  (1738 B)
 assets/css/fonts.css  (201683 B)
 assets/css/player.css  (8120 B)
-assets/css/shell.css  (16208 B)
+assets/css/shell.css  (16693 B)
 assets/js/player.js  (12627 B)
 data/manifest.json  (41925 B)
 data/UPDATE-LOG.md  (408 B)
-docs/功能规划.md  (22890 B)
+docs/功能规划.md  (23185 B)
 docs/数据更新.md  (11100 B)
 docs/数据来源.md  (9331 B)
 index.html  (10642 B)
 lang/en.json  (2291 B)
-lang/extra.json  (54216 B)
+lang/extra.json  (59353 B)
 lang/ja.json  (2529 B)
 lang/ko.json  (2457 B)
 lang/zh-CN.json  (2269 B)
 lang/zh-TW.json  (2269 B)
 LICENSE  (1084 B)
-main.js  (136561 B)
+main.js  (141019 B)
 NOTICE.md  (2906 B)
 package.json  (1334 B)
-README.md  (12218 B)
+README.md  (12372 B)
 scripts/atlas_check.mjs  (4009 B)
 scripts/build_core.py  (24358 B)
 scripts/build_lives.py  (3871 B)
@@ -1911,7 +1911,7 @@ scripts/scrape-ournotes.mjs  (11798 B)
 scripts/seed-cache.mjs  (1969 B)
 scripts/serve.mjs  (1852 B)
 scripts/update.mjs  (5014 B)
-scripts/verify.mjs  (14185 B)
+scripts/verify.mjs  (15988 B)
 style.css  (35014 B)
 ```
 

@@ -1783,5 +1783,187 @@
     "ja": "開く",
     "en": "Open",
     "ko": "열기"
+  },
+  "global.group.cmd": {
+    "zh-CN": "命令",
+    "zh-TW": "命令",
+    "ja": "コマンド",
+    "en": "Commands",
+    "ko": "명령"
+  },
+  "cmd.hint": {
+    "zh-CN": "命令模式 · 输入关键字过滤，↑↓ 选择，Enter 执行",
+    "zh-TW": "命令模式 · 輸入關鍵字過濾，↑↓ 選擇，Enter 執行",
+    "ja": "コマンドモード · キーワードで絞り込み、↑↓ 選択、Enter 実行",
+    "en": "Command mode · type to filter, ↑↓ to select, Enter to run",
+    "ko": "명령 모드 · 입력하여 필터, ↑↓ 선택, Enter 실행"
+  },
+  "cmd.recent": {
+    "zh-CN": "最近查询",
+    "zh-TW": "最近查詢",
+    "ja": "最近の検索",
+    "en": "Recent queries",
+    "ko": "최근 검색"
+  },
+  "cmd.empty": {
+    "zh-CN": "没有匹配的命令",
+    "zh-TW": "沒有符合的命令",
+    "ja": "一致するコマンドがありません",
+    "en": "No matching command",
+    "ko": "일치하는 명령이 없습니다"
+  },
+  "cmd.goto": {
+    "zh-CN": "跳转",
+    "zh-TW": "跳轉",
+    "ja": "移動",
+    "en": "Go to",
+    "ko": "이동"
+  },
+  "cmd.lang": {
+    "zh-CN": "语言",
+    "zh-TW": "語言",
+    "ja": "言語",
+    "en": "Language",
+    "ko": "언어"
+  },
+  "cmd.theme": {
+    "zh-CN": "主题",
+    "zh-TW": "主題",
+    "ja": "テーマ",
+    "en": "Theme",
+    "ko": "테마"
+  },
+  "cmd.play": {
+    "zh-CN": "播放 / 暂停",
+    "zh-TW": "播放 / 暫停",
+    "ja": "再生 / 一時停止",
+    "en": "Play / Pause",
+    "ko": "재생 / 일시정지"
+  },
+  "cmd.next": {
+    "zh-CN": "下一首",
+    "zh-TW": "下一首",
+    "ja": "次の曲",
+    "en": "Next track",
+    "ko": "다음 곡"
+  },
+  "cmd.prev": {
+    "zh-CN": "上一首",
+    "zh-TW": "上一首",
+    "ja": "前の曲",
+    "en": "Previous track",
+    "ko": "이전 곡"
+  },
+  "cmd.stop": {
+    "zh-CN": "停止播放",
+    "zh-TW": "停止播放",
+    "ja": "停止",
+    "en": "Stop",
+    "ko": "정지"
+  },
+  "cmd.queue": {
+    "zh-CN": "播放队列",
+    "zh-TW": "播放佇列",
+    "ja": "再生キュー",
+    "en": "Play queue",
+    "ko": "재생 목록"
+  },
+  "cmd.expand": {
+    "zh-CN": "展开播放器",
+    "zh-TW": "展開播放器",
+    "ja": "プレーヤーを展開",
+    "en": "Expand player",
+    "ko": "플레이어 확장"
+  },
+  "cmd.random": {
+    "zh-CN": "随机年表条目",
+    "zh-TW": "隨機年表條目",
+    "ja": "年表からランダム",
+    "en": "Random chronicle entry",
+    "ko": "무작위 연보 항목"
+  },
+  "cmd.shortcuts": {
+    "zh-CN": "快捷键面板",
+    "zh-TW": "快捷鍵面板",
+    "ja": "ショートカット一覧",
+    "en": "Shortcut list",
+    "ko": "단축키 목록"
+  },
+  "cmd.settings": {
+    "zh-CN": "设置",
+    "zh-TW": "設定",
+    "ja": "設定",
+    "en": "Settings",
+    "ko": "설정"
+  },
+  "sh.title": {
+    "zh-CN": "快捷键",
+    "zh-TW": "快捷鍵",
+    "ja": "ショートカット",
+    "en": "Keyboard shortcuts",
+    "ko": "키보드 단축키"
+  },
+  "sh.search": {
+    "zh-CN": "打开 / 关闭全站搜索与命令面板",
+    "zh-TW": "開啟 / 關閉全站搜尋與命令面板",
+    "ja": "全体検索とコマンドパネルを開閉",
+    "en": "Open / close search and command palette",
+    "ko": "전체 검색 및 명령 팔레트 열기/닫기"
+  },
+  "sh.nav": {
+    "zh-CN": "在结果中上下选择",
+    "zh-TW": "在結果中上下選擇",
+    "ja": "結果を上下に選択",
+    "en": "Move through results",
+    "ko": "결과 목록 이동"
+  },
+  "sh.open": {
+    "zh-CN": "打开选中结果 / 执行命令",
+    "zh-TW": "開啟選中結果 / 執行命令",
+    "ja": "選択結果を開く / コマンドを実行",
+    "en": "Open result / run command",
+    "ko": "결과 열기 / 명령 실행"
+  },
+  "sh.close": {
+    "zh-CN": "关闭弹层",
+    "zh-TW": "關閉彈層",
+    "ja": "オーバーレイを閉じる",
+    "en": "Close overlays",
+    "ko": "팝업 닫기"
+  },
+  "sh.cmd": {
+    "zh-CN": "在搜索框内切换到命令模式",
+    "zh-TW": "在搜尋框內切換到命令模式",
+    "ja": "検索欄でコマンドモードに切替",
+    "en": "Switch to command mode in search",
+    "ko": "검색창에서 명령 모드로 전환"
+  },
+  "sh.panel": {
+    "zh-CN": "打开本快捷键面板",
+    "zh-TW": "開啟本快捷鍵面板",
+    "ja": "このショートカット一覧を開く",
+    "en": "Open this shortcut list",
+    "ko": "이 단축키 목록 열기"
+  },
+  "sh.play": {
+    "zh-CN": "播放 / 暂停（输入框聚焦时无效）",
+    "zh-TW": "播放 / 暫停（輸入框聚焦時無效）",
+    "ja": "再生 / 一時停止（入力中は無効）",
+    "en": "Play / Pause (not while typing)",
+    "ko": "재생 / 일시정지 (입력 중 제외)"
+  },
+  "sh.mute": {
+    "zh-CN": "静音切换",
+    "zh-TW": "靜音切換",
+    "ja": "ミュート切替",
+    "en": "Toggle mute",
+    "ko": "음소거 전환"
+  },
+  "sh.seek": {
+    "zh-CN": "前后跳转 5 秒",
+    "zh-TW": "前後跳轉 5 秒",
+    "ja": "5 秒送り / 戻し",
+    "en": "Seek ±5 seconds",
+    "ko": "5초 앞/뒤로 이동"
   }
 }
