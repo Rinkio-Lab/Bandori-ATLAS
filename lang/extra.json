@@ -1419,5 +1419,243 @@
     "ja": "プロジェクト概要・統計・更新コマンド。",
     "en": "Project background, stats and update commands.",
     "ko": "프로젝트 개요·통계·업데이트 명령."
+  },
+  "pl.idle": {
+    "zh-CN": "未在播放",
+    "zh-TW": "未在播放",
+    "ja": "再生なし",
+    "en": "Not playing",
+    "ko": "재생 중 아님"
+  },
+  "pl.idleHint": {
+    "zh-CN": "从曲目列表点击试听，或打开播放队列",
+    "zh-TW": "從曲目列表點擊試聽，或開啟播放佇列",
+    "ja": "曲一覧から試聴するかキューを開いてください",
+    "en": "Pick a track to preview, or open the queue",
+    "ko": "목록에서 미리듣기를 누르거나 재생 목록을 여세요"
+  },
+  "pl.audioLazy": {
+    "zh-CN": "按需加载的上游音频",
+    "zh-TW": "按需載入的上游音訊",
+    "ja": "オンデマンド読み込みの音源",
+    "en": "On-demand upstream audio",
+    "ko": "필요 시 불러오는 외부 음원"
+  },
+  "pl.queueEmpty": {
+    "zh-CN": "队列为空 · 在曲目列表点击试听即可加入",
+    "zh-TW": "佇列為空 · 在曲目列表點擊試聽即可加入",
+    "ja": "キューは空です · 曲一覧から試聴すると追加されます",
+    "en": "Queue is empty · click Preview on any track to add it",
+    "ko": "재생 목록이 비어 있습니다 · 목록에서 미리듣기를 누르세요"
+  },
+  "pl.loadFail": {
+    "zh-CN": "音频加载失败 · ",
+    "zh-TW": "音訊載入失敗 · ",
+    "ja": "音源の読み込みに失敗 · ",
+    "en": "Audio failed to load · ",
+    "ko": "오디오 로드 실패 · "
+  },
+  "pl.noNetwork": {
+    "zh-CN": "无法播放该音频（需联网 · 上游按需加载）",
+    "zh-TW": "無法播放該音訊（需連網 · 上游按需載入）",
+    "ja": "この音源を再生できません（要ネット接続 · オンデマンド読み込み）",
+    "en": "Cannot play this audio (network required · loaded on demand)",
+    "ko": "이 오디오를 재생할 수 없습니다 (네트워크 필요 · 필요 시 로드)"
+  },
+  "pl.loopToast": {
+    "zh-CN": "循环：",
+    "zh-TW": "循環：",
+    "ja": "ループ：",
+    "en": "Loop: ",
+    "ko": "반복: "
+  },
+  "pl.loopOff": {
+    "zh-CN": "不循环",
+    "zh-TW": "不循環",
+    "ja": "ループなし",
+    "en": "Off",
+    "ko": "반복 없음"
+  },
+  "pl.loopAll": {
+    "zh-CN": "列表循环",
+    "zh-TW": "清單循環",
+    "ja": "リスト循環",
+    "en": "All",
+    "ko": "목록 반복"
+  },
+  "pl.loopOne": {
+    "zh-CN": "单曲循环",
+    "zh-TW": "單曲循環",
+    "ja": "1曲リピート",
+    "en": "One",
+    "ko": "한 곡 반복"
+  },
+  "x.docTitle": {
+    "zh-CN": "BanG Dream! ATLAS · 角色图鉴 & CiRCLE 年譜",
+    "zh-TW": "BanG Dream! ATLAS · 角色圖鑑 & CiRCLE 年譜",
+    "ja": "BanG Dream! ATLAS · キャラクター図鑑 & CiRCLE 年譜",
+    "en": "BanG Dream! ATLAS · Character Guide & CiRCLE Chronicle",
+    "ko": "BanG Dream! ATLAS · 캐릭터 도감 & CiRCLE 연보"
+  },
+  "tip.sidebar": {
+    "zh-CN": "展开/收起侧边栏",
+    "zh-TW": "展開/收起側邊欄",
+    "ja": "サイドバーの展開/折りたたみ",
+    "en": "Expand / collapse sidebar",
+    "ko": "사이드바 열기/접기"
+  },
+  "tip.globalSearch": {
+    "zh-CN": "全站搜索",
+    "zh-TW": "全站搜尋",
+    "ja": "全体検索",
+    "en": "Global search",
+    "ko": "전체 검색"
+  },
+  "tip.lang": {
+    "zh-CN": "界面语言",
+    "zh-TW": "介面語言",
+    "ja": "表示言語",
+    "en": "Interface language",
+    "ko": "인터페이스 언어"
+  },
+  "tip.theme": {
+    "zh-CN": "主题",
+    "zh-TW": "主題",
+    "ja": "テーマ",
+    "en": "Theme",
+    "ko": "테마"
+  },
+  "tip.more": {
+    "zh-CN": "更多",
+    "zh-TW": "更多",
+    "ja": "その他",
+    "en": "More",
+    "ko": "더 보기"
+  },
+  "tip.progress": {
+    "zh-CN": "拖动定位",
+    "zh-TW": "拖曳定位",
+    "ja": "ドラッグでシーク",
+    "en": "Drag to seek",
+    "ko": "드래그하여 이동"
+  },
+  "tip.playerExpand": {
+    "zh-CN": "展开播放器",
+    "zh-TW": "展開播放器",
+    "ja": "プレーヤーを展開",
+    "en": "Expand player",
+    "ko": "플레이어 확장"
+  },
+  "tip.playerPrev": {
+    "zh-CN": "上一首",
+    "zh-TW": "上一首",
+    "ja": "前の曲",
+    "en": "Previous",
+    "ko": "이전 곡"
+  },
+  "tip.playerToggle": {
+    "zh-CN": "播放/暂停",
+    "zh-TW": "播放/暫停",
+    "ja": "再生/一時停止",
+    "en": "Play / Pause",
+    "ko": "재생 / 일시정지"
+  },
+  "tip.playerNext": {
+    "zh-CN": "下一首",
+    "zh-TW": "下一首",
+    "ja": "次の曲",
+    "en": "Next",
+    "ko": "다음 곡"
+  },
+  "tip.playerStop": {
+    "zh-CN": "停止",
+    "zh-TW": "停止",
+    "ja": "停止",
+    "en": "Stop",
+    "ko": "정지"
+  },
+  "tip.playerMode": {
+    "zh-CN": "循环模式",
+    "zh-TW": "循環模式",
+    "ja": "ループモード",
+    "en": "Loop mode",
+    "ko": "반복 모드"
+  },
+  "tip.playerShuffle": {
+    "zh-CN": "随机播放",
+    "zh-TW": "隨機播放",
+    "ja": "シャッフル",
+    "en": "Shuffle",
+    "ko": "셔플"
+  },
+  "tip.playerMute": {
+    "zh-CN": "静音",
+    "zh-TW": "靜音",
+    "ja": "ミュート",
+    "en": "Mute",
+    "ko": "음소거"
+  },
+  "tip.playerQueue": {
+    "zh-CN": "播放队列",
+    "zh-TW": "播放佇列",
+    "ja": "再生キュー",
+    "en": "Play queue",
+    "ko": "재생 목록"
+  },
+  "tip.mini": {
+    "zh-CN": "迷你模式",
+    "zh-TW": "迷你模式",
+    "ja": "ミニモード",
+    "en": "Mini mode",
+    "ko": "미니 모드"
+  },
+  "tip.restore": {
+    "zh-CN": "还原",
+    "zh-TW": "還原",
+    "ja": "元に戻す",
+    "en": "Restore",
+    "ko": "복원"
+  },
+  "tip.close": {
+    "zh-CN": "关闭",
+    "zh-TW": "關閉",
+    "ja": "閉じる",
+    "en": "Close",
+    "ko": "닫기"
+  },
+  "tip.volume": {
+    "zh-CN": "音量",
+    "zh-TW": "音量",
+    "ja": "音量",
+    "en": "Volume",
+    "ko": "볼륨"
+  },
+  "tip.speed": {
+    "zh-CN": "播放速度",
+    "zh-TW": "播放速度",
+    "ja": "再生速度",
+    "en": "Playback speed",
+    "ko": "재생 속도"
+  },
+  "tip.queueTitle": {
+    "zh-CN": "播放队列",
+    "zh-TW": "播放佇列",
+    "ja": "再生キュー",
+    "en": "Play queue",
+    "ko": "재생 목록"
+  },
+  "tip.nowPlaying": {
+    "zh-CN": "NOW PLAYING",
+    "zh-TW": "NOW PLAYING",
+    "ja": "NOW PLAYING",
+    "en": "NOW PLAYING",
+    "ko": "NOW PLAYING"
+  },
+  "tip.toggle": {
+    "zh-CN": "切换",
+    "zh-TW": "切換",
+    "ja": "切り替え",
+    "en": "Toggle",
+    "ko": "전환"
   }
 }

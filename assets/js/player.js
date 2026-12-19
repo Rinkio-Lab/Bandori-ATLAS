@@ -8,11 +8,13 @@
   const fmt = s => { if (!Number.isFinite(s)) return '0:00'; const m = Math.floor(s / 60), x = Math.floor(s % 60); return m + ':' + String(x).padStart(2, '0'); };
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const toast = m => { try { window.toast(m); } catch (e) { /* main.js 尚未加载 */ } };
+  // main.js 顶层 const 不挂 window，通过 globalThis.ATLAS.u 显式桥接五语字典
+  const U = k => (globalThis.ATLAS && typeof globalThis.ATLAS.u === 'function') ? globalThis.ATLAS.u(k) : k;
 
   const P = {
     queue: [], map: new Map(), index: -1, audio: null,
     mode: 'off', shuffle: false, volume: 0.8, speed: 1, muted: false,
-    expanded: false, mini: false, queueOpen: false,
+    expanded: false, mini: false, queueOpen: false, hydrated: false,
     cfg: { autoNext: true, visualBars: true, defaultVolume: 80, loop: 'off', restoreQueue: true },
   };
   const KEY = 'atlas-player-queue';
@@ -23,7 +25,7 @@
     if (!P.map.has(key)) {
       if (!track || !track.url) return null;
       const t = { key, url: track.url, title: track.title || key, sub: track.sub || '', cover: track.cover || '', src: track.src || '', group: track.group || '' };
-      P.map.set(key, t); P.queue.push(t); return t;
+      P.map.set(key, t); P.queue.push(t); scheduleSave(); return t;
     }
     const t = P.map.get(key);
     if (track) Object.assign(t, track, { key, url: track.url || t.url });
@@ -41,7 +43,7 @@
       if (P.mode === 'one') { a.currentTime = 0; a.play().catch(() => {}); return; }
       next(true);
     });
-    a.addEventListener('error', () => { if (a.src) toast('音频加载失败 · ' + String(a.src).split('/').pop()); $('#player').dataset.state = 'error'; });
+    a.addEventListener('error', () => { if (a.src) toast(U('pl.loadFail') + String(a.src).split('/').pop()); $('#player').dataset.state = 'error'; });
     P.audio = a; return a;
   }
   function renderTime() {
@@ -52,18 +54,18 @@
     for (const id of ['#plThumb', '#ppThumb']) { const el = $(id); if (el) el.style.left = pct + '%'; }
     for (const id of ['#plTime', '#ppTime']) { const el = $(id); if (el) el.textContent = fmt(cur) + ' / ' + fmt(dur); }
     if (t && a && !a.paused) document.title = '▶ ' + t.title + ' · BanG Dream! ATLAS';
-    else document.title = 'BanG Dream! ATLAS · 角色图鉴 & CiRCLE 年譜';
+    else document.title = U('x.docTitle');
   }
   function render() {
     const t = current(), a = P.audio;
     $('#player').dataset.state = a && !a.paused ? 'playing' : (t ? 'paused' : 'idle');
     const cover = t?.cover || BLANK;
     $('#plCover').src = cover; $('#ppCover').src = cover; $('#miniCover').src = cover;
-    $('#plTitle').textContent = t?.title || '未在播放';
-    $('#plSub').textContent = t ? (t.sub || t.group || '按需加载的上游音频') : '从曲目列表点击试听，或打开播放队列';
-    $('#ppTitle').textContent = t?.title || '未在播放';
+    $('#plTitle').textContent = t?.title || U('pl.idle');
+    $('#plSub').textContent = t ? (t.sub || t.group || U('pl.audioLazy')) : U('pl.idleHint');
+    $('#ppTitle').textContent = t?.title || U('pl.idle');
     $('#ppSub').textContent = t?.sub || '';
-    $('#miniTitle').textContent = t?.title || '未在播放';
+    $('#miniTitle').textContent = t?.title || U('pl.idle');
     $('#ppFields').innerHTML = t ? [t.group, t.src, P.speed + 'x', 'VOL ' + Math.round(P.volume * 100)].filter(Boolean).map(x => '<span>' + esc(x) + '</span>').join('') : '';
     $('#plQueueN').textContent = P.queue.length;
     $('#plMode').textContent = P.mode === 'one' ? '↻1' : P.mode === 'all' ? '↻' : '→';
@@ -78,13 +80,13 @@
     $('#miniPlayer').hidden = !P.mini;
     $('#playerPanel').hidden = !P.expanded;
     $('#queueDrawer').hidden = !P.queueOpen;
-    $('#qdTitle').textContent = '播放队列 · ' + P.queue.length;
+    $('#qdTitle').textContent = U('tip.queueTitle') + ' · ' + P.queue.length;
     $('#queueList').innerHTML = P.queue.length ? P.queue.map((x, i) =>
       '<div class="qd-item' + (i === P.index ? ' on' : '') + '" data-act="player-pick" data-i="' + i + '">'
       + (x.cover ? '<img src="' + esc(x.cover) + '" alt="" loading="lazy">' : '<span style="width:30px">♪</span>')
       + '<span class="qt">' + esc(x.title) + '</span><span class="qx" data-act="player-remove" data-i="' + i + '">×</span></div>').join('')
-      : '<div class="qd-empty">队列为空 · 在曲目列表点击试听即可加入</div>';
-    const playTxt = window.u?.('x.play') || '试听', pauseTxt = window.u?.('x.pause') || '暂停';
+      : '<div class="qd-empty">' + esc(U('pl.queueEmpty')) + '</div>';
+    const playTxt = U('x.play'), pauseTxt = U('x.pause');
     document.querySelectorAll('.play-btn[data-key]').forEach(b => {
       const on = !!(t && b.dataset.key === t.key && a && !a.paused);
       b.classList.toggle('playing', on); b.textContent = (on ? '❚❚ ' : '▶ ') + (on ? pauseTxt : playTxt);
@@ -102,8 +104,8 @@
     P.index = i; const t = P.queue[i], a = audio();
     if (a.src !== t.url) a.src = t.url;
     a.playbackRate = P.speed; a.volume = P.muted ? 0 : P.volume;
-    a.play().catch(() => toast('无法播放该音频（需联网 · 上游按需加载）'));
-    save(); render();
+    a.play().catch(() => toast(U('pl.noNetwork')));
+    scheduleSave(); render();
   }
   function toggle(key, track) {
     const t = register(key, track);
@@ -125,7 +127,7 @@
   function stop() { if (P.audio) { P.audio.pause(); P.audio.currentTime = 0; } $('#player').dataset.state = 'paused'; render(); }
   function seek(ratio) { const a = P.audio; if (a && Number.isFinite(a.duration)) a.currentTime = Math.max(0, Math.min(a.duration, ratio * a.duration)); renderTime(); }
   function setVolume(v) { P.volume = v / 100; P.muted = false; if (P.audio) P.audio.volume = P.volume; render(); }
-  function setMode() { P.mode = { off: 'all', all: 'one', one: 'off' }[P.mode]; render(); toast('循环：' + ({ off: '不循环', all: '列表循环', one: '单曲循环' })[P.mode]); }
+  function setMode() { P.mode = { off: 'all', all: 'one', one: 'off' }[P.mode]; render(); toast(U('pl.loopToast') + U('pl.loop' + P.mode[0].toUpperCase() + P.mode.slice(1))); scheduleSave(); }
   function toggleShuffle() { P.shuffle = !P.shuffle; render(); }
   function toggleMute() { P.muted = !P.muted; if (P.audio) P.audio.volume = P.muted ? 0 : P.volume; render(); }
   function toggleQueue() { P.queueOpen = !P.queueOpen; render(); }
@@ -136,11 +138,36 @@
     P.map.delete(removed.key); P.queue.splice(i, 1);
     if (i < P.index) P.index--;
     else if (i === P.index) { stop(); P.index = Math.min(i, P.queue.length - 1); }
+    scheduleSave(); render();
+  }
+  function clear() {
+    P.queue.length = 0; P.map.clear(); P.index = -1;
+    if (P.audio) { P.audio.pause(); P.audio.currentTime = 0; }
     save(); render();
   }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify({ keys: P.queue.map(x => x.key), index: P.index })); } catch (e) {} }
-  function restore(keys) { (keys || []).forEach(k => { /* 曲目由列表渲染时重新登记 */ }); }
+  // 队列持久化：保存精简元数据，刷新后 hydrate() 重建，不自动播放、不触发网络请求
+  function save() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify({
+        tracks: P.queue.map(({ key, url, title, sub, cover, src, group }) => ({ key, url, title, sub, cover, src, group })),
+        index: P.index,
+      }));
+    } catch (e) { /* file:// 下可能不可用 */ }
+  }
+  let saveTimer = null;
+  function scheduleSave() { clearTimeout(saveTimer); saveTimer = setTimeout(save, 120); }
+  function hydrate() {
+    try {
+      const d = JSON.parse(localStorage.getItem(KEY) || '{}');
+      if (!Array.isArray(d.tracks)) return;
+      for (const t of d.tracks) if (t && t.key && t.url) register(t.key, t);
+      P.index = Number.isInteger(d.index) && d.index >= 0 && d.index < P.queue.length ? d.index : -1;
+    } catch (e) { /* 忽略损坏的持久化数据 */ }
+    render();
+  }
   function configure(cfg) {
+    // 必须在任何 register()/save() 之前恢复队列，否则首屏渲染会先覆盖持久化数据
+    if (!P.hydrated) { P.hydrated = true; hydrate(); }
     Object.assign(P.cfg, cfg || {});
     P.volume = P.cfg.defaultVolume / 100;
     P.mode = P.cfg.loop || 'off';
@@ -174,7 +201,7 @@
 
   window.AtlasPlayer = {
     init, configure, register, toggle, playIndex, next, prev, stop, seek, setVolume, setMode, toggleShuffle,
-    toggleMute, toggleQueue, toggleExpand, toggleMini, remove, render,
+    toggleMute, toggleQueue, toggleExpand, toggleMini, remove, clear, hydrate, save, render,
     get state() { return P; },
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

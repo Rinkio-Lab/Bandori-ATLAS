@@ -102,9 +102,57 @@ console.log(' 迷你模式', await page.locator('#miniPlayer:not([hidden])').cou
 await page.click('#miniPlayer [data-act="player-mini"]');
 const fonts = await page.evaluate(() => ({ sans: document.fonts.check('16px "Atlas Sans SC"'), serif: document.fonts.check('16px "Atlas Serif SC"'), family: getComputedStyle(document.body).fontFamily, faces: [...document.fonts].length }));
 console.log(' 字体', JSON.stringify(fonts));
+
+// ---- 阶段 B 回归断言（P1–P4） ----
+console.log('== 阶段 B 回归 ==');
+const checks = [];
+const ok = (name, cond, detail = '') => { checks.push([name, !!cond]); console.log(` ${cond ? 'PASS' : 'FAIL'} ${name}${detail ? ' · ' + detail : ''}`); };
+// P1：五语化接线
+await page.goto(BASE + '#/catalog/onsongs', { waitUntil: 'networkidle' });
+await page.click('[data-act="popmenu"][data-menu="lang"]');
+await page.click('#popLang [data-act="lang"][data-lang="en"]');
+await page.waitForTimeout(200);
+await page.evaluate(() => AtlasPlayer.stop());
+const en = await page.evaluate(() => ({
+  play: document.querySelector('.play-btn[data-key]')?.textContent,
+  idle: ATLAS.u('pl.idle'),
+  idleKey: document.querySelector('#plTitle')?.dataset.textKey,
+  queue: document.querySelector('#qdTitle')?.textContent,
+  title: document.title,
+  tip: document.querySelector('#plQueue')?.getAttribute('data-tip'),
+}));
+ok('P1 试听按钮英文文案', /Preview|Pause/.test(en.play || ''), en.play);
+ok('P1 播放器空态字典', en.idle === 'Not playing' && en.idleKey === 'pl.idle', en.idle + '/' + en.idleKey);
+ok('P1 队列标题英文', /Play queue/.test(en.queue || ''), en.queue);
+ok('P1 文档标题非中文', !/[\u4e00-\u9fff]/.test(en.title || ''), en.title);
+ok('P1 tooltip 走字典', en.tip === 'Play queue', en.tip);
+await page.click('[data-act="popmenu"][data-menu="lang"]');
+await page.click('#popLang [data-act="lang"][data-lang="zh-CN"]');
+// P2：队列持久化
+await page.waitForTimeout(250);
+const saved = await page.evaluate(() => { try { return JSON.parse(localStorage.getItem('atlas-player-queue') || '{}'); } catch (e) { return {}; } });
+const before = await page.evaluate(() => AtlasPlayer.state.queue.length);
+await page.reload({ waitUntil: 'networkidle' });
+const after = await page.evaluate(() => AtlasPlayer.state.queue.length);
+ok('P2 队列写入 localStorage', Array.isArray(saved.tracks) && saved.tracks.length > 0, String(saved.tracks?.length));
+ok('P2 刷新后队列恢复', after >= before && after > 0, `${before} → ${after}`);
+// P3：启动页设置生效
+await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('atlas-settings') || '{}'); s.home = 'library'; localStorage.setItem('atlas-settings', JSON.stringify(s)); });
+await page.goto(BASE, { waitUntil: 'networkidle' });
+const homeHead = await page.evaluate(() => document.querySelector('#view h1')?.innerText || '');
+ok('P3 启动页设为资料分类', homeHead.includes('资料分类') || homeHead.includes('Library'), homeHead);
+await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('atlas-settings') || '{}'); s.home = 'characters'; localStorage.setItem('atlas-settings', JSON.stringify(s)); });
+// P4：搜索索引无重复角色
+await page.keyboard.press('Control+k'); await page.waitForTimeout(120);
+await page.fill('#globalInput', '高松灯'); await page.waitForTimeout(250);
+const dupes = await page.evaluate(() => [...document.querySelectorAll('#searchResults .sr .s')].filter(x => x.textContent.includes('角色图鉴 · MyGO!!!!!')).length);
+ok('P4 索引无重复 ON 角色条目', dupes === 0, String(dupes));
+await page.keyboard.press('Escape');
+
 console.log('== 汇总 ==');
 console.log(' 控制台错误', errs.length, errs.slice(0, 8));
 console.log(' 破损图片', broken.length, broken.slice(0, 8));
 console.log(' 外部请求(去重)', external.size, [...external].slice(0, 8).map(x => x.slice(0, 110)));
 await browser.close();
-if (errs.length || broken.length) process.exitCode = 1;
+console.log(' 阶段 B 断言', checks.filter(c => c[1]).length + '/' + checks.length, checks.filter(c => !c[1]).map(c => c[0]));
+if (errs.length || broken.length || checks.some(c => !c[1])) process.exitCode = 1;

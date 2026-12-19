@@ -33,6 +33,8 @@ const LOCALE = { 'ja': 'ja', 'en': 'en', 'zh-TW': 'zh-Hant', 'zh-CN': 'zh-Hans',
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 const hi = (s, q) => { const t = esc(s); if (!q) return t; const i = t.toLowerCase().indexOf(q.toLowerCase()); if (i < 0) return t; return t.slice(0, i) + '<mark>' + t.slice(i, i + q.length) + '</mark>' + t.slice(i + q.length); };
 const u = k => (UI[state.lang] && UI[state.lang][k]) || (UI['zh-CN'] && UI['zh-CN'][k]) || k;
+// 顶层 const 不会挂到 window，显式给 player.js 等独立脚本提供字典桥
+globalThis.ATLAS.u = u;
 const t = k => { const d = I.strings[CHRON[state.lang]] || I.strings['zh-Hans']; return (k in d) ? d[k] : (I.strings['zh-Hans'][k] || k); };
 const L = (a, lang) => { if (!Array.isArray(a)) return a || ''; const i = LIDX[lang || state.lang]; return a[i] || a[0] || ''; };
 const loc = o => { if (!o) return ''; if (typeof o === 'string') return o; return o[CKEY[state.lang]] || o.zh || o.zht || o.en || ''; };
@@ -292,6 +294,8 @@ function applyChrome() {
   buildPopmenus();
   $$('[data-u]').forEach(el => { const k = el.dataset.u; if (UI[state.lang][k]) el.textContent = UI[state.lang][k] + ':'; });
   $$('[data-x]').forEach(el => { const k = el.dataset.x; if (UI[state.lang][k]) el.textContent = UI[state.lang][k]; });
+  $$('[data-tip-key]').forEach(el => { const s = u(el.dataset.tipKey); if (s !== el.dataset.tipKey) { el.setAttribute('data-tip', s); if (el.hasAttribute('aria-label')) el.setAttribute('aria-label', s); } });
+  $$('[data-text-key]').forEach(el => { const s = u(el.dataset.textKey); if (s !== el.dataset.textKey) el.textContent = s; });
   $('#searchInput').placeholder = u('search') + '…';
   $('#resetBtn').textContent = u('reset');
   $('#mainFooter').innerHTML = '<p>BanG Dream! ATLAS · Bestdori Character Browser v2.0 × CiRCLE 年譜 · ' + esc(u('x.generatedAt')) + ' ' + esc(BD.meta.generated.slice(0, 10)) + '</p>'
@@ -324,14 +328,16 @@ function openPopmenu(name, btn) {
 }
 function isActiveNav(id) {
   const h = state.route;
-  if (id === 'characters') return h.startsWith('#/characters') || h === '' || h === '#/';
+  if (id === 'characters') return h.startsWith('#/characters') || h === '' || h === '#/' || (SETTINGS.home !== 'library' && h === '#/home');
+  if (id === 'library' && SETTINGS.home === 'library') return h.startsWith('#/library') || h === '' || h === '#/';
   if (id === 'bands') return h.startsWith('#/band');
   if (id === 'timeline') return h.startsWith('#/timeline');
   return h.startsWith('#/' + id);
 }
 function parseHash() {
-  let h = location.hash || '#/characters';
-  if (h === '#' || h === '') h = '#/characters';
+  const home = SETTINGS.home === 'library' ? '#/library' : '#/characters';
+  let h = location.hash || home;
+  if (h === '#' || h === '') h = home;
   return h;
 }
 function route() {
@@ -1292,7 +1298,7 @@ function viewAbout() {
   h += '<div class="card"><p style="font-size:.88rem;line-height:1.9">' + esc(t('about.body')) + '</p><p style="font-size:.88rem;line-height:1.9;margin-top:10px">'
     + '本版以 2026-08-12 的 <b>Bestdori Character Browser v2.0</b> 为 UI 与主交互基准：原目录完整复制到 <code>legacy/BestDORI/</code>、原文件未改动；'
     + '把 2026-12-12 构建的 <b>CiRCLE 年譜</b> 作为附属分区融合进来（旧版文件保留在 <code>legacy/chronicle-v1/</code>）。'
-    + '立绘、头像、乐队图标与 LOGO 已按资源 ETag 增量下载到本地，页面不发起外部请求。' + '</p></div>';
+    + '立绘、头像、乐队图标与 LOGO 已按资源 ETag 增量下载到本地，数据、字典与字体完全离线；曲目封面与部分卡面仍按需从 bestdori.com 加载，试听音频不下载到仓库。逐文件权属见仓库根目录 THIRD_PARTY_ASSETS.md / NOTICE.md。' + '</p></div>';
   h += secTitle('09a', u('bd.stats'));
   const c = BD.meta.counts;
   h += '<div class="grid3">' + Object.entries({
@@ -1337,7 +1343,7 @@ function buildIndex() {
   CAT.gacha.forEach(s => push('catalog', 'g' + s.id, LANGS.map(l => L(s.name, l)).filter(Boolean).join(' '), u('cat.gacha') + ' · ' + fmtTs(s.at), '#/catalog', '', ['cat-gacha', s.id]));
   SOURCES.forEach(s => push('sources', s.id, s.title, s.id + ' · ' + (s.author || '') + ' · ' + (s.license || ''), '#/sources', ''));
   // Our Notes 新团：角色 / 乐曲 / 成员卡 / 留影都进入全站索引，命中后直接打开详情
-  (ON.characters || []).forEach(c => push('ournotes', 'n' + c.id, [c.name, c.altName, c.cv, c.band, c.part].filter(Boolean).join(' '),
+  ON_CHARS.forEach(c => push('ournotes', 'n' + c.id, [c.name, c.altName, c.cv, c.band, c.part].filter(Boolean).join(' '),
     u('nav.characters') + ' · ' + (c.band || '') + ' · ' + (c.birthday || ''), '#/characters', ON.media?.characters?.[c.id] || '', ['onchar', c.id]));
   (ON.songs || []).forEach(s => push('ournotes', 'ns' + s.id, [s.title, s.band, s.cat, s.staff?.vocal, s.staff?.composer].filter(Boolean).join(' '),
     u('cat.onSongs') + ' · EX ' + (s.levels?.expert ?? '—') + ' · ' + (ON.otoAudio?.[s.id] ? '♪' : ''), '#/catalog', ON.media?.songs?.[s.id] || '', ['onsong', s.id]));
@@ -1407,14 +1413,14 @@ document.addEventListener('click', ev => {
   switch (a) {
     case 'play': if (d.key) AtlasPlayer.toggle(d.key); break;
     case 'detail': if (SETTINGS.rowDetail) showDetailFor(d.kind, d.id); break;
-    case 'lang': setSetting('lang', d.lang); localStorage.setItem('atlas-lang', d.lang); Object.values(BD_CHAR).forEach(c => { c._h = null; }); INDEX = null; applyChrome(); route(); break;
+    case 'lang': setSetting('lang', d.lang); Object.values(BD_CHAR).forEach(c => { c._h = null; }); INDEX = null; applyChrome(); AtlasPlayer.render(); route(); break;
     case 'theme': setSetting('theme', state.theme === 'dark' ? 'light' : 'dark'); applyChrome(); break;
     case 'set-theme': setSetting('theme', d.v); applyChrome(); buildPopmenus(); break;
     case 'set': { const v = /^\d+$/.test(d.v) ? Number(d.v) : (d.v === 'true' ? true : d.v === 'false' ? false : d.v); setSetting(d.k, v); applyChrome(); route(); break; }
     case 'set-toggle': setSetting(d.k, !SETTINGS[d.k]); applyChrome(); route(); break;
     case 'set-reset': localStorage.removeItem('atlas-settings'); location.reload(); break;
     case 'set-clear-recent': writeList('atlas-recent', []); route(); toast(u('set.cleared')); break;
-    case 'set-clear-queue': AtlasPlayer.state.queue.length = 0; AtlasPlayer.state.map.clear(); AtlasPlayer.state.index = -1; AtlasPlayer.render(); route(); toast(u('set.cleared')); break;
+    case 'set-clear-queue': AtlasPlayer.clear(); route(); toast(u('set.cleared')); break;
     case 'sidebar-toggle': setSetting('collapsed', !SETTINGS.collapsed); applyChrome(); break;
     case 'popmenu': openPopmenu(d.menu, el); break;
     case 'goto': goto(d.h); break;

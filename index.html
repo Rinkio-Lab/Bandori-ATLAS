@@ -28,11 +28,11 @@
   <aside class="sidebar" id="sidebar">
     <div class="sb-brand">
       <div class="sb-logo" title="BanG Dream! ATLAS">BanG Dream! <span>ATLAS</span></div>
-      <button class="sb-toggle icon-btn" id="sbToggle" data-act="sidebar-toggle" data-tip="收起侧边栏" aria-label="收起侧边栏">
+      <button class="sb-toggle icon-btn" id="sbToggle" data-act="sidebar-toggle" data-tip-key="set.collapse" aria-label="收起侧边栏">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"/></svg>
       </button>
     </div>
-    <button class="sb-search" data-act="global-search" data-tip="全站搜索">
+    <button class="sb-search" data-act="global-search" data-tip-key="tip.globalSearch">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
       <span class="sb-search-text" data-u="ctl.search">全站搜索</span><kbd>Ctrl K</kbd>
     </button>
@@ -44,17 +44,17 @@
   <div class="workspace">
     <header class="topbar">
       <div class="tb-left">
-        <button class="icon-btn tb-menu" data-act="sidebar-toggle" data-tip="展开/收起侧边栏" aria-label="展开或收起侧边栏">
+        <button class="icon-btn tb-menu" data-act="sidebar-toggle" data-tip-key="tip.sidebar" aria-label="展开或收起侧边栏">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
         <div class="crumb" id="crumb"></div>
       </div>
       <div class="tb-right">
-        <button class="icon-btn" data-act="popmenu" data-menu="lang" data-tip="界面语言" aria-label="界面语言">文</button>
-        <button class="icon-btn" data-act="popmenu" data-menu="theme" data-tip="主题" aria-label="主题">
+        <button class="icon-btn" data-act="popmenu" data-menu="lang" data-tip-key="tip.lang" aria-label="界面语言">文</button>
+        <button class="icon-btn" data-act="popmenu" data-menu="theme" data-tip-key="tip.theme" aria-label="主题">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a9 9 0 100 18V3z"/></svg>
         </button>
-        <button class="icon-btn" data-act="popmenu" data-menu="more" data-tip="更多" aria-label="更多">
+        <button class="icon-btn" data-act="popmenu" data-menu="more" data-tip-key="tip.more" aria-label="更多">
           <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg>
         </button>
       </div>
@@ -97,47 +97,47 @@
     <!-- ================= LyricEx 风格播放器 ================= -->
     <div class="player" id="player" data-state="idle">
       <div class="pl-visual" id="plVisual" aria-hidden="true"></div>
-      <div class="pl-progress" id="plProgress" title="拖动定位">
+      <div class="pl-progress" id="plProgress" data-tip-key="tip.progress" data-tip-key="tip.progress">
         <div class="pl-fill" id="plFill"></div><div class="pl-thumb" id="plThumb"></div>
       </div>
       <div class="pl-row">
-        <button class="pl-track" id="plTrack" data-act="player-expand" data-tip="展开播放器">
+        <button class="pl-track" id="plTrack" data-act="player-expand" data-tip-key="tip.playerExpand">
           <img id="plCover" alt="" src="">
-          <span class="pl-meta"><b id="plTitle">未在播放</b><small id="plSub">从曲目列表点击试听，或打开播放队列</small></span>
+          <span class="pl-meta"><b id="plTitle" data-text-key="pl.idle">未在播放</b><small id="plSub" data-text-key="pl.idleHint">从曲目列表点击试听，或打开播放队列</small></span>
         </button>
         <div class="pl-ctrl">
-          <button class="pl-btn" id="plPrev" data-act="player-prev" data-tip="上一首" aria-label="上一首"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zm3 7l10-7v14z"/></svg></button>
-          <button class="pl-btn pl-play" id="plPlay" data-act="player-toggle" data-tip="播放/暂停" aria-label="播放或暂停"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7z"/></svg></button>
-          <button class="pl-btn" id="plNext" data-act="player-next" data-tip="下一首" aria-label="下一首"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM5 12l10-7v14z"/></svg></button>
-          <button class="pl-btn" id="plStop" data-act="player-stop" data-tip="停止" aria-label="停止"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="1"/></svg></button>
+          <button class="pl-btn" id="plPrev" data-act="player-prev" data-tip-key="tip.playerPrev" aria-label="上一首"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zm3 7l10-7v14z"/></svg></button>
+          <button class="pl-btn pl-play" id="plPlay" data-act="player-toggle" data-tip-key="tip.playerToggle" aria-label="播放或暂停"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7z"/></svg></button>
+          <button class="pl-btn" id="plNext" data-act="player-next" data-tip-key="tip.playerNext" aria-label="下一首"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM5 12l10-7v14z"/></svg></button>
+          <button class="pl-btn" id="plStop" data-act="player-stop" data-tip-key="tip.playerStop" aria-label="停止"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="1"/></svg></button>
         </div>
         <span class="pl-time" id="plTime">0:00 / 0:00</span>
         <div class="pl-ext">
-          <button class="pl-btn" id="plMode" data-act="player-mode" data-tip="循环模式" aria-label="循环模式">↻</button>
-          <button class="pl-btn" id="plShuffle" data-act="player-shuffle" data-tip="随机播放" aria-label="随机播放">⤨</button>
-          <button class="pl-btn" id="plMute" data-act="player-mute" data-tip="静音" aria-label="静音">◖))</button>
-          <input type="range" id="plVol" min="0" max="100" value="80" aria-label="音量">
-          <select id="plSpeed" aria-label="播放速度">
+          <button class="pl-btn" id="plMode" data-act="player-mode" data-tip-key="tip.playerMode" aria-label="循环模式">↻</button>
+          <button class="pl-btn" id="plShuffle" data-act="player-shuffle" data-tip-key="tip.playerShuffle" aria-label="随机播放">⤨</button>
+          <button class="pl-btn" id="plMute" data-act="player-mute" data-tip-key="tip.playerMute" aria-label="静音">◖))</button>
+          <input type="range" id="plVol" min="0" max="100" value="80" data-tip-key="tip.volume" aria-label="音量">
+          <select id="plSpeed" data-tip-key="tip.speed" aria-label="播放速度">
             <option value="0.5">0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1.0x</option>
             <option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="2">2.0x</option>
           </select>
-          <button class="pl-btn pl-queue" id="plQueue" data-act="player-queue" data-tip="播放队列" aria-label="播放队列">☰ <span id="plQueueN">0</span></button>
-          <button class="pl-btn" id="plExpand" data-act="player-expand" data-tip="展开播放器" aria-label="展开播放器">⤢</button>
-          <button class="pl-btn" id="plMini" data-act="player-mini" data-tip="迷你模式" aria-label="迷你模式">⤡</button>
+          <button class="pl-btn pl-queue" id="plQueue" data-act="player-queue" data-tip-key="tip.playerQueue" aria-label="播放队列">☰ <span id="plQueueN">0</span></button>
+          <button class="pl-btn" id="plExpand" data-act="player-expand" data-tip-key="tip.playerExpand" aria-label="展开播放器">⤢</button>
+          <button class="pl-btn" id="plMini" data-act="player-mini" data-tip-key="tip.mini" aria-label="迷你模式">⤡</button>
         </div>
       </div>
     </div>
 
     <div class="queue-drawer" id="queueDrawer" hidden>
-      <div class="qd-head"><b id="qdTitle">播放队列</b><button class="icon-btn" data-act="player-queue" aria-label="关闭">×</button></div>
+      <div class="qd-head"><b id="qdTitle" data-text-key="tip.queueTitle">播放队列</b><button class="icon-btn" data-act="player-queue" data-tip-key="tip.close" aria-label="关闭">×</button></div>
       <div class="qd-body" id="queueList"></div>
     </div>
 
     <div class="player-panel" id="playerPanel" hidden>
-      <div class="pp-head"><span id="ppKicker">NOW PLAYING</span><button class="icon-btn" data-act="player-expand" aria-label="收起">×</button></div>
+      <div class="pp-head"><span id="ppKicker">NOW PLAYING</span><button class="icon-btn" data-act="player-expand" data-tip-key="tip.close" aria-label="收起">×</button></div>
       <div class="pp-body">
         <div class="pp-art"><img id="ppCover" src="" alt=""></div>
-        <div class="pp-info"><h2 id="ppTitle">未在播放</h2><div class="pp-sub" id="ppSub"></div>
+        <div class="pp-info"><h2 id="ppTitle" data-text-key="pl.idle">未在播放</h2><div class="pp-sub" id="ppSub"></div>
           <div class="pp-fields" id="ppFields"></div>
           <div class="pp-progress"><div class="pl-progress" id="ppProgress"><div class="pl-fill" id="ppFill"></div><div class="pl-thumb" id="ppThumb"></div></div><span class="pl-time" id="ppTime">0:00 / 0:00</span></div>
           <div class="pp-ctrl" id="ppCtrl"></div>
@@ -147,10 +147,10 @@
 
     <div class="mini-player" id="miniPlayer" hidden>
       <img id="miniCover" src="" alt="">
-      <span id="miniTitle">未在播放</span>
-      <button class="pl-btn" data-act="player-mini-play" aria-label="播放或暂停">▶</button>
-      <button class="pl-btn" data-act="player-next" aria-label="下一首">⏭</button>
-      <button class="pl-btn" data-act="player-mini" data-tip="还原" aria-label="还原">⤢</button>
+      <span id="miniTitle" data-text-key="pl.idle">未在播放</span>
+      <button class="pl-btn" data-act="player-mini-play" data-tip-key="tip.playerToggle" aria-label="播放或暂停">▶</button>
+      <button class="pl-btn" data-act="player-next" data-tip-key="tip.playerNext" aria-label="下一首">⏭</button>
+      <button class="pl-btn" data-act="player-mini" data-tip-key="tip.restore" aria-label="还原">⤢</button>
     </div>
   </div>
 </div>
